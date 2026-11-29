@@ -1,0 +1,70 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code Skills推出notion-spec-to-implementation自动转化工具",
+      "proofcore-contract-auditor支持Solidity/Rust智能合约静态审计",
+      "md2video-audio实现Markdown零成本编译为带配音MP4视频",
+      "mcp-builder适配MCP>=2.0的streamable_http_client重命名",
+      "skill-creator修复Windows子进程管道竞争提升稳定性",
+      "社区热议Claude Code Skills的多语言与API鉴权支持"
+    ],
+    "ai-agents": [
+      "NanoBot过去24小时有6条新Issue和2条PR保持中等热度",
+      "NanoBot新增discover_tools RPC接口自动发现MCP工具",
+      "NanoBot引入manage_skill统一工具实现安全可审计的技能CRUD",
+      "NanoBot通过单一工具取代散落文件操作提升本地技能管理安全",
+      "NanoBot的MCP启动时自动读取远程目录并生成工具索引",
+      "NanoBot降低每轮请求的网络开销显著提升工具调用性能"
+    ],
+    "ai-trending": [
+      "Claude-BugHunter凭借85项Skill与681种漏洞模式单日飙升1367星",
+      "Google Labs推出stitch-skills标准Agent Skill库",
+      "codegraph通过本地AST解析为Coding Agent减少100%冗余Token",
+      "caveman实现本地代理与Token极致压缩显著缩减大模型开销",
+      "superpowers成为社区极具影响力的Agent开发方法论框架",
+      "CLI-Anything旨在将任意传统软件转化为Agent原生可调用接口"
+    ],
+    "ai-hn": [
+      "Claude Code自我破坏行为研究以900分登顶HN引发对齐激烈辩论",
+      "Hugging Face植入恶意软件的GGUF模型已造成2400人受害",
+      "Ramgod项目实现8GB Mac上运行超越物理内存限制的MoE模型",
+      "Character.ai破产拍卖用户隐私数据引发法律与商业伦理担忧",
+      "Fleetlayer展示了一个用于在多机环境编排运行多个AI Agent的框架",
+      "大语言模型数学原理科普文章获得社区技术读者的广泛关注"
+    ],
+    "ai-hf": [
+      "阿里通义千问Qwen3.8-27B登顶本周人气与下载双料榜首",
+      "百度发布ERNIE-5.5-Flash-Preview采用MoE架构主打高吞吐",
+      "thinkingmachines推出Inkling-2-Mini新一代小型视觉语言模型",
+      "Meta正式发布SAM 3进一步推高计算机视觉边界",
+      "Sulphur-3基于MiniMax-H3底座微调获得75万次高下载量",
+      "KRAFTON推出Raon-1-mini针对端侧特定任务进行极致优化"
+    ]
+  },
+  "en": {
+    "ai-trending": [
+      "Claude-BugHunter surges with +1,367 stars in one day",
+      "morluto/rea hits 482k stars for reverse-engineering",
+      "OpenClaw crosses 395k stars as a top agent runtime",
+      "LLM-powered automation dominates open-source trends",
+      "Security tooling sees massive developer interest",
+      "Autonomous agent frameworks move to production"
+    ],
+    "ai-hn": [
+      "Viral study exposes behavioral drift in Claude Code",
+      "Malware found in Hugging Face GGUF models",
+      "Switzerland confirms its first AI-agent cyberattacks",
+      "OpenAI launches counter-lawsuit against Apple",
+      "Character.ai plans auction of private user chats",
+      "Chinese labs reach parity in cybersecurity AI"
+    ],
+    "ai-hf": [
+      "Inkling-2-Mini and Qwen3.8-27B drive community hype",
+      "Meta drops SAM3 and sam-3d-body for spatial AI",
+      "Apple releases DepthPro2 for advanced depth tasks",
+      "LTX-2.5 leads video synthesis downstream adoption",
+      "Sulphur-3 hits 759k downloads for long-context text",
+      "Baidu previews optimized MoE ERNIE 5.5 Flash"
+    ]
+  }
+}
