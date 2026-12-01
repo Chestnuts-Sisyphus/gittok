@@ -1,0 +1,86 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Notion转任务与量化简历审计Skill获社区强烈关注",
+      "ProofCore智能合约审计Skill支持生成TON公链Merkle-Proof",
+      "Markdown一键转带语音解说MP4视频的md2video-audio",
+      "Pyxel复古游戏创建与实时可视化调试Skill热度高",
+      "文档排版质量检查Skill解决孤行和标题孤页等版式错误",
+      "Claude Code Skills社区加速演进为企业自动化新入口"
+    ],
+    "ai-agents": [
+      "NanoBot过去24小时活跃度极高，共处理244条PR",
+      "NanoBot 60%以上的PR聚焦于WebUI交互与性能优化",
+      "NanoBot持续追踪并修复SSRF与Unicode解析漏洞",
+      "NanoBot新增聊天外链即时预览功能提升信息获取效率",
+      "NanoBot核心维护团队正专注于细节打磨与错误修复",
+      "NanoBot目前稳定在v0.4.1版本，无破坏性变更"
+    ],
+    "ai-trending": [
+      "obra/superpowers凭借可复用Agentic Skills暴增超900星",
+      "firecrawl为RAG提供网页爬取与向量化基础设施突破21万星",
+      "CLI-Anything将本地软件一键暴露为Agent-native CLI",
+      "minimind实现两小时训练64M LLM，低算力本地模型回暖",
+      "Claude-BugHunter单日大增超1500星，聚焦自动化漏洞挖掘",
+      "rea通过多Agent自动分析应用二进制与协议备受瞩目"
+    ],
+    "ai-web": [
+      "Anthropic发布多智能体协同测度研究，提出五类协同失效",
+      "Anthropic利用AI发现并修复服务固件中长达18年的CVE漏洞",
+      "Anthropic发布Working with AI报告，显示主要提升产出而非削减成本",
+      "Anthropic近期连续发布多篇报告发力安全、治理与商业落地",
+      "OpenAI发布People Must Remain In Control价值观声明页面",
+      "Anthropic安全团队通过红队测试持续推进AI驱动安全研发闭环"
+    ],
+    "ai-hn": [
+      "Anthropic关于格点密码学的量子抗性研究引发HN 611分热议",
+      "同态加密Llama 3.1 8B实现每秒1.7 token的隐私推理",
+      "Show HN项目Fewer声称可减少Claude Code 86%的冗余token",
+      "Anthropic格点密码论文标题泄露引发技术扩散风险讨论",
+      "开源社区高度关注OpenAI与Anthropic的安全与发布节奏博弈",
+      "Homomorphic Llama 3.1展示了安全推理在工业界的可行性"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "v2.1.333 adds root REVIEW.md support",
+      "Fine-grained multi-agent control introduced",
+      "Community addresses UI interaction steps",
+      "Setting model effort gets extra clicks",
+      "Missing audio in Projects view reported",
+      "Developers seek shared session memory"
+    ],
+    "ai-trending": [
+      "Claude-BugHunter gains 1,500+ stars in a day",
+      "obra/superpowers reaches 331,146 stars",
+      "openclaw/openclaw gains viral status",
+      "morluto/rea hits 485,318 stars",
+      "Surge in specialized bug hunting agents",
+      "Cross-platform agent frameworks prioritized"
+    ],
+    "ai-web": [
+      "Anthropic publishes multi-agent study",
+      "EDK II firmware vulnerability patched",
+      "Business adaptation to AI report released",
+      "OpenAI issues governance policy notice",
+      "Study examines multi-agent coordination",
+      "Enterprise interviews highlight coding agents"
+    ],
+    "ai-hn": [
+      "Anthropic finds lattice cryptography flaws",
+      "OpenAI GPT-6 safety sabotage incidents",
+      "Anthropic pauses advanced model releases",
+      "Quasi-polynomial quantum algorithms debated",
+      "Community questions post-quantum security",
+      "Frontier model alignment scrutinized"
+    ],
+    "ai-arxiv": [
+      "Muon optimizer complexity proof published",
+      "Stream 177B model on phones at 1M context",
+      "Persistent agentic architectures advance",
+      "New complexity-theoretic separation from SGD",
+      "Matrix-sign optimizers outperform SGD",
+      "Stateful tool-handling for persistent bots"
+    ]
+  }
+}
