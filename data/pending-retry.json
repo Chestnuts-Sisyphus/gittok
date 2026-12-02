@@ -1,5 +1,21 @@
 [
   {
+    "repo": "0x676e67/luci-theme-design",
+    "desc": "LuCI design theme (Suitable for lede)",
+    "stars": 377,
+    "language": "CSS",
+    "topics": [
+      "design"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2022-09-07T09:36:59Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-02T12:41:01Z",
+    "retryCount": 1
+  },
+  {
     "repo": "abcdlsj/nightwatch",
     "desc": "Pixel-art roguelike auto-battler. Hold the wall for nine nights.",
     "stars": 3,
@@ -28,8 +44,8 @@
     "createdAt": "2026-11-26T19:51:05Z",
     "silentRounds": 1,
     "bigbros": [],
-    "ts": "2026-12-01T14:11:59Z",
-    "retryCount": 4
+    "ts": "2026-12-02T12:50:34Z",
+    "retryCount": 5
   },
   {
     "repo": "ai-infra-curriculum/ai-infra-junior-engineer-learning",
@@ -45,7 +61,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-01T07:40:38Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "AIIO2/AIIO2-Audio-Stabilizer",
+    "desc": "Professional pre-master audio processor featuring the proprietary Analog Reconstruction Engine (ARE)",
+    "stars": 24,
+    "language": "",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-26T14:58:01Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-11-30T22:46:44Z",
+    "retryCount": 1
   },
   {
     "repo": "aimacode/aima-csharp",
@@ -60,8 +92,8 @@
     "createdAt": "2016-06-11T00:49:33Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T11:52:26Z",
-    "retryCount": 1
+    "ts": "2026-12-02T15:40:04Z",
+    "retryCount": 2
   },
   {
     "repo": "aimacode/aima-lisp",
@@ -76,8 +108,8 @@
     "createdAt": "2016-02-23T19:24:45Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T11:52:40Z",
-    "retryCount": 1
+    "ts": "2026-12-02T15:41:00Z",
+    "retryCount": 2
   },
   {
     "repo": "aimacode/aima-pseudocode",
@@ -93,7 +125,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T08:16:33Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "amitshekhariitbhu/transformers-explained",
@@ -125,7 +157,7 @@
     "silentRounds": 3,
     "bigbros": [],
     "ts": "2026-11-25T07:41:26Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Anil-matcha/glm-uncensored",
@@ -141,7 +173,7 @@
     "silentRounds": 3,
     "bigbros": [],
     "ts": "2026-11-25T07:41:23Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "ankitjha67/JARVIS",
@@ -156,8 +188,8 @@
     "createdAt": "2026-11-20T17:16:06Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T11:51:50Z",
-    "retryCount": 1
+    "ts": "2026-12-02T14:53:42Z",
+    "retryCount": 2
   },
   {
     "repo": "Arnav8452/atom",
@@ -173,7 +205,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T02:39:27Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "Arpit-0805/AI-Maze-Wars",
+    "desc": "Real-time 2D Human-vs-AI pathfinding arena built in Python & Pygame featuring progressive AI difficulty (BFS, A* with Manhattan heuristic, and a Hybrid Goal + Reflex agent), live search-tree visualization, procedural mazes, and Matplotlib performance benchmarks.",
+    "stars": 3,
+    "language": "Python",
+    "topics": [
+      "pygame"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-02T14:29:13Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-02T14:31:50Z",
+    "retryCount": 1
   },
   {
     "repo": "astmirzhan/TripDrip",
@@ -189,23 +237,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-29T09:07:57Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "autoselff/sandbox",
-    "desc": "A sandbox game created in C using raylib, featuring various types of falling pixels, such as sand or water. (more in the future)",
-    "stars": 53,
-    "language": "C",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-11-21T21:40:48Z",
-    "silentRounds": 1,
-    "bigbros": [],
-    "ts": "2026-11-30T17:32:12Z",
-    "retryCount": 6
+    "retryCount": 5
   },
   {
     "repo": "Azure-Samples/serverless-chat-langchainjs",
@@ -250,7 +282,7 @@
     "createdAt": "2026-10-26T09:17:35Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T09:47:42Z",
+    "ts": "2026-12-02T15:42:37Z",
     "retryCount": 1
   },
   {
@@ -267,7 +299,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T11:24:16Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "BobClawblaw/torqwave",
@@ -282,8 +314,8 @@
     "createdAt": "2026-11-18T03:38:55Z",
     "silentRounds": 1,
     "bigbros": [],
-    "ts": "2026-12-02T10:49:27Z",
-    "retryCount": 4
+    "ts": "2026-12-02T15:21:56Z",
+    "retryCount": 5
   },
   {
     "repo": "bojieli/ai-infra-book",
@@ -313,7 +345,7 @@
     "silentRounds": 6,
     "bigbros": [],
     "ts": "2026-11-23T11:39:44Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Borealiscodes/roivas-manor-horror",
@@ -329,23 +361,7 @@
     "silentRounds": 6,
     "bigbros": [],
     "ts": "2026-11-23T11:39:37Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "Borealiscodes/tome-of-eternal-holonomy",
-    "desc": "👁 Zero-float Q16.16 deterministic cosmology & runic magick engine inspired by Eternal Darkness & Ōkami. Unifies 4-alignment cellular sheaf cohomology, 3D De Casteljau Bezier manifolds, Shodo brush rune recognition, 480x272 CLUT8 Bayer dithering, and sanity-detuned Karplus-Strong waveguide audio with zero dependencies.",
-    "stars": 0,
-    "language": "JavaScript",
-    "topics": [
-      "demoscene"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-22T13:52:47Z",
-    "silentRounds": 6,
-    "bigbros": [],
-    "ts": "2026-11-22T15:42:31Z",
-    "retryCount": 6
+    "retryCount": 3
   },
   {
     "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
@@ -361,7 +377,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-24T11:13:51Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "bramble-apps/echoes-pro-studio",
@@ -369,15 +385,16 @@
     "stars": 24,
     "language": "Rust",
     "topics": [
-      "music-production"
+      "music-production",
+      "synthesizer"
     ],
     "source": "search",
     "starGrowth": 0,
     "createdAt": "2026-11-15T21:30:21Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T03:46:09Z",
-    "retryCount": 1
+    "ts": "2026-12-02T15:35:12Z",
+    "retryCount": 2
   },
   {
     "repo": "ch6vip/novel-sound",
@@ -392,8 +409,8 @@
     "createdAt": "2026-09-01T18:58:43Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T11:39:53Z",
-    "retryCount": 2
+    "ts": "2026-12-02T12:59:24Z",
+    "retryCount": 1
   },
   {
     "repo": "chaitin/MonkeyAI",
@@ -408,8 +425,8 @@
     "createdAt": "2025-06-25T06:35:32Z",
     "silentRounds": 1,
     "bigbros": [],
-    "ts": "2026-12-02T11:59:01Z",
-    "retryCount": 1
+    "ts": "2026-12-02T15:44:24Z",
+    "retryCount": 2
   },
   {
     "repo": "chengkangzai/SmartTT",
@@ -425,7 +442,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-01T04:01:38Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "CHNragdoll/anki-pipeline",
@@ -440,8 +457,8 @@
     "createdAt": "2026-09-26T09:28:07Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T12:00:33Z",
-    "retryCount": 1
+    "ts": "2026-12-02T15:00:32Z",
+    "retryCount": 2
   },
   {
     "repo": "coffeekestrel21/anime-adventures-script-gui",
@@ -457,7 +474,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-29T23:59:34Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "cyberxiaowan/cyber-xiaowan",
@@ -473,7 +490,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-29T02:43:07Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "danielwh2/sprite-stacking",
@@ -489,7 +506,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T19:43:57Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "DayuanJiang/PecoFence",
@@ -505,7 +522,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-01T15:47:45Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "DeepNotesApp/DeepNotes",
@@ -521,55 +538,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T02:53:29Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "devicedaw/device",
-    "desc": "A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface.",
-    "stars": 247,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 219,
-    "createdAt": "2026-11-11T05:21:49Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-02T10:08:38Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "dmzickus/WiiTanks",
-    "desc": "This is a version of the hit game Wii Tanks, coded in C++ using the library raylib.",
-    "stars": 3,
-    "language": "C++",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-03-16T04:02:07Z",
-    "silentRounds": 1,
-    "bigbros": [],
-    "ts": "2026-11-30T15:14:55Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "drlight-code/osccontrol-light",
-    "desc": "An audio plugin that speaks OSC.",
-    "stars": 39,
-    "language": "C++",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2020-02-07T07:32:46Z",
-    "silentRounds": 1,
-    "bigbros": [],
-    "ts": "2026-11-30T10:24:56Z",
-    "retryCount": 6
+    "retryCount": 5
   },
   {
     "repo": "DukeCCY/dualsense-pad",
@@ -585,7 +554,7 @@
     "silentRounds": 12,
     "bigbros": [],
     "ts": "2026-11-04T11:47:06Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "egoist/mygo",
@@ -614,7 +583,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T00:58:51Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "fengyiqicoder/awesome-fable-5.2",
@@ -629,8 +598,8 @@
     "createdAt": "2026-11-10T13:56:30Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T02:33:34Z",
-    "retryCount": 2
+    "ts": "2026-12-02T14:48:56Z",
+    "retryCount": 3
   },
   {
     "repo": "Fernandom0468/ai-podcast-studio",
@@ -646,7 +615,7 @@
     "silentRounds": 2,
     "bigbros": [],
     "ts": "2026-11-24T21:47:18Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "finch-hedgerow/anime-champions-x-autofarm-script",
@@ -678,7 +647,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T00:39:26Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "FlashML-org/FreeVideo",
@@ -708,23 +677,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T10:54:07Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "fujc683/seedance-2-5-flash-alternatives",
-    "desc": "Seedance 2.5 Flash vs Seedance 2.0, Kling 4.0 Flash and Veo 3.",
-    "stars": 444,
-    "language": "",
-    "topics": [
-      "tutorial"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-16T09:39:47Z",
-    "silentRounds": 1,
-    "bigbros": [],
-    "ts": "2026-11-16T09:39:52Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "fujc683/seedance-2-5-flash-reference-video",
@@ -756,7 +709,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T11:26:17Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "google-research/paper-orchestra",
@@ -816,7 +769,7 @@
     "createdAt": "2026-11-26T08:38:39Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T11:46:49Z",
+    "ts": "2026-12-02T14:30:34Z",
     "retryCount": 1
   },
   {
@@ -833,7 +786,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T09:34:27Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "JamesDimachkie/make-the-film",
@@ -849,7 +802,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-30T05:22:03Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "jamthatcher/anime-nexus-rng-eminence-in-shadow-script-hub",
@@ -865,7 +818,23 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T00:40:07Z",
-    "retryCount": 6
+    "retryCount": 1
+  },
+  {
+    "repo": "JasperRosales/petpal",
+    "desc": "Offline-first habit pet app: a pixel pet that grows from your steps, water, focus, and sleep. Kotlin Multiplatform + Compose.",
+    "stars": 2,
+    "language": "Kotlin",
+    "topics": [
+      "virtual-pet"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-08T01:46:17Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-11-15T23:41:05Z",
+    "retryCount": 1
   },
   {
     "repo": "jeffstudio-dev/Jeff-FX-forge",
@@ -881,7 +850,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T06:14:50Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "jiwoochris/artex-global",
@@ -897,7 +866,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-19T15:55:08Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "JZ-Wu/ai-knowledge-base",
@@ -913,7 +882,39 @@
     "silentRounds": 3,
     "bigbros": [],
     "ts": "2026-11-27T12:08:46Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "K9i-0/sozoro",
+    "desc": "Self-hosted, mobile-first ADE (Agentic Development Environment) for Codex, Claude, and Antigravity — run agents on your machine and work from iPhone, Android, iPad, and Mac",
+    "stars": 1121,
+    "language": "Dart",
+    "topics": [
+      "mobile"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-02-06T00:18:05Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-02T14:37:13Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Kede0111/qlick-lab",
+    "desc": "Develop your digital photographs as if they were film. A free, open-source darkroom for macOS.",
+    "stars": 40,
+    "language": "Swift",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-17T16:38:58Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-02T13:08:58Z",
+    "retryCount": 1
   },
   {
     "repo": "langchain4j/langchain4j-community",
@@ -929,7 +930,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T06:55:39Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "langchain4j/langchain4j-spring",
@@ -945,7 +946,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-01T09:24:08Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "leopiney/neuralnoise",
@@ -961,7 +962,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-01T22:48:21Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "linyuchao123/OpenGym",
@@ -977,7 +978,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-01T17:15:09Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "lucienhuangfu/eLLM",
@@ -993,7 +994,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-12-02T07:30:07Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "maplibre/flutter-maplibre",
@@ -1024,8 +1025,8 @@
     "createdAt": "2026-09-16T18:33:39Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T12:01:02Z",
-    "retryCount": 1
+    "ts": "2026-12-02T15:50:21Z",
+    "retryCount": 2
   },
   {
     "repo": "matinsizen/ai-3d-animator-skill",
@@ -1041,7 +1042,7 @@
     "silentRounds": 2,
     "bigbros": [],
     "ts": "2026-11-04T17:26:00Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
@@ -1057,7 +1058,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-27T15:28:38Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -1073,7 +1074,7 @@
     "silentRounds": 4,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "n8henrie/fauxmo",
@@ -1105,7 +1106,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-29T23:58:29Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "nejcar20/picto-qr",
+    "desc": "QR codes where the picture is the code: drawn by the code's own squares, checked by a real decoder. Zero-dependency JS, runs in Node and the browser.",
+    "stars": 21,
+    "language": "JavaScript",
+    "topics": [
+      "generative-art"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-29T09:09:15Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-11-29T14:32:48Z",
+    "retryCount": 1
   },
   {
     "repo": "nexu-io/opengame",
@@ -1120,8 +1137,8 @@
     "createdAt": "2026-11-25T10:35:45Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T11:59:57Z",
-    "retryCount": 3
+    "ts": "2026-12-02T15:50:48Z",
+    "retryCount": 1
   },
   {
     "repo": "ninjahawk/Subtext",
@@ -1137,7 +1154,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-01T12:10:04Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "NYLLON-SOFTWARE/SignuDoc",
@@ -1182,7 +1199,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T10:05:07Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "OsuGerman/Tiefgang-Releases",
@@ -1198,7 +1215,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-12T06:42:12Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "oxc-project/tsrs",
@@ -1211,6 +1228,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T10:28:34.112Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "PabloSoage/Fabric2D",
+    "desc": "Custom 2D procedural roguelike engine built in Pygame featuring Jump Point Search (JPS) pathfinding, graph-based level generation, and FMOD audio",
+    "stars": 3,
+    "language": "Python",
+    "topics": [
+      "pygame"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-02-11T15:44:36Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-02T13:41:38Z",
     "retryCount": 1
   },
   {
@@ -1244,7 +1277,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T04:39:50Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "queryhub2005/nemetschek-vectorworks",
@@ -1260,7 +1293,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T18:29:11Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "queue22638/anime-defenders-script-gui",
@@ -1279,6 +1312,22 @@
     "retryCount": 1
   },
   {
+    "repo": "rafael-fuente/Incoherent-Light-Simulation",
+    "desc": "Simulation of the propagation of incoherent light, aiming to illustrate the concept of spatial coherence.",
+    "stars": 215,
+    "language": "Python",
+    "topics": [
+      "physics"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2020-07-24T15:26:13Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-02T14:39:06Z",
+    "retryCount": 1
+  },
+  {
     "repo": "ReigningCoo/hall-of-worlds",
     "desc": "Roguelike MMO with near infinite worlds",
     "stars": 2,
@@ -1292,7 +1341,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T11:49:29Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Retro-Diffusion/rd-flow-64",
@@ -1340,7 +1389,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T18:29:17Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Ryuji-Murata-1231/X68000-TEST-DEMO01",
@@ -1356,7 +1405,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-29T13:58:12Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "sara693/anime-dice-script-gui",
@@ -1372,6 +1421,22 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T00:43:23Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "simplexai-labs/linger",
+    "desc": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+    "stars": 5837,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agent"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-10T03:50:38Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-02T15:47:44Z",
     "retryCount": 1
   },
   {
@@ -1388,6 +1453,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-27T10:31:43Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "sleepy-archive/HEXCORE",
+    "desc": "A cyberpunk-themed secure file encryption tool built with Python and Pygame.",
+    "stars": 5,
+    "language": "Python",
+    "topics": [
+      "pygame"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-02-06T12:52:51Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-02T13:22:07Z",
     "retryCount": 1
   },
   {
@@ -1404,7 +1485,7 @@
     "silentRounds": 2,
     "bigbros": [],
     "ts": "2026-11-28T15:05:56Z",
-    "retryCount": 5
+    "retryCount": 1
   },
   {
     "repo": "speier/enfusia-tunnel",
@@ -1420,7 +1501,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-22T09:18:13Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "StarKnightt/golden-line",
@@ -1437,7 +1518,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-30T08:19:59Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "StashDock/StashDock",
@@ -1453,7 +1534,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-01T07:21:56Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "stonemillkeystone33/nsp-box-emulator-x64",
@@ -1469,7 +1550,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T20:31:34Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "sungeuns/foundation-model-engineering",
@@ -1485,7 +1566,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-25T06:12:53Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Tencent/LoopForge",
@@ -1516,7 +1597,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T11:05:22Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "thetahealth/ironm",
@@ -1532,7 +1613,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T03:04:51Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Tolgaorlov3364/cheat-engine-pro-7",
@@ -1548,7 +1629,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T17:16:25Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "trungbutler/alibre-design-expert-2026",
@@ -1579,8 +1660,8 @@
     "createdAt": "2026-10-16T01:33:19Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-02T11:29:43Z",
-    "retryCount": 2
+    "ts": "2026-12-02T15:43:45Z",
+    "retryCount": 3
   },
   {
     "repo": "viztopia/meltycat",
@@ -1612,7 +1693,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T00:51:25Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "yoslo59/TRELLIS-Studio",
