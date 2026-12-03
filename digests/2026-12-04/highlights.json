@@ -1,0 +1,78 @@
+{
+  "zh": {
+    "ai-cli": [
+      "mcp-builder的PR #1742支持mcp>=2与自定义HTTP Header",
+      "skill-creator的PR #1298改进触发器评估隔离并兼容Windows",
+      "webapp-testing的PR #1980移除shell=True消除CWE-78注入风险",
+      "PR #1245实现产品规格到Notion任务列表与量化简历审计的全链路拆解",
+      "社区热点聚焦Claude Code Skills生态的兼容性回归与安全审计合规",
+      "围绕Claude Code Skills的各项PR正快速推进企业级开发场景落地"
+    ],
+    "ai-agents": [
+      "NanoBot项目在24小时内保持高活跃度产生41条PR与6条Issue",
+      "PR #6960在网关空闲时压缩归档历史降低磁盘占用并提升恢复速度",
+      "PR #6964通过防止prompt usage不一致提升多模态提供者鲁棒性",
+      "NanoBot正在推进GPU检测、Lexmount Web Fetch等路线图信号",
+      "社区持续关注图像上传和WebUI对话框可用性等核心Bug",
+      "网关和WebUI交互优化持续提升NanoBot的UI/UX稳定性"
+    ],
+    "ai-trending": [
+      "rtk-ai/rtk凭借单文件Rust编写降低CLI代理60-90%的LLM Token消耗",
+      "cursor/plugins定义新一代AI编辑器生态扩展标准备受关注",
+      "elementalsouls/Claude-BugHunter内置85种技能成今日新增增速第一的漏洞挖掘Skill",
+      "obra/superpowers等模块化Agentic Skills框架占领Trending榜单",
+      "microsoft/markitdown开源复杂文档转Markdown工具为Agent上下文解析提供支持",
+      "AI开源社区今日呈现Agent Skill与MCP生态爆发的鲜明特征"
+    ],
+    "ai-web": [
+      "Anthropic发布Honeytokens蜜罐技术用于检测并主动阻断越权或逃逸的AI代理",
+      "Anthropic联合7大科技巨头共同发布后量子密码学PQC转型声明",
+      "Anthropic研究显示10%的Claude对话涉及政治且AI已成选举信息查询主流入口",
+      "Anthropic通过2,000名Claude用户研究发现赋能式AI使用更有利于人类福祉",
+      "OpenAI公布Salesforce合作扩展与对齐度测量方法两篇索引页面",
+      "Anthropic连续发布技术研究与行业声明全面布局安全可靠性与社会影响"
+    ],
+    "ai-hn": [
+      "Anthropic与OpenAI呼吁公开秘密内部模型引发数百条关于治理与竞争的讨论",
+      "OpenAI与Anthropic联合呼吁企业立即迁移到后量子密码学引发技术热议",
+      "NSA报告指出AI发现的加密突破将威胁比特币等加密资产导致市场下挫",
+      "OpenAI面临多起数据争议及知识产权等法律与行业争议诉讼",
+      "Flux 3.1图像生成模型在技术细节与可用性上有显著提升吸引尝鲜",
+      "社区讨论聚焦AI安全、透明度与合规治理而非单纯的模型新秀"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "GitHub Copilot CLI hits patch v1.0.120 series",
+      "Focus shifts to MCP layer hardening and session hygiene",
+      "OpenCode pushes iterative patch releases and observability",
+      "Community-driven CLI tools show reduced recent activity",
+      "Stale lock files and OAuth token reuse top bug reports",
+      "Terminal-based agents emphasize tool-calling capabilities"
+    ],
+    "ai-trending": [
+      "obra/superpowers surges to #1 with 332k+ stars",
+      "firecrawl/firecrawl gains 969 stars for web grounding",
+      "Agent infrastructure trends toward structured skills",
+      "ECC optimizes agent harness performance and security",
+      "Knowledge management tools bridge agents to real-world data",
+      "Developer interest surges in agentic skill frameworks"
+    ],
+    "ai-web": [
+      "Anthropic releases multi-part enterprise security suite",
+      "Joint PQC statement signals upcoming crypto-ready layers",
+      "Anthropic analyzes Claude usage during 2026 midterms",
+      "OpenAI expands Salesforce partnership in index entry",
+      "New How We Measure Alignment page added by OpenAI",
+      "Research highlights rare political misuse of Claude"
+    ],
+    "ai-hn": [
+      "Secret model releases spark heated HN ethics debate",
+      "Joint statement urges rapid switch to post-quantum crypto",
+      "Flux 3.1 image model draws niche community interest",
+      "Call to publish internal models reaches score of 839",
+      "NSA warns AI discoveries could break current crypto",
+      "Show HN project offers Mac trackpad presets for 60 apps"
+    ]
+  }
+}
