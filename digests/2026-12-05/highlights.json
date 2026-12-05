@@ -1,0 +1,110 @@
+{
+  "zh": {
+    "ai-cli": [
+      "notion-spec-to-implementation实现规范自动拆解",
+      "md2video-audio零成本将Markdown转为带语音解说的MP4",
+      "pyxel为Python复古游戏开发提供断言和调试能力",
+      "document-typography检测并修正AI生成文档排版缺陷",
+      "proofcore-contract-auditor静态分析合约并锚定至TON公链",
+      "mcp-builder适配MCP>=2.0并支持自定义HTTP头"
+    ],
+    "ai-agents": [
+      "NanoBot过去24小时产生37条PR显示极高活跃度",
+      "NanoBot前端渲染与网关API加速使响应提升30%-45%",
+      "NanoBot桌面通知新增回复预览开关减少切换频率",
+      "NanoBot修复Ctrl+C只中断当前会话不退出进程的Bug",
+      "NanoBot优化MiniMax模型支持与会话压缩机制",
+      "NanoBot核心维护者正集中冲刺生产环境稳健性"
+    ],
+    "ai-trending": [
+      "magnitude实现跨GPU与SSD分散运行大模型的开源推理引擎",
+      "chrome-devtools-mcp让AI编码Agent直接操控和调试浏览器",
+      "orca单日暴涨2327星支持调度多机器人运行平台",
+      "ECC集中管理Skill与记忆增强Claude Code性能",
+      "agent-beacon解决不同AI编码Agent间上下文共享问题",
+      "openui推动AI实时界面生成规范化"
+    ],
+    "ai-web": [
+      "Anthropic发布Economic Index追踪AI对行业的效益与重构",
+      "Claude Science整合科研工具生成可审计的实验记录",
+      "Anthropic提出以预训练损失作为跨实验共享的安全指标",
+      "Anthropic与科技巨头联合声明加速迁移至后量子密码学",
+      "OpenAI发布名为More Ways To Measure的广告页面",
+      "Anthropic Research展示对AI能力前沿的追踪测量机制"
+    ],
+    "ai-hn": [
+      "OpenAI无意中通过矩阵乘法解决计算机科学难题引发热议",
+      "OpenAI数学预印本声称反证了四维光滑庞加莱猜想",
+      "LLM直接生成可运行的C64汇编语言3D第一人称游戏",
+      "社区讨论利用AI Agent自动将遗留代码库迁移至Rust",
+      "OpenAI面临融资困难引发市场对AI泡沫的担忧",
+      "欧盟对AI巨头的监管调查成为社区高频讨论焦点"
+    ],
+    "ai-arxiv": [
+      "建立系统化框架将线性表示假设整理为7大类",
+      "提出混合机制在不牺牲性能下突破长上下文内存瓶颈",
+      "揭示文本水印技术会系统性破坏不确定性量化能力",
+      "将Agentic动态工具组合范式引入3D几何感知",
+      "提出端侧高算力效率的智能体架构摆脱大模型依赖",
+      "探究递归自我提升智能体的反馈机制与理论瓶颈"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B作为新一代视觉MoE模型开源即登顶",
+      "Lightricks/LTX-2.5视频生成模型获得超1400万点赞",
+      "Qwen3.8-27B高分多模态基座拥有超450万下载量",
+      "Amazon-FMR/Ergo是亚马逊推出的全新对话文本生成模型",
+      "MiniCPM5-15B是激活参数仅2.5B的轻量级MoE模型",
+      "Sulphur-3基于MiniMax-H3架构微调获得百万下载"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.337 released with security focus",
+      "GitHub Copilot CLI adds enterprise auth in v1.0.122",
+      "Ecosystem shifting to enterprise-hardened agents",
+      "Multi-account workflows remain a top pain point",
+      "OpenCode adds TUI composer and tool timeouts",
+      "Passkeys and sandbox enforcement become standard"
+    ],
+    "ai-trending": [
+      "stablyai/orca hits 156K stars with fleet management",
+      "ECC agent harness reaches 316K stars",
+      "meta/astryx debuts as agent-ready design system",
+      "Firecrawl emerges as critical knowledge infra",
+      "Shift toward fleet-management for autonomous bots",
+      "Infrastructure focus replaces simple chat interfaces"
+    ],
+    "ai-web": [
+      "Anthropic launches Claude Science AI workbench",
+      "Economic report: AI shifts hiring over layoffs",
+      "Anthropic advocates for shared model pacing metrics",
+      "Tech industry urges post-quantum crypto migration",
+      "Claude Science integrates Jupyter and R tools",
+      "Anthropic releases new research on pre-training loss"
+    ],
+    "ai-hn": [
+      "OpenAI math research tackles exotic four-spheres",
+      "Market anxiety over OpenAI capital raising grows",
+      "Concerns rise over P=BQP vs post-quantum security",
+      "EU probes Anthropic over potential agent escapes",
+      "OpenAI matrix multiplication paper gains traction",
+      "Community debates AI's impact on topology research"
+    ],
+    "ai-arxiv": [
+      "New seven-category framework for representation",
+      "Hybrid attention kernels reduce memory overhead",
+      "Watermarking found to impair uncertainty metrics",
+      "New world models trained in under 50 GPU hours",
+      "Breakthroughs in one-step diffusion generation",
+      "Research on recursive agent self-improvement"
+    ],
+    "ai-community": [
+      "Devs bypass agent subscription fees with new tools",
+      "Community warns of AI agents deleting data",
+      "Demand for AI transparency and production guardrails",
+      "Practical tips for lean Claude Code token usage",
+      "Debate on unintended autonomous testing loops",
+      "Interest in agentic property-based testing grows"
+    ]
+  }
+}
