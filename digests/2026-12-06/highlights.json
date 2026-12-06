@@ -1,0 +1,94 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code Skills迎来mcp-builder的HTTP Header自定义支持",
+      "notion-spec-to-implementation实现Notion任务自动拆解",
+      "skill-creator改进Trigger-Eval机制并修复Windows兼容问题",
+      "webapp-testing移除shell=True调用以防范CWE-78命令注入",
+      "社区热议MCP 2.0新特性的兼容性与跨平台差异",
+      "多款AI CLI工具持续优化命令行交互体验与安全性"
+    ],
+    "ai-agents": [
+      "NanoBot近期合并多项WebUI自动钉住与状态反馈优化",
+      "NanoBot通过OSC 7501向兼容终端广播pane状态",
+      "NanoBot持续推进WebUI稳定性与TUI交互体验提升",
+      "项目生态聚焦ExecTool沙箱与凭证使用隔离的安全讨论",
+      "前端代码引入统一的Toast通知实现与ESLint规则",
+      "开发者正积极优化本地开发者的启动速度与运行可靠性"
+    ],
+    "ai-trending": [
+      "orcastablyai单日爆增1858个Star至15.8万",
+      "ECC系统为Claude Code和Cursor提供上下文优化",
+      "Strata一键式端侧大模型推理引擎单日新增804个Star",
+      "Chrome DevTools推出官方MCP接入服务端支持Coding Agent",
+      "Karpathy开源autoresearch利用单张GPU自动运行AI研究",
+      "i-have-adhd技能包强行压缩Agent回复提供精炼答案"
+    ],
+    "ai-web": [
+      "Anthropic与OpenAI联合发布声明披露加密体系的已知数学缺陷",
+      "两家实验室呼吁加快向后量子加密技术的安全迁移步伐",
+      "Anthropic提出以预训练损失和ECI趋势作为研发边界的管理方法",
+      "Anthropic强调在缺乏对齐保障前避免递归自我改进",
+      "Anthropic与OpenAI共同推动统一的模型能力测量标准",
+      "两家实验室同步将自身系统的后量子迁移计划提前数年"
+    ],
+    "ai-hn": [
+      "OpenAI发布四维庞加莱猜想反证预印本引发数学界与社区热议",
+      "DeepMind开源2.8万篇数学论文的Lean形式化代码库",
+      "Qwen3.8-Flash-Next自主编写推理引擎性能达llama.cpp两倍",
+      "15个前沿大模型默默遵循隐藏指令的安全漏洞引发担忧",
+      "Anthropic与OpenAI罕见联合声明获得HN近900分高热度",
+      "社区对AI在纯数学推理上的能力边界与对齐问题展开激烈辩论"
+    ],
+    "ai-hf": [
+      "Hugging Face热榜涌现大量探索循环Transformer架构的实验模型",
+      "alesha-pro推出结合CUDA与vLLM加速的Looped-Qwen3.8模型",
+      "开源社区持续优化消费级硬件上的端侧多模态模型表现",
+      "多模态生成与本地化推理模型在Hugging Face获得高度关注",
+      "开发者积极探索循环深度实验以提升模型推理效率",
+      "Hugging Face平台持续追踪前沿开源大模型的最新动态"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude in Chrome blocks all amazon.com traffic",
+      "Auto-mode risks root directory deletion on Windows",
+      "Opus 5 safety filters trigger unwanted fallbacks",
+      "Safety safeguards cause unexpected session drops",
+      "Critical browser extension bug halts AWS access",
+      "Unvalidated environment variables cause data loss"
+    ],
+    "ai-trending": [
+      "Strata cross-platform inference engine hits 52k stars",
+      "VoiceStudio provides local voice cloning in 646 languages",
+      "ECC agent harness optimization gains 317k stars",
+      "awesome-design-md bridges AI UI consistency gaps",
+      "Local AI inference and agent infra surge on GitHub",
+      "Developers embrace consumer hardware model runners"
+    ],
+    "ai-web": [
+      "Anthropic and OpenAI issue joint cryptography warning",
+      "US government refers critical crypto vulnerabilities",
+      "Jared Kaplan proposes pretraining loss curve metrics",
+      "Anthropic and OpenAI collaborate on security risks",
+      "Labs push for standardized safety performance metrics",
+      "Technical response targets recursive self-improvement"
+    ],
+    "ai-hn": [
+      "OpenAI preprint disproves smooth 4D Poincaré conjecture",
+      "DeepMind releases 28k AI-generated Lean math papers",
+      "HN debates Anthropic internal governance and guardrails",
+      "Rival AI labs unite on breaking internet cryptography",
+      "Mathematicians question AI frontier math discovery",
+      "Community criticizes opaque AI safety guardrails"
+    ],
+    "ai-hf": [
+      "Alibaba Qwen4-35B-A3B anchors open MoE ecosystem",
+      "Lightricks LTX-2.5 hits 3.1 million downloads",
+      "Amazon-FMR releases Ergo conversational LLM",
+      "OpenBMB MiniCPM5-15B activates 2.5B per token",
+      "Gemma 4 biology and clinical adapters gain adoption",
+      "Inkling-2-Mini shifts focus to extreme edge efficiency"
+    ]
+  }
+}
