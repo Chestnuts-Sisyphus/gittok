@@ -1,21 +1,5 @@
 [
   {
-    "repo": "ai-infra-curriculum/ai-infra-junior-engineer-learning",
-    "desc": "AI Infrastructure Junior Engineer Learning Track - Comprehensive curriculum for entry-level ML infrastructure engineers (0-2 years experience)",
-    "stars": 273,
-    "language": "Python",
-    "topics": [
-      "learning"
-    ],
-    "source": "search",
-    "starGrowth": 1,
-    "createdAt": "2025-10-25T19:51:41Z",
-    "silentRounds": 1,
-    "bigbros": [],
-    "ts": "2026-12-07T01:04:19Z",
-    "retryCount": 1
-  },
-  {
     "repo": "Alqudimi/ml101-assignments",
     "desc": "The first assignment of the Machine Learning lectures with Dr/Eng: Omar Abu Sand — pandas-centered exercises and data workflows.",
     "stars": 19,
@@ -29,39 +13,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T22:52:51Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "amitshekhariitbhu/transformers-explained",
-    "desc": "Transformer architecture explained step by step - the full architecture, every attention variant, positional embeddings, and every layer inside a Transformer.",
-    "stars": 233,
-    "language": "",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 1,
-    "createdAt": "2026-07-08T08:48:47Z",
-    "silentRounds": 4,
-    "bigbros": [],
-    "ts": "2026-12-06T02:25:26Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "Anil-matcha/gemma-uncensored",
-    "desc": "Muapi guide to Gemma 4 abliterated API routes, model IDs, request examples, and pricing links.",
-    "stars": 1,
-    "language": "",
-    "topics": [
-      "llm-model"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-25T06:58:23Z",
-    "silentRounds": 4,
-    "bigbros": [],
-    "ts": "2026-11-25T07:41:26Z",
-    "retryCount": 1
+    "retryCount": 4
   },
   {
     "repo": "Anil-matcha/glm-uncensored",
@@ -77,7 +29,7 @@
     "silentRounds": 4,
     "bigbros": [],
     "ts": "2026-11-25T07:41:23Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "BioInfo/slopless",
@@ -93,7 +45,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T17:30:46Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "brandondatasets/cities-canada",
@@ -109,7 +61,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T20:59:43Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "bubu626/TinySpark",
@@ -125,7 +77,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T11:55:42Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "ch6vip/novel-sound",
@@ -141,7 +93,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T17:15:09Z",
-    "retryCount": 5
+    "retryCount": 1
   },
   {
     "repo": "CharmingBlaze/moonbasic",
@@ -157,7 +109,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T01:42:23Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "cncloudli/ESRwLLM",
@@ -173,7 +125,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T09:50:35Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "d3xvn/pawn",
@@ -189,7 +141,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T12:16:32Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "datPascal/Loopr",
@@ -221,7 +173,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T11:42:51Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "DukeCCY/dualsense-pad",
@@ -237,7 +189,7 @@
     "silentRounds": 13,
     "bigbros": [],
     "ts": "2026-11-04T11:47:06Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "egorthinks/git-bonsai",
@@ -253,7 +205,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T09:00:37Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "fengyiqicoder/awesome-fable-5.2",
@@ -269,7 +221,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T03:06:45Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Fernandom0468/ai-podcast-studio",
@@ -285,7 +237,20 @@
     "silentRounds": 2,
     "bigbros": [],
     "ts": "2026-11-24T21:47:18Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "ffroliva/gflow-cli",
+    "desc": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
+    "stars": 1652,
+    "language": "Python",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 106,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-07T14:54:32.924Z",
+    "retryCount": 1
   },
   {
     "repo": "finch-hedgerow/anime-champions-x-autofarm-script",
@@ -304,17 +269,17 @@
     "retryCount": 1
   },
   {
-    "repo": "flyhero/antumi",
-    "desc": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
-    "stars": 888,
-    "language": "TypeScript",
+    "repo": "flectar/mail",
+    "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "stars": 2644,
+    "language": "Rust",
     "topics": [],
     "source": "trending",
-    "starGrowth": 190,
+    "starGrowth": 268,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-04T21:45:04.564Z",
-    "retryCount": 2
+    "ts": "2026-12-07T14:54:32.924Z",
+    "retryCount": 1
   },
   {
     "repo": "gaoypeng/3dcodebench",
@@ -333,19 +298,16 @@
     "retryCount": 1
   },
   {
-    "repo": "godot-pty/gpty",
-    "desc": "Godot-based Rust multi-PTY emulator desktop application",
-    "stars": 78,
-    "language": "GDScript",
-    "topics": [
-      "knowledge-management"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-07-15T18:33:44Z",
-    "silentRounds": 1,
+    "repo": "GeorgeXie2333/usque-app",
+    "desc": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+    "stars": 631,
+    "language": "Rust",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 53,
+    "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-04T14:31:45Z",
+    "ts": "2026-12-07T14:54:32.924Z",
     "retryCount": 1
   },
   {
@@ -362,7 +324,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T01:07:40Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "GTAI-1/flow-mcp",
@@ -375,7 +337,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T21:38:58.706Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Halley-Lab/Awesome-3D-Coding",
@@ -391,7 +353,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T17:03:56Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "HenryNdubuaku/cognition-compendium",
@@ -423,7 +385,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-30T05:19:18Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "James-HoneyBadger/Time_Warp_Studio",
@@ -439,7 +401,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T04:28:02Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "jamthatcher/anime-nexus-rng-eminence-in-shadow-script-hub",
@@ -455,6 +417,19 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T00:40:07Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "jaredpalmer/kev",
+    "desc": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own",
+    "stars": 10430,
+    "language": "Python",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 143,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-07T14:54:32.924Z",
     "retryCount": 1
   },
   {
@@ -471,7 +446,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T15:07:08Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "jeffstudio-dev/Jeff-FX-forge",
@@ -492,15 +467,15 @@
   {
     "repo": "jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
-    "stars": 3492,
+    "stars": 3845,
     "language": "C++",
     "topics": [],
     "source": "trending",
     "starGrowth": 304,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-07T03:08:59.678Z",
-    "retryCount": 2
+    "ts": "2026-12-07T14:54:32.924Z",
+    "retryCount": 3
   },
   {
     "repo": "jiwoochris/artex-global",
@@ -516,7 +491,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-19T15:55:08Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "leopiney/neuralnoise",
@@ -577,23 +552,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T05:43:08Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "matinsizen/ai-3d-animator-skill",
-    "desc": "🎬 AI Agent Skill that turns any LLM into a professional 3D artist & animator — Three.js + Blender pipelines, 14 art styles, 5 rigged example models (human, cat, jet, robot, car), film-grade animation & sound design. Live demos included.",
-    "stars": 91,
-    "language": "Python",
-    "topics": [
-      "generative-art"
-    ],
-    "source": "search",
-    "starGrowth": 1,
-    "createdAt": "2026-11-04T16:43:17Z",
-    "silentRounds": 3,
-    "bigbros": [],
-    "ts": "2026-11-04T17:26:00Z",
-    "retryCount": 2
+    "retryCount": 5
   },
   {
     "repo": "matthewhamilton3141/lumen",
@@ -609,7 +568,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-11T19:28:43Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "mgtaco/terminal-lyrics",
@@ -625,7 +584,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T16:36:23Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "MingiYeom/GarmentoPIA",
@@ -673,20 +632,17 @@
     "retryCount": 1
   },
   {
-    "repo": "nexu-io/opengame",
-    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-    "stars": 5351,
-    "language": "TypeScript",
-    "topics": [
-      "game-development"
-    ],
-    "source": "search",
-    "starGrowth": 569,
-    "createdAt": "2026-11-25T10:35:45Z",
+    "repo": "OpenAEC-Foundation/open-pdf-studio",
+    "desc": "A free, open-source PDF editor for drawings: markup, measuring to scale, quantities, floor plans, review and CAD import, on Windows, macOS, Linux, Android and the web.",
+    "stars": 1473,
+    "language": "JavaScript",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 21,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-06T20:28:18Z",
-    "retryCount": 5
+    "ts": "2026-12-07T14:54:32.924Z",
+    "retryCount": 1
   },
   {
     "repo": "Orkas-AI/Orkas-VideoStudio",
@@ -734,7 +690,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T21:19:30Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Priyanshu-byte-coder/devtrack",
@@ -747,7 +703,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T03:08:59.678Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Retro-Diffusion/rd-flow-64",
@@ -763,7 +719,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-25T13:57:44Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "rinbayconra1977/mit-institute-free-ai-api",
@@ -779,7 +735,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T15:15:39Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "savaughn/pokerom-trader",
@@ -795,7 +751,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T05:11:12Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "sercontri/nookmesh",
@@ -811,7 +767,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T14:00:07Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "sjtuyinjie/Ultra-Fusion",
@@ -843,7 +799,20 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T20:31:34Z",
-    "retryCount": 5
+    "retryCount": 1
+  },
+  {
+    "repo": "storytold/photocraft",
+    "desc": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+    "stars": 83485,
+    "language": "Rust",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 207,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-07T14:54:32.924Z",
+    "retryCount": 1
   },
   {
     "repo": "surfinzap/typopo",
@@ -859,7 +828,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T21:13:07Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "tarpetos/mimvox",
@@ -875,7 +844,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T01:33:01Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Tencent/LoopForge",
@@ -891,7 +860,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T01:31:57Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "thanhquangtran/BarrierSteer",
@@ -907,7 +876,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T03:19:22Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Veronikalab/ashampoo-photo-commander-18",
@@ -955,6 +924,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T07:20:03Z",
-    "retryCount": 2
+    "retryCount": 3
   }
 ]
