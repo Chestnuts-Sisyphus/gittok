@@ -16,102 +16,6 @@
     "retryCount": 1
   },
   {
-    "repo": "aimacode/aima-csharp",
-    "desc": "C# implementations of the algorithms of Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
-    "stars": 194,
-    "language": "C#",
-    "topics": [
-      "algorithms"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2016-06-11T00:49:33Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-02T15:40:04Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "aimacode/aima-lisp",
-    "desc": "Common Lisp implementations of the algorithms of Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
-    "stars": 444,
-    "language": "Common Lisp",
-    "topics": [
-      "algorithms"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2016-02-23T19:24:45Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-02T15:41:00Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "aimacode/aima-pseudocode",
-    "desc": "Pseudocode of the algorithms of Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
-    "stars": 924,
-    "language": "",
-    "topics": [
-      "algorithms"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2016-03-09T05:32:33Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-02T08:16:33Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "AlayaDB-AI/AlayaLite",
-    "desc": "AlayaLite – A Fast, Flexible Vector Database for Everyone.",
-    "stars": 210,
-    "language": "C++",
-    "topics": [
-      "vector-db"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-03-21T08:19:31Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-04T10:53:49Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "alchemy-color/color-negative-inversion",
-    "desc": "A method for better color negative inversions in the digital domain.",
-    "stars": 64,
-    "language": "JavaScript",
-    "topics": [
-      "photography"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2024-09-10T13:18:11Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-04T10:26:09Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "alexobviously/squares",
-    "desc": "A flexible chessboard widget for Flutter",
-    "stars": 40,
-    "language": "Dart",
-    "topics": [
-      "chess"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2021-08-05T10:00:42Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-05T16:46:15Z",
-    "retryCount": 6
-  },
-  {
     "repo": "Alqudimi/ml101-assignments",
     "desc": "The first assignment of the Machine Learning lectures with Dr/Eng: Omar Abu Sand — pandas-centered exercises and data workflows.",
     "stars": 19,
@@ -125,7 +29,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T22:52:51Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "amitshekhariitbhu/transformers-explained",
@@ -173,21 +77,7 @@
     "silentRounds": 4,
     "bigbros": [],
     "ts": "2026-11-25T07:41:23Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "babygoton/WorkDaddy",
-    "desc": "WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。",
-    "stars": 3142,
-    "language": "JavaScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 78,
-    "createdAt": "2026-08-18T14:59:27Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-11-07T12:44:07.308Z",
-    "retryCount": 1
+    "retryCount": 5
   },
   {
     "repo": "BioInfo/slopless",
@@ -203,39 +93,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T17:30:46Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "Borealiscodes/roivas-manor-horror",
-    "desc": "Playable 2.5D psychological horror platformer in Q16.16 fixed-point math inspired by Little Nightmares, LittleBigPlanet & Eternal Darkness. Features sub-pixel crate platforming, shadow-alcove stealth, Watcher searchlight AI, a 480x272 CLUT8 Bayer lantern cone, 3D floating crystal, en-GB TTS, and a 32-bar cello & FM marimba OST.",
-    "stars": 0,
-    "language": "JavaScript",
-    "topics": [
-      "demoscene"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-23T08:53:20Z",
-    "silentRounds": 7,
-    "bigbros": [],
-    "ts": "2026-11-23T11:39:37Z",
     "retryCount": 2
-  },
-  {
-    "repo": "bramble-apps/echoes-pro-studio",
-    "desc": "Echoes Pro Studio by Bramble Apps — opens your Logic Pro and GarageBand projects on Linux, Windows and Mac. Alpha.",
-    "stars": 38,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-15T21:30:21Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-02T19:13:21Z",
-    "retryCount": 6
   },
   {
     "repo": "brandondatasets/cities-canada",
@@ -251,7 +109,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T20:59:43Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "bubu626/TinySpark",
@@ -267,7 +125,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T11:55:42Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "ch6vip/novel-sound",
@@ -283,7 +141,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T17:15:09Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "CharmingBlaze/moonbasic",
@@ -299,7 +157,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T01:42:23Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "cncloudli/ESRwLLM",
@@ -315,7 +173,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T09:50:35Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "d3xvn/pawn",
@@ -331,7 +189,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T12:16:32Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "datPascal/Loopr",
@@ -363,7 +221,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T11:42:51Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "DukeCCY/dualsense-pad",
@@ -379,7 +237,7 @@
     "silentRounds": 13,
     "bigbros": [],
     "ts": "2026-11-04T11:47:06Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "egorthinks/git-bonsai",
@@ -395,7 +253,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T09:00:37Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "fengyiqicoder/awesome-fable-5.2",
@@ -411,7 +269,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T03:06:45Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Fernandom0468/ai-podcast-studio",
@@ -427,7 +285,7 @@
     "silentRounds": 2,
     "bigbros": [],
     "ts": "2026-11-24T21:47:18Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "finch-hedgerow/anime-champions-x-autofarm-script",
@@ -456,7 +314,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T21:45:04.564Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "gaoypeng/3dcodebench",
@@ -472,7 +330,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T08:27:36Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "godot-pty/gpty",
@@ -504,36 +362,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T01:07:40Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "google/deepsomatic",
-    "desc": "DeepSomatic is an analysis pipeline that uses a deep neural network to call somatic variants from tumor-normal and tumor-only sequencing data.",
-    "stars": 330,
-    "language": "",
-    "topics": [
-      "bioinformatics"
-    ],
-    "source": "search",
-    "starGrowth": 1,
-    "createdAt": "2023-10-11T20:56:37Z",
-    "silentRounds": 1,
-    "bigbros": [],
-    "ts": "2026-12-01T19:01:19Z",
     "retryCount": 2
-  },
-  {
-    "repo": "grafana/agento11y",
-    "desc": "Actually Useful Agent Observability",
-    "stars": 252,
-    "language": "Go",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 19,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-05T21:38:58.706Z",
-    "retryCount": 4
   },
   {
     "repo": "GTAI-1/flow-mcp",
@@ -562,7 +391,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T17:03:56Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "HenryNdubuaku/cognition-compendium",
@@ -594,7 +423,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-30T05:19:18Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "James-HoneyBadger/Time_Warp_Studio",
@@ -610,7 +439,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T04:28:02Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "jamthatcher/anime-nexus-rng-eminence-in-shadow-script-hub",
@@ -626,7 +455,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T00:40:07Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "JaySpiffy/draft-to-take",
@@ -642,7 +471,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T15:07:08Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "jeffstudio-dev/Jeff-FX-forge",
@@ -663,15 +492,15 @@
   {
     "repo": "jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
-    "stars": 3442,
+    "stars": 3492,
     "language": "C++",
     "topics": [],
     "source": "trending",
     "starGrowth": 304,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-07T01:56:32.932Z",
-    "retryCount": 1
+    "ts": "2026-12-07T03:08:59.678Z",
+    "retryCount": 2
   },
   {
     "repo": "jiwoochris/artex-global",
@@ -687,7 +516,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-19T15:55:08Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "leopiney/neuralnoise",
@@ -703,7 +532,7 @@
     "silentRounds": 2,
     "bigbros": [],
     "ts": "2026-12-03T17:33:36Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "linguo2625469/workbuddy2api-panel",
@@ -716,7 +545,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T21:38:58.706Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "lucienhuangfu/eLLM",
@@ -732,7 +561,7 @@
     "silentRounds": 6,
     "bigbros": [],
     "ts": "2026-12-04T01:13:13Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "Malaybhai11/web-slinger-pet",
@@ -748,7 +577,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T05:43:08Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "matinsizen/ai-3d-animator-skill",
@@ -764,7 +593,7 @@
     "silentRounds": 3,
     "bigbros": [],
     "ts": "2026-11-04T17:26:00Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "matthewhamilton3141/lumen",
@@ -780,7 +609,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-11T19:28:43Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mgtaco/terminal-lyrics",
@@ -796,7 +625,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T16:36:23Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "MingiYeom/GarmentoPIA",
@@ -812,7 +641,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T17:30:42Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "misakano7545/workbuddy2api-panel",
@@ -825,7 +654,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T21:38:58.706Z",
-    "retryCount": 5
+    "retryCount": 1
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -841,7 +670,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "nexu-io/opengame",
@@ -857,7 +686,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T20:28:18Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Orkas-AI/Orkas-VideoStudio",
@@ -873,7 +702,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T10:05:07Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "ovis-sh/ovis",
@@ -892,22 +721,6 @@
     "retryCount": 1
   },
   {
-    "repo": "pablocaeg/sloptotal",
-    "desc": "Open-source AI text detector and ChatGPT detector: 23 engines, one calibrated score, every number measured on a public benchmark. Self-hosted, runs on CPU.",
-    "stars": 182,
-    "language": "Python",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-03-21T22:43:56Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T20:33:47Z",
-    "retryCount": 6
-  },
-  {
     "repo": "Planet-NULLCAST/curriculum",
     "desc": "Free curriculum platform - for devs who like to learn web development!",
     "stars": 26,
@@ -921,20 +734,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T21:19:30Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Priyanshu-byte-coder/devtrack",
     "desc": "Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks &amp; goals.",
-    "stars": 394,
+    "stars": 395,
     "language": "TypeScript",
     "topics": [],
     "source": "trending",
     "starGrowth": 12,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-07T01:56:32.932Z",
-    "retryCount": 4
+    "ts": "2026-12-07T03:08:59.678Z",
+    "retryCount": 5
   },
   {
     "repo": "Retro-Diffusion/rd-flow-64",
@@ -950,7 +763,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-25T13:57:44Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "rinbayconra1977/mit-institute-free-ai-api",
@@ -982,7 +795,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T05:11:12Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "sercontri/nookmesh",
@@ -998,7 +811,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T14:00:07Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "sjtuyinjie/Ultra-Fusion",
@@ -1014,7 +827,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-27T10:31:43Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "stonemillkeystone33/nsp-box-emulator-x64",
@@ -1030,7 +843,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T20:31:34Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "surfinzap/typopo",
@@ -1046,7 +859,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T21:13:07Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "tarpetos/mimvox",
@@ -1062,7 +875,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T01:33:01Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Tencent/LoopForge",
@@ -1078,7 +891,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T01:31:57Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "thanhquangtran/BarrierSteer",
@@ -1094,7 +907,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T03:19:22Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Veronikalab/ashampoo-photo-commander-18",
@@ -1110,7 +923,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-03T23:59:58Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "vibevalleyhq/vibevalley",
@@ -1142,6 +955,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T07:20:03Z",
-    "retryCount": 1
+    "retryCount": 2
   }
 ]
