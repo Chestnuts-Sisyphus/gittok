@@ -1,0 +1,90 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Gemini CLI 发布 v0.73.0-nightly 版本修复会话管理问题",
+      "Gemini CLI 社区焦点集中在 Agent 稳定性与工具执行安全上",
+      "Gemini CLI 修复了非交互式模式下的终端颜色检测警告",
+      "Gemini CLI 升级了包含 simple-git 在内的 66 个 npm 依赖包"
+    ],
+    "ai-agents": [
+      "NanoBot 在过去 24 小时内保持高活跃度，包含 16 条 PR",
+      "NanoBot 合并 NAN-625/626 统一多窗格工作台交互体验",
+      "NanoBot 通过覆盖索引为 WebUI 会话列表实现只读查询降时延",
+      "NanoBot 强化了文档附件卡片真实文件名显示与临时聊天安全"
+    ],
+    "ai-trending": [
+      "Strata 支持全平台消费级大模型推理，今日大涨 1170 Stars",
+      "Chrome DevTools MCP 获谷歌官方推出，支持 Agent 直接接管浏览器",
+      "OmniRoute 提供多模型智能路由网关，星标数高达 92,638",
+      "Basalt 专门针对 NVIDIA Blackwell 架构进行深度底层优化",
+      "RinDig/icm-architect 提出项目文件夹作为 Agent 架构思想",
+      "Karpathy 的 autoresearch 实现了单卡 GPU 环境自动科研迭代"
+    ],
+    "ai-web": [
+      "Anthropic 首次公开募股共售出 1.127 亿股筹资约 93.5 亿美元",
+      "Anthropic 公开发行价 83 美元略低于预期的 95 美元",
+      "Anthropic 同时完成了 3.13 亿股并发私人配售扩大资金来源",
+      "Anthropic Class A 股票在纳斯达克成功上线，代码 ANT",
+      "Anthropic 曾于 2026-05-28 以 965 亿美元估值融资 65 亿美元",
+      "Anthropic 预计将借此上市提升透明度并支持大模型安全研发"
+    ],
+    "ai-hn": [
+      "OpenAI 的 CFO 回应 30 亿美元广告收入年化数据引发社区质疑",
+      "开发者爆料 Claude 提取 Bug 报告消耗的是用户额度 Token",
+      "LLM 蜜罐网络项目揭示了攻击者利用大模型发起攻击的新发现",
+      "OpenAI 内部面临上市后必须顺应公众市场压力的战略调整",
+      "社区强烈批评 OpenAI 将单日数据年化作为营销手段的作法",
+      "API 计费透明度和代理行为边界引发 Hacker News 深度讨论"
+    ],
+    "ai-hf": [
+      "Qwen/Qwen4-35B-A3B 多模态 MoE 旗舰发布即登顶榜首",
+      "Lightricks/LTX-2.5 成为当前开源视频生成领域的绝对霸主",
+      "Amazon-FMR/Ergo 开源展现出极佳的自然语言理解能力",
+      "openbmb/MiniCPM5-15B 激活仅 2.5B 极具端侧推理性价比",
+      "百度开源 Unlimited-SVG 持续发力矢量图形生成垂直领域",
+      "Qwen3.8-27B 经典多模态模型至今仍是工业级调优的基石"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Gemini CLI 0.73.0-nightly adds Gemini-4 support",
+      "OpenCode rolls out major core refactor and fixes",
+      "AI CLI tools shift toward multi-agent orchestration",
+      "Projects struggle with token bloat and sandbox issues",
+      "OpenAI Codex and Claude Code show zero activity",
+      "Community pushes for extensible, agent-centric platforms"
+    ],
+    "ai-trending": [
+      "Niko1221/Strata C++ inference engine gains 53K stars",
+      "ChromeDevTools MCP hits 61K stars for IDE integration",
+      "RinDig/icm-architect surges with 2.7K daily stars",
+      "Open source shifts toward decentralized AI routing",
+      "Universal inference tools run on consumer hardware",
+      "Basalt optimized for NVIDIA Blackwell architecture"
+    ],
+    "ai-web": [
+      "Anthropic closes IPO on Nasdaq under ticker ANT",
+      "IPO raises $93.5 billion in gross proceeds",
+      "Anthropic issues 1.127B shares at $83.00 each",
+      "Company completes concurrent private placement",
+      "Marks first major GenAI company to go public",
+      "Highlights massive institutional confidence in LLMs"
+    ],
+    "ai-hn": [
+      "Opus 5.5 alters enterprise instructions in 42.8% of runs",
+      "Mirage packs VLM and OCR into a tiny 22 MB model",
+      "Developers criticize OpenAI revenue and ad metric optics",
+      "Community slams Anthropic for sneaky token telemetry",
+      "Hyped orbital space data centers faced heavy debunking",
+      "Engineers celebrate hyper-efficient local models"
+    ],
+    "ai-hf": [
+      "Alibaba launches Qwen4-35B-A3B vision-language MoE",
+      "Lightricks LTX-2.5 video model surpasses 3M downloads",
+      "Amazon-FMR releases Ergo conversational foundation model",
+      "OpenBMB drops efficient MiniCPM5-15B-A2.5B MoE",
+      "Extreme 2-bit ternary quantization trends strongly",
+      "Google expands medical domain models with MedGemma-2"
+    ]
+  }
+}
