@@ -1,21 +1,5 @@
 [
   {
-    "repo": "abdiraimov-otabek/dashboard-design-skill",
-    "desc": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards.",
-    "stars": 1386,
-    "language": "Shell",
-    "topics": [
-      "data-visualization"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-10-20T06:20:46Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-03T10:11:12Z",
-    "retryCount": 1
-  },
-  {
     "repo": "aimacode/aima-csharp",
     "desc": "C# implementations of the algorithms of Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
     "stars": 194,
@@ -29,7 +13,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T15:40:04Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "alchemy-color/color-negative-inversion",
@@ -48,22 +32,6 @@
     "retryCount": 1
   },
   {
-    "repo": "alexobviously/squares",
-    "desc": "A flexible chessboard widget for Flutter",
-    "stars": 40,
-    "language": "Dart",
-    "topics": [
-      "chess"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2021-08-05T10:00:42Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-07T16:17:25Z",
-    "retryCount": 1
-  },
-  {
     "repo": "Alqudimi/ml101-assignments",
     "desc": "The first assignment of the Machine Learning lectures with Dr/Eng: Omar Abu Sand — pandas-centered exercises and data workflows.",
     "stars": 19,
@@ -77,7 +45,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T22:52:51Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Anil-matcha/glm-uncensored",
@@ -176,22 +144,6 @@
     "retryCount": 1
   },
   {
-    "repo": "brandondatasets/cities-canada",
-    "desc": "List of cities in Canada.",
-    "stars": 4,
-    "language": "Python",
-    "topics": [
-      "travel"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2023-04-29T16:04:45Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-04T20:59:43Z",
-    "retryCount": 6
-  },
-  {
     "repo": "brunnojob/plc-modbus-safety-controller",
     "desc": "IEC 61131-3 safety state machine with Modbus command map and deterministic simulator tests.",
     "stars": 35,
@@ -205,55 +157,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T00:30:08Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "bubu626/TinySpark",
-    "desc": "轻松上手大模型结构的修改，创造属于自己的模型，领悟语言的真谛",
-    "stars": 14,
-    "language": "Python",
-    "topics": [
-      "llm-model"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-03-19T13:14:46Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-04T11:55:42Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "ch6vip/novel-sound",
-    "desc": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
-    "stars": 1926,
-    "language": "Dart",
-    "topics": [
-      "ebook"
-    ],
-    "source": "search",
-    "starGrowth": 32,
-    "createdAt": "2026-09-01T18:58:43Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-04T17:15:09Z",
     "retryCount": 2
-  },
-  {
-    "repo": "CharmingBlaze/moonbasic",
-    "desc": "moonBASIC — modern BASIC for 2D/3D games. Download IDE + runtime + docs. No Go required.",
-    "stars": 91,
-    "language": "Python",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-04-03T13:22:50Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-08T00:32:07Z",
-    "retryCount": 6
   },
   {
     "repo": "ChetasLua/pelican-ride",
@@ -288,38 +192,6 @@
     "retryCount": 1
   },
   {
-    "repo": "cncloudli/ESRwLLM",
-    "desc": "All-in-one subtitle generation tool integrating English transcription + subtitle segmentation + translation. All processing supports fully offline operation.",
-    "stars": 0,
-    "language": "Python",
-    "topics": [
-      "llm-model"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-06T09:41:50Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T09:50:35Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "d3xvn/pawn",
-    "desc": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-    "stars": 94,
-    "language": "Python",
-    "topics": [
-      "chess"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-06T10:39:07Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T12:16:32Z",
-    "retryCount": 6
-  },
-  {
     "repo": "datPascal/Loopr",
     "desc": "Loopr Longevity, the open-source longevity app for iPhone. Your band, Apple Health, food, protocols and blood tests, kept on the phone.",
     "stars": 48,
@@ -334,22 +206,6 @@
     "bigbros": [],
     "ts": "2026-11-09T13:57:35Z",
     "retryCount": 1
-  },
-  {
-    "repo": "Donglai-Wang/scholar-board",
-    "desc": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
-    "stars": 448,
-    "language": "TypeScript",
-    "topics": [
-      "note-taking"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-30T11:44:24Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-05T11:42:51Z",
-    "retryCount": 6
   },
   {
     "repo": "doom40k/photography-blog",
@@ -381,23 +237,7 @@
     "silentRounds": 13,
     "bigbros": [],
     "ts": "2026-11-04T11:47:06Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "egorthinks/git-bonsai",
-    "desc": "Your code grows. So does your tree.",
-    "stars": 47,
-    "language": "TypeScript",
-    "topics": [
-      "procedural-generation"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-07-11T14:34:47Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T09:00:37Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "excepterr/asciieye",
@@ -429,7 +269,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T08:59:07Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "fengyiqicoder/awesome-fable-5.2",
@@ -445,7 +285,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T02:27:32Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "Fernandom0468/ai-podcast-studio",
@@ -490,7 +330,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T00:21:20Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "gaoypeng/3dcodebench",
@@ -506,7 +346,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T08:27:36Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "GeorgeXie2333/usque-app",
@@ -535,7 +375,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T01:07:40Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "GTAI-1/flow-mcp",
@@ -548,23 +388,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T21:38:58.706Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "Halley-Lab/Awesome-3D-Coding",
-    "desc": "A curated collection of benchmarks, datasets, models, and agents for creating and editing 3D content through executable code.",
-    "stars": 113,
-    "language": "",
-    "topics": [
-      "procedural-generation"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-20T02:36:37Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-07T05:04:07Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "HenryNdubuaku/cognition-compendium",
@@ -580,7 +404,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-30T01:26:38Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "HenryNdubuaku/intelligent-systems-compendium",
@@ -596,7 +420,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-30T05:19:18Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "HKUDS/Game-Anything",
@@ -631,22 +455,6 @@
     "retryCount": 1
   },
   {
-    "repo": "James-HoneyBadger/Time_Warp_Studio",
-    "desc": "A modern development studio for ten classic programming languages, with native interpreters, debugger, turtle graphics, lessons and hands-on computing education.",
-    "stars": 25,
-    "language": "C++",
-    "topics": [
-      "retrocomputing"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-10-09T01:06:28Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T04:28:02Z",
-    "retryCount": 6
-  },
-  {
     "repo": "jamthatcher/anime-nexus-rng-eminence-in-shadow-script-hub",
     "desc": "Anime Nexus RNG : EMINENCE IN SHADOW — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.3.2).",
     "stars": 170,
@@ -660,23 +468,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T00:40:07Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "JaySpiffy/draft-to-take",
-    "desc": "Open-source local-first AI script-to-audio & storyboard studio for Windows & Docker — powered by IndexTTS2, Qwen, OmniVoice, MOSS-SFX, ACE-Step, and Whisper.",
-    "stars": 78,
-    "language": "Python",
-    "topics": [
-      "podcast"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-05-04T21:47:28Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T15:07:08Z",
-    "retryCount": 6
+    "retryCount": 4
   },
   {
     "repo": "jesdga95/basalt",
@@ -705,7 +497,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-19T15:55:08Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Kazama-Suichiku/Houdini-Agent",
@@ -721,7 +513,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T17:25:58Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "leopiney/neuralnoise",
@@ -737,7 +529,7 @@
     "silentRounds": 2,
     "bigbros": [],
     "ts": "2026-12-08T00:46:55Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "lhz56/bento",
@@ -766,7 +558,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T21:38:58.706Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "lucienhuangfu/eLLM",
@@ -782,23 +574,7 @@
     "silentRounds": 6,
     "bigbros": [],
     "ts": "2026-12-04T01:13:13Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "Malaybhai11/web-slinger-pet",
-    "desc": "A pixel-art web pet that swings from real webpage buttons and headings. Zero runtime dependencies, built with TypeScript and Canvas 2D.",
-    "stars": 67,
-    "language": "TypeScript",
-    "topics": [
-      "creative-coding"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-08-02T16:33:58Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T05:43:08Z",
-    "retryCount": 6
+    "retryCount": 3
   },
   {
     "repo": "matthewhamilton3141/lumen",
@@ -814,7 +590,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-11T19:28:43Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "maurymarkowitz/RetroFOCAL",
@@ -830,23 +606,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-03T18:35:08Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "mgtaco/terminal-lyrics",
-    "desc": "Perfectly synced giant block lyrics in your terminal",
-    "stars": 17,
-    "language": "Rust",
-    "topics": [
-      "ascii-art"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-08-23T19:35:29Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-05T16:36:23Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "MingiYeom/GarmentoPIA",
@@ -862,7 +622,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T17:30:42Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "misakano7545/workbuddy2api-panel",
@@ -875,7 +635,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T21:38:58.706Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -891,7 +651,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "OpenAEC-Foundation/open-pdf-studio",
@@ -936,7 +696,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T10:05:07Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "ovis-sh/ovis",
@@ -952,23 +712,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T03:09:03Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "Planet-NULLCAST/curriculum",
-    "desc": "Free curriculum platform - for devs who like to learn web development!",
-    "stars": 26,
-    "language": "JavaScript",
-    "topics": [
-      "course"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2021-04-06T07:22:17Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T21:19:30Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "Retro-Diffusion/rd-flow-64",
@@ -984,7 +728,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-25T13:57:44Z",
-    "retryCount": 5
+    "retryCount": 1
   },
   {
     "repo": "rinbayconra1977/mit-institute-free-ai-api",
@@ -1000,39 +744,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T15:15:39Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "savaughn/pokerom-trader",
-    "desc": "A Pokemon trading app for save files for Generations 1 and 2",
-    "stars": 8,
-    "language": "C",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2023-09-22T04:37:24Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T05:11:12Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "sercontri/nookmesh",
-    "desc": "Private, secure and self-hosted real-time location sharing with OwnTracks, MQTT and GeoJSON APIs.",
-    "stars": 4,
-    "language": "Python",
-    "topics": [
-      "travel"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-05-22T18:56:40Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T14:00:07Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "sjtuyinjie/Ultra-Fusion",
@@ -1048,7 +760,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-27T10:31:43Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "stonemillkeystone33/nsp-box-emulator-x64",
@@ -1064,39 +776,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T20:31:34Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "surfinzap/typopo",
-    "desc": "Fix frequent microtypography errors in multiple languages. Write neat texts without bothering about typography rules. Typopo works for English, German, Slovak, Czech and Rusyn language.",
-    "stars": 104,
-    "language": "JavaScript",
-    "topics": [
-      "english"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2015-11-18T21:36:44Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-07T06:32:01Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "tarpetos/mimvox",
-    "desc": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.",
-    "stars": 1085,
-    "language": "Rust",
-    "topics": [
-      "mobile"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-12T15:21:16Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-08T03:08:04Z",
-    "retryCount": 6
+    "retryCount": 3
   },
   {
     "repo": "teguhrianto/Responsive-Mikrotik-Template",
@@ -1112,7 +792,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T16:07:40Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Tencent/LoopForge",
@@ -1128,23 +808,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T03:04:38Z",
-    "retryCount": 5
-  },
-  {
-    "repo": "thanhquangtran/BarrierSteer",
-    "desc": "BarrierSteer: LLM Safety via Learning Barrier Steering",
-    "stars": 6,
-    "language": "Python",
-    "topics": [
-      "llm-model"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-03-06T13:16:38Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-06T03:19:22Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "Veronikalab/ashampoo-photo-commander-18",
@@ -1160,7 +824,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-03T23:59:58Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "vibevalleyhq/vibevalley",
@@ -1176,7 +840,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-04T20:11:00Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "wish-motion/skills",
@@ -1192,7 +856,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T02:44:29Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "yungSNAT/ApollinaireASCII",
@@ -1208,6 +872,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T00:32:14Z",
-    "retryCount": 4
+    "retryCount": 5
   }
 ]
