@@ -13,7 +13,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T15:40:04Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "Alqudimi/ml101-assignments",
@@ -29,7 +29,39 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T22:52:51Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "amirmushichge/cinematic-scroll-prompt-kit",
+    "desc": "Reusable AI prompt and project brief system for cinematic scroll-driven 2.5D websites.",
+    "stars": 238,
+    "language": "",
+    "topics": [
+      "creative-coding"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-07-17T20:16:38Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T13:37:23Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "amirmushichge/world-cup-letter-flags",
+    "desc": "Interactive typographic flags built from the 2026 World Cup final four squads.",
+    "stars": 98,
+    "language": "JavaScript",
+    "topics": [
+      "creative-coding"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-07-14T19:53:06Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T13:37:57Z",
+    "retryCount": 1
   },
   {
     "repo": "Anil-matcha/glm-uncensored",
@@ -45,22 +77,6 @@
     "silentRounds": 4,
     "bigbros": [],
     "ts": "2026-11-25T07:41:23Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "AT1URI/BuildSite",
-    "desc": "🏡 Your GitHub Builds Your Home. Turn verified commits into a photorealistic, evolving luxury villa inside your profile README.",
-    "stars": 45,
-    "language": "Python",
-    "topics": [
-      "procedural-generation"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-06T16:52:14Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-11-27T12:29:50Z",
     "retryCount": 1
   },
   {
@@ -76,8 +92,8 @@
     "createdAt": "2026-06-30T01:36:49Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T06:06:30Z",
-    "retryCount": 2
+    "ts": "2026-12-08T22:46:41Z",
+    "retryCount": 3
   },
   {
     "repo": "BioInfo/slopless",
@@ -93,7 +109,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T17:30:46Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "bowang-lab/BioReason",
@@ -109,23 +125,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T03:16:43Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "bramble-apps/echoes-pro-studio",
-    "desc": "Echoes Pro Studio by Bramble Apps — opens your Logic Pro and GarageBand projects on Linux, Windows and Mac. Alpha.",
-    "stars": 41,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-15T21:30:21Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-02T19:13:21Z",
-    "retryCount": 1
+    "retryCount": 3
   },
   {
     "repo": "brandondatasets/cities-canada",
@@ -141,23 +141,55 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T20:59:43Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
-    "repo": "brunnojob/plc-modbus-safety-controller",
-    "desc": "IEC 61131-3 safety state machine with Modbus command map and deterministic simulator tests.",
-    "stars": 35,
-    "language": "C++",
+    "repo": "bubu626/TinySpark",
+    "desc": "轻松上手大模型结构的修改，创造属于自己的模型，领悟语言的真谛",
+    "stars": 19,
+    "language": "Python",
     "topics": [
-      "english"
+      "llm-model"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-09-29T13:24:37Z",
+    "createdAt": "2026-03-19T13:14:46Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T00:30:08Z",
-    "retryCount": 4
+    "ts": "2026-12-04T11:55:42Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "build123d/build123d",
+    "desc": "A python CAD programming library",
+    "stars": 4018,
+    "language": "Python",
+    "topics": [
+      "3d-printing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2022-07-05T23:38:40Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T18:56:06Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Butter-Creatives/wrap-anything",
+    "desc": "Agent skill that turns any data into Wrapped-style year-in-review videos. Works with Claude Code, Codex, Cursor.",
+    "stars": 126,
+    "language": "HTML",
+    "topics": [
+      "creative-coding"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-30T13:09:34Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-04T18:52:59Z",
+    "retryCount": 1
   },
   {
     "repo": "CharmingBlaze/moonbasic",
@@ -173,7 +205,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T00:32:07Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "christianhaitian/dArkOS",
@@ -189,6 +221,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T14:43:04Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "clever-mechanisms/bambu-bar",
+    "desc": "Native macOS, Windows & Linux (GNOME, KDE Plasma, Omarchy) menu bar & tray monitor for Bambu Lab 3D printers: progress, floating camera, desktop widgets, AMS grams, multi-printer & alerts over LAN.",
+    "stars": 256,
+    "language": "C#",
+    "topics": [
+      "3d-printing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-22T09:33:07Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T13:08:34Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "cncloudli/ESRwLLM",
+    "desc": "All-in-one subtitle generation tool integrating English transcription + subtitle segmentation + translation. All processing supports fully offline operation.",
+    "stars": 0,
+    "language": "Python",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-06T09:41:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-06T09:50:35Z",
     "retryCount": 1
   },
   {
@@ -197,31 +261,32 @@
     "stars": 304,
     "language": "Python",
     "topics": [
-      "transformers"
+      "transformers",
+      "chess"
     ],
     "source": "search",
     "starGrowth": 0,
     "createdAt": "2026-12-06T10:39:07Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-06T12:16:32Z",
-    "retryCount": 2
+    "ts": "2026-12-08T19:37:20Z",
+    "retryCount": 3
   },
   {
-    "repo": "datPascal/Loopr",
-    "desc": "Loopr Longevity, the open-source longevity app for iPhone. Your band, Apple Health, food, protocols and blood tests, kept on the phone.",
-    "stars": 48,
-    "language": "Swift",
+    "repo": "dKruger93/spectrasonics-omnisphere-2-pro",
+    "desc": "Spectrasonics Omnisphere 2.8 Crack, STEAM Library & Keygen",
+    "stars": 30,
+    "language": "C++",
     "topics": [
-      "fitness"
+      "music-production"
     ],
     "source": "search",
-    "starGrowth": 2,
-    "createdAt": "2026-10-09T00:32:39Z",
+    "starGrowth": 0,
+    "createdAt": "2026-12-07T15:37:42Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-11-09T13:57:35Z",
-    "retryCount": 2
+    "ts": "2026-12-08T14:45:05Z",
+    "retryCount": 1
   },
   {
     "repo": "Donglai-Wang/scholar-board",
@@ -237,7 +302,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T11:42:51Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "doom40k/photography-blog",
@@ -253,7 +318,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T05:38:41Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "DukeCCY/dualsense-pad",
@@ -269,7 +334,7 @@
     "silentRounds": 13,
     "bigbros": [],
     "ts": "2026-11-04T11:47:06Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "egorthinks/git-bonsai",
@@ -285,23 +350,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T09:00:37Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "excepterr/asciieye",
-    "desc": "Procedural gothic ASCII eye that tracks u cursor",
-    "stars": 53,
-    "language": "Rust",
-    "topics": [
-      "procedural-generation"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-05T00:30:19Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-07T15:26:53Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "FareedKhan-dev/thirty-agents",
@@ -317,7 +366,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-02T08:59:07Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "fengyiqicoder/awesome-fable-5.2",
@@ -332,7 +381,7 @@
     "createdAt": "2026-11-10T13:56:30Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T06:30:50Z",
+    "ts": "2026-12-08T14:39:34Z",
     "retryCount": 1
   },
   {
@@ -349,7 +398,7 @@
     "silentRounds": 2,
     "bigbros": [],
     "ts": "2026-11-24T21:47:18Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "ffroliva/gflow-cli",
@@ -362,7 +411,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T03:16:37.959Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "gaoypeng/3dcodebench",
@@ -378,7 +427,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T08:27:36Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "goodnight000/api-anything",
@@ -393,8 +442,8 @@
     "createdAt": "2026-09-27T11:44:26Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-07T01:07:40Z",
-    "retryCount": 1
+    "ts": "2026-12-09T00:20:49Z",
+    "retryCount": 2
   },
   {
     "repo": "GTAI-1/flow-mcp",
@@ -422,8 +471,24 @@
     "createdAt": "2026-11-20T02:36:37Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-07T05:04:07Z",
-    "retryCount": 2
+    "ts": "2026-12-08T15:54:56Z",
+    "retryCount": 3
+  },
+  {
+    "repo": "hectorm/chafa-wasm",
+    "desc": "Chafa WebAssembly module to convert images to text.",
+    "stars": 88,
+    "language": "JavaScript",
+    "topics": [
+      "ascii-art"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-12-04T19:49:45Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T15:05:20Z",
+    "retryCount": 1
   },
   {
     "repo": "HenryNdubuaku/cognition-compendium",
@@ -439,7 +504,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-30T01:26:38Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "HenryNdubuaku/intelligent-systems-compendium",
@@ -455,23 +520,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-30T05:19:18Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "HKUDS/Game-Anything",
-    "desc": "Game-Anything: Play Games. Learn Anything",
-    "stars": 2589,
-    "language": "JavaScript",
-    "topics": [
-      "game-development"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-06T05:12:35Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-07T16:57:24Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "HoneyBadgerUniverseLLC/Time_Warp_Studio",
@@ -519,7 +568,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T15:07:08Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "jesdga95/basalt",
@@ -547,8 +596,8 @@
     "createdAt": "2026-02-10T12:36:39Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T06:17:08Z",
-    "retryCount": 1
+    "ts": "2026-12-08T14:58:35Z",
+    "retryCount": 2
   },
   {
     "repo": "keptaduona/wickline",
@@ -563,8 +612,8 @@
     "createdAt": "2026-11-13T09:14:09Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-07T11:47:35Z",
-    "retryCount": 2
+    "ts": "2026-12-08T18:23:50Z",
+    "retryCount": 3
   },
   {
     "repo": "leopiney/neuralnoise",
@@ -579,8 +628,8 @@
     "createdAt": "2024-10-11T18:29:42Z",
     "silentRounds": 2,
     "bigbros": [],
-    "ts": "2026-12-08T00:46:55Z",
-    "retryCount": 5
+    "ts": "2026-12-08T16:24:47Z",
+    "retryCount": 6
   },
   {
     "repo": "lhz56/bento",
@@ -596,8 +645,8 @@
     "createdAt": "2026-11-09T19:22:00Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T05:04:23Z",
-    "retryCount": 1
+    "ts": "2026-12-08T20:48:10Z",
+    "retryCount": 2
   },
   {
     "repo": "linguo2625469/workbuddy2api-panel",
@@ -610,7 +659,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T21:38:58.706Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "lucienhuangfu/eLLM",
@@ -626,7 +675,7 @@
     "silentRounds": 6,
     "bigbros": [],
     "ts": "2026-12-04T01:13:13Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Malaybhai11/web-slinger-pet",
@@ -642,7 +691,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T05:43:08Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "mannietech15/system-design-mastery",
+    "desc": "Ace your system design interview by running the systems, not memorizing diagrams. 26 concepts (rate limiters to Raft to capacity estimation), each about 150 lines of tested, zero-dependency Python, plus 4 end-to-end designs, 11 mock interviews, a 4-week study plan and 208 Anki flashcards.",
+    "stars": 299,
+    "language": "Python",
+    "topics": [
+      "backend"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-30T23:41:17Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-07T22:17:53Z",
+    "retryCount": 1
   },
   {
     "repo": "matthewhamilton3141/lumen",
@@ -674,7 +739,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-03T18:35:08Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "mgtaco/terminal-lyrics",
@@ -690,7 +755,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T16:36:23Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "mifsopo1/MifBlender",
+    "desc": "Free Blender MCP server and add-on: 737 typed tools for AI-assisted 3D modeling, sculpting, rigging, animation and rendering in a running Blender 3.6-5.3. Works with Claude, Codex, Cursor and other MCP clients. Windows and macOS.",
+    "stars": 206,
+    "language": "Python",
+    "topics": [
+      "3d-printing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-09T15:43:59Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-07T22:11:32Z",
+    "retryCount": 1
   },
   {
     "repo": "MingiYeom/GarmentoPIA",
@@ -706,7 +787,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T17:30:42Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "misakano7545/workbuddy2api-panel",
@@ -734,8 +815,8 @@
     "createdAt": "2024-11-14T17:49:21Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T06:35:32Z",
-    "retryCount": 2
+    "ts": "2026-12-08T23:41:46Z",
+    "retryCount": 3
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -751,20 +832,39 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 5
+    "retryCount": 1
   },
   {
-    "repo": "OpenAEC-Foundation/open-pdf-studio",
-    "desc": "A free, open-source PDF editor for drawings: markup, measuring to scale, quantities, floor plans, review and CAD import, on Windows, macOS, Linux, Android and the web.",
-    "stars": 1482,
-    "language": "JavaScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 17,
+    "repo": "NellInc/Janus",
+    "desc": "JANUS: Universal clean-room binary recompilation & ABI transposition matrix (1973 to 2026+). 32 CPU ISAs, 56 formats, 144 targets, proved first on hardware drivers, firmware & DSP plugins.",
+    "stars": 24,
+    "language": "Python",
+    "topics": [
+      "retrocomputing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-03-27T13:18:14Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T03:16:37.959Z",
-    "retryCount": 2
+    "ts": "2026-12-09T00:04:56Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "openbnb-org/mcp-server-airbnb",
+    "desc": "MCP server for searching Airbnb listings. Runs locally; hosted version at openbnb.ai",
+    "stars": 573,
+    "language": "TypeScript",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-03-10T00:20:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T08:47:34Z",
+    "retryCount": 1
   },
   {
     "repo": "OpenJAC/JenaAtomicCalculator.jl",
@@ -779,7 +879,39 @@
     "createdAt": "2019-02-13T12:53:19Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-07T21:03:22Z",
+    "ts": "2026-12-08T17:38:55Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "OpenRaiser/SeqStudio",
+    "desc": "🧬 SeqStudio: Generative reasoning system for protein functional annotation",
+    "stars": 8,
+    "language": "Python",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-04-15T11:18:45Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-04T09:49:52Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "OrangeOrcaDraws/gemini-chan-antigravity-pet",
+    "desc": "Gemini-chan native sidebar & desktop pet plugin for Google Antigravity — 29 VP9 WebM animations, live Model Quota & CTX dual rings, EN/中文/日本語, zero prompt tokens.",
+    "stars": 181,
+    "language": "JavaScript",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-07T12:33:57Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T14:38:20Z",
     "retryCount": 1
   },
   {
@@ -796,7 +928,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T10:05:07Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "ovis-sh/ovis",
@@ -811,7 +943,7 @@
     "createdAt": "2026-09-17T18:52:07Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T06:35:43Z",
+    "ts": "2026-12-08T23:58:19Z",
     "retryCount": 1
   },
   {
@@ -828,7 +960,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T20:33:47Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "paulilaaso/bit",
+    "desc": "CLI / TUI Logo Designer + ANSI Font Library with Gradients, Shadows, and Multi-Format Export",
+    "stars": 440,
+    "language": "Go",
+    "topics": [
+      "ascii-art"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-10-27T17:17:28Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T22:50:22Z",
+    "retryCount": 1
   },
   {
     "repo": "Planet-NULLCAST/curriculum",
@@ -844,7 +992,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T21:19:30Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Retro-Diffusion/rd-flow-64",
@@ -860,7 +1008,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-25T13:57:44Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "rinbayconra1977/mit-institute-free-ai-api",
@@ -876,6 +1024,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T15:15:39Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "ruanchaves/napolab",
+    "desc": "The Natural Portuguese Language Benchmark (Napolab). Stay up to date with the latest advancements in Portuguese language models and their performance across carefully curated Portuguese language tasks.",
+    "stars": 71,
+    "language": "Python",
+    "topics": [
+      "english"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-03-29T12:10:14Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T20:45:15Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "RuruChess/ruru-chess",
+    "desc": "Free, open-source chess database & analysis app for Windows, macOS & Linux. Opens PGN/CBH/CBV/SI4, local Stockfish/Lc0/Maia Game Review Coach, PDF/EPUB Book to DB, OTB tournament finder (with filters) & live shared study with camera, mic and more.",
+    "stars": 37,
+    "language": "TypeScript",
+    "topics": [
+      "chess"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-23T22:14:02Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-09T00:10:25Z",
     "retryCount": 1
   },
   {
@@ -892,7 +1072,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T05:11:12Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "sercontri/nookmesh",
@@ -908,7 +1088,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T14:00:07Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "sjtuyinjie/Ultra-Fusion",
@@ -924,7 +1104,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-27T10:31:43Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "stonemillkeystone33/nsp-box-emulator-x64",
@@ -940,7 +1120,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T20:31:34Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "surfinzap/typopo",
@@ -956,7 +1136,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T06:32:01Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "tarpetos/mimvox",
@@ -971,8 +1151,8 @@
     "createdAt": "2026-11-12T15:21:16Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T03:08:04Z",
-    "retryCount": 2
+    "ts": "2026-12-08T16:20:18Z",
+    "retryCount": 3
   },
   {
     "repo": "teguhrianto/Responsive-Mikrotik-Template",
@@ -988,7 +1168,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T16:07:40Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Tencent/LoopForge",
@@ -1003,7 +1183,23 @@
     "createdAt": "2026-07-28T03:51:01Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T06:28:34Z",
+    "ts": "2026-12-08T18:37:19Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "thanhquangtran/BarrierSteer",
+    "desc": "BarrierSteer: LLM Safety via Learning Barrier Steering",
+    "stars": 6,
+    "language": "Python",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-03-06T13:16:38Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-06T03:19:22Z",
     "retryCount": 1
   },
   {
@@ -1020,7 +1216,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-03T23:59:58Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "vibevalleyhq/vibevalley",
@@ -1036,7 +1232,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-04T20:11:00Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "wish-motion/skills",
@@ -1052,6 +1248,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T02:44:29Z",
-    "retryCount": 4
+    "retryCount": 5
   }
 ]
