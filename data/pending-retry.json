@@ -1,21 +1,5 @@
 [
   {
-    "repo": "640-KB/GLaBIOS",
-    "desc": "A modern, scratch-built, open-source (GPLv3) alternative ROM BIOS for PC, XT, 8088 Clone or Turbo PCs.",
-    "stars": 386,
-    "language": "Assembly",
-    "topics": [
-      "retrocomputing"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2022-04-13T15:17:16Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-09T04:45:32Z",
-    "retryCount": 1
-  },
-  {
     "repo": "abap2xlsx/abap2xlsx",
     "desc": "Generate your professional Excel spreadsheet from ABAP",
     "stars": 892,
@@ -45,6 +29,22 @@
     "retryCount": 1
   },
   {
+    "repo": "ahmtsahin/pc-aquarium",
+    "desc": "Every program running on your PC is a fish. A live wallpaper for Windows, written in Rust.",
+    "stars": 79,
+    "language": "Rust",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-09T10:52:09Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-10T13:24:51Z",
+    "retryCount": 1
+  },
+  {
     "repo": "AienTech/dossier",
     "desc": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
     "stars": 5740,
@@ -55,6 +55,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T04:46:59.211Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "AlexWanghaoming/BGTS-GRPO",
+    "desc": "[AAAI 2027] Depth-Balanced Tree Search for Group-Based Reinforcement Learning in Long-Horizon Task Planning",
+    "stars": 1,
+    "language": "Python",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-08T08:28:36Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T09:02:05Z",
     "retryCount": 1
   },
   {
@@ -87,7 +103,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T13:37:57Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "Anil-matcha/glm-uncensored",
@@ -118,21 +134,21 @@
     "createdAt": "2026-06-30T01:36:49Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-09T22:35:46Z",
-    "retryCount": 2
+    "ts": "2026-12-10T22:35:46Z",
+    "retryCount": 3
   },
   {
     "repo": "bex-co/bex",
     "desc": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
-    "stars": 1950,
+    "stars": 1955,
     "language": "Go",
     "topics": [],
     "source": "trending",
     "starGrowth": 77,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-11T01:18:54.306Z",
-    "retryCount": 1
+    "ts": "2026-12-11T06:52:42.228Z",
+    "retryCount": 2
   },
   {
     "repo": "bhuvan-somisetty/AI-Trip-Optimizer",
@@ -148,7 +164,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-09T19:35:53Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "BioInfo/slopless",
@@ -164,7 +180,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T17:30:46Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "bowang-lab/BioReason",
@@ -196,7 +212,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T20:59:43Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "CharmingBlaze/moonbasic",
@@ -212,7 +228,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T00:32:07Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "clever-mechanisms/bambu-bar",
@@ -228,7 +244,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T13:08:34Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "d3xvn/pawn",
@@ -236,15 +252,16 @@
     "stars": 354,
     "language": "Python",
     "topics": [
-      "transformers"
+      "transformers",
+      "chess"
     ],
     "source": "search",
     "starGrowth": 0,
     "createdAt": "2026-12-06T10:39:07Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T19:37:20Z",
-    "retryCount": 2
+    "ts": "2026-12-11T00:29:43Z",
+    "retryCount": 3
   },
   {
     "repo": "dKruger93/spectrasonics-omnisphere-2-pro",
@@ -260,7 +277,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T14:45:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Donglai-Wang/scholar-board",
@@ -275,8 +292,8 @@
     "createdAt": "2026-11-30T11:44:24Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-05T11:42:51Z",
-    "retryCount": 2
+    "ts": "2026-12-11T01:15:18Z",
+    "retryCount": 3
   },
   {
     "repo": "doom40k/photography-blog",
@@ -292,7 +309,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T05:38:41Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "egorthinks/git-bonsai",
@@ -308,7 +325,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T09:00:37Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "fengyiqicoder/awesome-fable-5.2",
@@ -323,8 +340,8 @@
     "createdAt": "2026-11-10T13:56:30Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T01:41:11Z",
-    "retryCount": 1
+    "ts": "2026-12-11T02:34:03Z",
+    "retryCount": 2
   },
   {
     "repo": "Fernandom0468/ai-podcast-studio",
@@ -345,14 +362,14 @@
   {
     "repo": "forcedotcom/sf-skills",
     "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-    "stars": 1347,
+    "stars": 1408,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 6,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-11T01:18:54.306Z",
+    "ts": "2026-12-11T06:52:42.228Z",
     "retryCount": 1
   },
   {
@@ -369,7 +386,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T00:05:14Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Halley-Lab/Awesome-3D-Coding",
@@ -384,8 +401,8 @@
     "createdAt": "2026-11-20T02:36:37Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T03:12:25Z",
-    "retryCount": 2
+    "ts": "2026-12-11T06:46:24Z",
+    "retryCount": 3
   },
   {
     "repo": "hectorm/chafa-wasm",
@@ -401,7 +418,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T15:05:20Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "HenryNdubuaku/cognition-compendium",
@@ -417,7 +434,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-30T01:26:38Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "HoneyBadgerUniverseLLC/Time_Warp_Studio",
@@ -432,7 +449,23 @@
     "createdAt": "2025-10-09T01:06:28Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T04:54:53Z",
+    "ts": "2026-12-11T05:58:09Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "ibm-opensource/AssetOpsBench",
+    "desc": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprints (MetaAgent, AgentHive) over MCP.",
+    "stars": 2579,
+    "language": "Python",
+    "topics": [
+      "iot"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-05-01T20:48:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-10T03:54:30Z",
     "retryCount": 1
   },
   {
@@ -449,7 +482,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-09T14:14:27Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "jamthatcher/anime-nexus-rng-eminence-in-shadow-script-hub",
@@ -481,7 +514,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T15:07:08Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "jesdga95/basalt",
@@ -494,7 +527,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T03:16:37.959Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Kazama-Suichiku/Houdini-Agent",
@@ -509,8 +542,8 @@
     "createdAt": "2026-02-10T12:36:39Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T08:38:34Z",
-    "retryCount": 3
+    "ts": "2026-12-10T20:09:22Z",
+    "retryCount": 1
   },
   {
     "repo": "keptaduona/wickline",
@@ -525,8 +558,8 @@
     "createdAt": "2026-11-13T09:14:09Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-09T12:50:05Z",
-    "retryCount": 2
+    "ts": "2026-12-10T21:21:34Z",
+    "retryCount": 3
   },
   {
     "repo": "komako-workshop/digital-oracle",
@@ -541,8 +574,8 @@
     "createdAt": "2026-03-11T05:53:21Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-09T22:42:14Z",
-    "retryCount": 2
+    "ts": "2026-12-11T06:33:22Z",
+    "retryCount": 3
   },
   {
     "repo": "lhz56/bento",
@@ -558,7 +591,7 @@
     "createdAt": "2026-11-09T19:22:00Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T07:45:59Z",
+    "ts": "2026-12-11T06:46:24Z",
     "retryCount": 1
   },
   {
@@ -575,7 +608,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T05:43:08Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "mannietech15/system-design-mastery",
@@ -590,8 +623,8 @@
     "createdAt": "2026-11-30T23:41:17Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-09T21:37:49Z",
-    "retryCount": 2
+    "ts": "2026-12-10T14:15:26Z",
+    "retryCount": 3
   },
   {
     "repo": "matthewhamilton3141/lumen",
@@ -607,7 +640,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-11T19:28:43Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mgtaco/terminal-lyrics",
@@ -623,7 +656,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T16:36:23Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "michaelheina/threejs-cinematic-skill-for-agents",
+    "desc": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
+    "stars": 256,
+    "language": "JavaScript",
+    "topics": [
+      "creative-coding"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-04T14:33:25Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-10T16:16:14Z",
+    "retryCount": 1
   },
   {
     "repo": "mifsopo1/MifBlender",
@@ -639,19 +688,19 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-09T06:11:43Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "MiniMax-AI/minimax-code",
     "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-    "stars": 2997,
+    "stars": 3114,
     "language": "TypeScript",
     "topics": [],
     "source": "trending",
     "starGrowth": 201,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-11T01:18:54.306Z",
+    "ts": "2026-12-11T06:52:42.228Z",
     "retryCount": 1
   },
   {
@@ -667,8 +716,8 @@
     "createdAt": "2026-12-09T12:17:22Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T08:07:18Z",
-    "retryCount": 1
+    "ts": "2026-12-11T06:50:05Z",
+    "retryCount": 2
   },
   {
     "repo": "misakano7545/workbuddy2api-panel",
@@ -681,7 +730,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T21:38:58.706Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "miyomiorg/Miyomi",
@@ -697,7 +746,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T00:13:48Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -713,7 +762,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Nibdi/asciiglow",
@@ -729,23 +778,39 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T22:09:11Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
-    "repo": "OpenJAC/JenaAtomicCalculator.jl",
-    "desc": "A Julia package for relativistic atomic structure, processes and cascades -- from bound states to the continuum.",
-    "stars": 130,
-    "language": "Julia",
+    "repo": "nirholas/x402-hotel-search",
+    "desc": "x402-hotel-search is a TypeScript Express service that searches hotel offers by city and dates and prices one offer, charging $0.005 or $0.003 in USDC per call over x402 on Base or Solana. Generated fixtures unless Amadeus keys are set.",
+    "stars": 8,
+    "language": "TypeScript",
     "topics": [
-      "physics"
+      "travel"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2019-02-13T12:53:19Z",
+    "createdAt": "2026-08-07T03:25:59Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T08:03:52Z",
-    "retryCount": 2
+    "ts": "2026-12-10T09:51:18Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "openbnb-org/mcp-server-airbnb",
+    "desc": "MCP server for searching Airbnb listings. Runs locally; hosted version at openbnb.ai",
+    "stars": 574,
+    "language": "TypeScript",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-03-10T00:20:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T08:47:34Z",
+    "retryCount": 1
   },
   {
     "repo": "OpenRaiser/SeqStudio",
@@ -761,7 +826,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-04T09:49:52Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "OrangeOrcaDraws/gemini-chan-antigravity-pet",
@@ -776,8 +841,8 @@
     "createdAt": "2026-12-07T12:33:57Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-09T13:12:38Z",
-    "retryCount": 2
+    "ts": "2026-12-11T03:30:02Z",
+    "retryCount": 3
   },
   {
     "repo": "Orkas-AI/Orkas-VideoStudio",
@@ -793,7 +858,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T10:05:07Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "orkeveli1976/thicketry-scatter",
+    "desc": "Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered brush, density masks by slope, height and trail, layer presets and one-click bake to real geometry.",
+    "stars": 821,
+    "language": "",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-10T06:29:27Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-11T06:49:28Z",
+    "retryCount": 1
   },
   {
     "repo": "ovis-sh/ovis",
@@ -808,8 +889,8 @@
     "createdAt": "2026-09-17T18:52:07Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T08:38:51Z",
-    "retryCount": 1
+    "ts": "2026-12-11T06:46:55Z",
+    "retryCount": 2
   },
   {
     "repo": "pablocaeg/sloptotal",
@@ -825,7 +906,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T20:08:30Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "pengx17/live2d-forge",
+    "desc": "Single-image to Live2D pipeline, pure-WebGPU interactive stage, and 27-gate automated QA.",
+    "stars": 261,
+    "language": "JavaScript",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-02T07:13:24Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-11T05:55:34Z",
+    "retryCount": 1
   },
   {
     "repo": "Planet-NULLCAST/curriculum",
@@ -841,23 +938,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T21:19:30Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "podverse/podverse-api",
-    "desc": "Data API, database migration scripts, and backend services for all Podverse apps",
-    "stars": 34,
-    "language": "TypeScript",
-    "topics": [
-      "podcast"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2018-09-03T23:32:34Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-09T02:17:53Z",
-    "retryCount": 6
+    "retryCount": 3
   },
   {
     "repo": "Retro-Diffusion/rd-flow-64",
@@ -873,20 +954,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-25T13:57:44Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "rorygallagher2024/glasshouse",
-    "desc": "For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad &amp; telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.",
-    "stars": 2612,
-    "language": "JavaScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 23,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-11T01:18:54.306Z",
-    "retryCount": 1
+    "retryCount": 4
   },
   {
     "repo": "ruanchaves/napolab",
@@ -902,7 +970,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-09T13:09:56Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "savaughn/pokerom-trader",
@@ -918,7 +986,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T05:11:12Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "sercontri/nookmesh",
@@ -934,7 +1002,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T14:00:07Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "shengmojiaogexing/godox-firmware-lab",
+    "desc": "神牛（Godox）2.4GHz 闪光灯/引闪器的固件逆向与定制工具集：浏览器里一键生成私有同步字密钥固件，原位补丁不改变文件长度、可随时刷回。支持 122 台设备，附带 Unicorn 模拟器与离线验证。",
+    "stars": 61,
+    "language": "Python",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-07T14:30:28Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-10T16:54:09Z",
+    "retryCount": 1
   },
   {
     "repo": "sjtuyinjie/Ultra-Fusion",
@@ -950,23 +1034,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-27T10:31:43Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "smasnug669-collab/rebelle-7-leveren",
-    "desc": "Paint watercolor that pools and dries on textured paper in Rebelle 7 Leveren",
-    "stars": 109,
-    "language": "HTML",
-    "topics": [
-      "photography"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-09T14:15:39Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-10T05:26:07Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "stonemillkeystone33/nsp-box-emulator-x64",
@@ -982,7 +1050,23 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T20:31:34Z",
-    "retryCount": 3
+    "retryCount": 4
+  },
+  {
+    "repo": "supermochi64/earth64",
+    "desc": "Turn any place on Earth into a Super Mario 64 ROM. Draw a rectangle on the map and your browser builds its streets, buildings, water and people into a playable N64 level. Runs in any N64 emulator; bring your own SM64 (USA) ROM.",
+    "stars": 127,
+    "language": "C",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-06T18:02:55Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-11T01:22:10Z",
+    "retryCount": 1
   },
   {
     "repo": "surfinzap/typopo",
@@ -998,7 +1082,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T06:32:01Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Tencent/LoopForge",
@@ -1013,8 +1097,24 @@
     "createdAt": "2026-07-28T03:51:01Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T08:26:10Z",
-    "retryCount": 3
+    "ts": "2026-12-11T03:06:43Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Trip-com-Group/trip-deals-plugin",
+    "desc": "Trip.com hotel and flight search plugin for AI agents (Agent Plugins v1)",
+    "stars": 30,
+    "language": "",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-07T11:34:12Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-11T02:52:04Z",
+    "retryCount": 1
   },
   {
     "repo": "Veronikalab/ashampoo-photo-commander-18",
@@ -1030,7 +1130,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-03T23:59:58Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Vocaler-AI/music-skills",
@@ -1046,7 +1146,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T20:48:46Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "weaviate/weaviate-python-client",
@@ -1093,8 +1193,8 @@
     "createdAt": "2026-12-09T14:05:14Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T05:32:34Z",
-    "retryCount": 1
+    "ts": "2026-12-10T22:04:36Z",
+    "retryCount": 2
   },
   {
     "repo": "yandexdataschool/recsys_course",
@@ -1109,7 +1209,7 @@
     "createdAt": "2025-03-25T12:18:36Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-09T20:39:50Z",
+    "ts": "2026-12-10T21:36:15Z",
     "retryCount": 1
   }
 ]
