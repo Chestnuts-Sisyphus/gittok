@@ -13,7 +13,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T23:26:39Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "abap2xlsx/abap2xlsx",
@@ -45,7 +45,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T23:56:36Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "AienTech/dossier",
@@ -74,7 +74,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T09:02:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "amirmushichge/cinematic-scroll-prompt-kit",
@@ -90,7 +90,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T13:37:23Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "amirmushichge/world-cup-letter-flags",
@@ -106,7 +106,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T13:37:57Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Anil-matcha/glm-uncensored",
@@ -122,7 +122,7 @@
     "silentRounds": 4,
     "bigbros": [],
     "ts": "2026-11-25T07:41:23Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "ashmitmittal/photo-atlas-skill",
@@ -138,7 +138,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T15:36:20Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "b12n-oss/lisp-games",
@@ -154,7 +154,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T23:28:11Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "Benboerba620/ai-signal",
+    "desc": "和奔波儿r一起追踪 AI 一线声音：每天自动抓取一线播客、人物访谈、精选 X 和官方博客，让你的 Agent 生成个性化日报。",
+    "stars": 86,
+    "language": "Python",
+    "topics": [
+      "podcast"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-06-30T01:36:49Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-11T22:35:47Z",
+    "retryCount": 1
   },
   {
     "repo": "bex-co/bex",
@@ -167,6 +183,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T06:52:42.228Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "bhuvan-somisetty/AI-Trip-Optimizer",
+    "desc": "AI trip planner for India: real flight, train, bus and hotel prices, an explainable Trade-off Ledger, festival fare alerts, customisable tour packages and a weekend planner. Next.js + FastAPI + LangGraph.",
+    "stars": 9,
+    "language": "TypeScript",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-09-16T07:19:05Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-09T19:35:53Z",
     "retryCount": 1
   },
   {
@@ -183,7 +215,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-12-02T17:30:46Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "bowang-lab/BioReason",
@@ -199,7 +231,55 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T03:16:43Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "brandondatasets/cities-canada",
+    "desc": "List of cities in Canada.",
+    "stars": 4,
+    "language": "Python",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-04-29T16:04:45Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-04T20:59:43Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "CharmingBlaze/moonbasic",
+    "desc": "moonBASIC — modern BASIC for 2D/3D games. Download IDE + runtime + docs. No Go required.",
+    "stars": 91,
+    "language": "HTML",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-04-03T13:22:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-08T00:32:07Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "d3xvn/pawn",
+    "desc": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+    "stars": 364,
+    "language": "Python",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-06T10:39:07Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-11T00:29:43Z",
+    "retryCount": 1
   },
   {
     "repo": "dKruger93/spectrasonics-omnisphere-2-pro",
@@ -215,6 +295,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T14:45:05Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Donglai-Wang/scholar-board",
+    "desc": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+    "stars": 591,
+    "language": "TypeScript",
+    "topics": [
+      "note-taking"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-30T11:44:24Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-11T01:15:18Z",
     "retryCount": 1
   },
   {
@@ -231,7 +327,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T05:38:41Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Duke486/Web-Dev-Beginner",
@@ -247,7 +343,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T14:32:55Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "egorthinks/git-bonsai",
+    "desc": "Your code grows. So does your tree.",
+    "stars": 53,
+    "language": "TypeScript",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-07-11T14:34:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-06T09:00:37Z",
+    "retryCount": 1
   },
   {
     "repo": "fengyiqicoder/awesome-fable-5.2",
@@ -263,23 +375,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T01:42:37Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "Fernandom0468/ai-podcast-studio",
-    "desc": "Podcast auto-post-production: noise cleanup, speaker separation, clip cutting. | ai podcast studio noise diarization cutting | Portable x64 prebuilt for Windows",
-    "stars": 52,
-    "language": "C++",
-    "topics": [
-      "podcast"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-24T15:14:17Z",
-    "silentRounds": 2,
-    "bigbros": [],
-    "ts": "2026-11-24T21:47:18Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "forcedotcom/sf-skills",
@@ -308,33 +404,49 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T00:05:14Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "GitHubSecurityLab/gh-secure",
     "desc": "A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab.",
-    "stars": 804,
+    "stars": 805,
     "language": "Go",
     "topics": [],
     "source": "trending",
     "starGrowth": 7,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T09:17:32.558Z",
-    "retryCount": 3
+    "ts": "2026-12-12T10:40:10.028Z",
+    "retryCount": 1
   },
   {
     "repo": "google-research/harness2",
     "desc": "",
-    "stars": 28121,
+    "stars": 28125,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 187,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T09:17:32.558Z",
-    "retryCount": 3
+    "ts": "2026-12-12T10:40:10.028Z",
+    "retryCount": 4
+  },
+  {
+    "repo": "Halley-Lab/Awesome-3D-Coding",
+    "desc": "Papers, benchmarks, datasets, and tools for 3D coding, from parametric CAD to interactive worlds.",
+    "stars": 202,
+    "language": "",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-20T02:36:37Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-12T08:35:36Z",
+    "retryCount": 1
   },
   {
     "repo": "hectorm/chafa-wasm",
@@ -350,20 +462,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T15:05:20Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "HelixDB/helix-foundry",
     "desc": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
-    "stars": 2515,
+    "stars": 2516,
     "language": "Go",
     "topics": [],
     "source": "trending",
     "starGrowth": 95,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T09:17:32.558Z",
-    "retryCount": 3
+    "ts": "2026-12-12T10:40:10.028Z",
+    "retryCount": 4
   },
   {
     "repo": "HenryNdubuaku/cognition-compendium",
@@ -379,7 +491,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-30T01:26:38Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "HoneyBadgerUniverseLLC/Time_Warp_Studio",
@@ -395,7 +507,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T03:14:50Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "ibm-opensource/AssetOpsBench",
@@ -411,6 +523,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T03:54:30Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "INK-Q/agy-fast",
+    "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+    "stars": 5478,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agent"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-19T04:58:46Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-11T10:13:02Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "JaySpiffy/draft-to-take",
+    "desc": "Open-source local-first AI script-to-audio & storyboard studio for Windows & Docker — powered by IndexTTS2, Qwen, OmniVoice, MOSS-SFX, ACE-Step, and Whisper.",
+    "stars": 78,
+    "language": "Python",
+    "topics": [
+      "podcast"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-05-04T21:47:28Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-06T15:07:08Z",
     "retryCount": 1
   },
   {
@@ -424,7 +568,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T03:16:37.959Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Jinjinov/OpenHabitTracker",
@@ -440,7 +584,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T14:14:14Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "keptaduona/wickline",
+    "desc": "Free, open-source charting app: live crypto, stocks, forex and futures on any timeframe, 100 indicators, option chains, JavaScript strategies with backtesting, community scripts. Windows, macOS and Linux.",
+    "stars": 496,
+    "language": "JavaScript",
+    "topics": [
+      "finance"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-13T09:14:09Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-10T21:21:34Z",
+    "retryCount": 1
   },
   {
     "repo": "komako-workshop/digital-oracle",
@@ -456,7 +616,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T06:34:05Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "lhoyer/spectral-explorer",
@@ -472,7 +632,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-20T22:40:34Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "mannietech15/system-design-mastery",
@@ -488,7 +648,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T19:01:27Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "matthewhamilton3141/lumen",
@@ -504,6 +664,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-11T19:28:43Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "mgtaco/terminal-lyrics",
+    "desc": "Perfectly synced giant block lyrics in your terminal",
+    "stars": 18,
+    "language": "Rust",
+    "topics": [
+      "ascii-art"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-08-23T19:35:29Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-05T16:36:23Z",
     "retryCount": 1
   },
   {
@@ -520,7 +696,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T16:16:14Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "mifsopo1/MifBlender",
@@ -536,7 +712,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T04:40:38Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "MiniMax-AI/minimax-code",
@@ -564,7 +740,7 @@
     "createdAt": "2026-12-09T12:17:22Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T06:44:12Z",
+    "ts": "2026-12-12T10:14:37Z",
     "retryCount": 1
   },
   {
@@ -578,6 +754,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T21:38:58.706Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "miyomiorg/Miyomi",
+    "desc": "Community-maintained directory of apps, extensions, and guides for manga, anime, and light novels.",
+    "stars": 224,
+    "language": "TypeScript",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2024-11-14T17:49:21Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-10T00:13:48Z",
     "retryCount": 1
   },
   {
@@ -594,7 +786,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mrnote-ai/MRNote",
@@ -610,7 +802,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-09T22:02:40Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "Nexvyn/rynix-studio",
+    "desc": "Real-time creative effects for images, video, and camera - entirely in your browser. Halftone, ASCII, dithering, dot grids, and 30+ more. No upload. Fully on-device.",
+    "stars": 9,
+    "language": "TypeScript",
+    "topics": [
+      "ascii-art"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-04-22T17:57:29Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-11-27T19:08:27Z",
+    "retryCount": 1
   },
   {
     "repo": "Nibdi/asciiglow",
@@ -642,7 +850,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T09:51:18Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "openbnb-org/mcp-server-airbnb",
@@ -658,7 +866,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T08:47:34Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "OpenRaiser/SeqStudio",
@@ -690,7 +898,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T02:47:42Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Orkas-AI/Orkas-VideoStudio",
@@ -706,7 +914,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T10:05:07Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "orkeveli1976/thicketry-scatter",
@@ -722,7 +930,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T09:53:17Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "ovis-sh/ovis",
@@ -737,7 +945,7 @@
     "createdAt": "2026-09-17T18:52:07Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T06:48:29Z",
+    "ts": "2026-12-12T10:11:45Z",
     "retryCount": 1
   },
   {
@@ -753,7 +961,23 @@
     "createdAt": "2026-12-02T07:13:24Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T06:41:11Z",
+    "ts": "2026-12-12T10:20:13Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Planet-NULLCAST/curriculum",
+    "desc": "Free curriculum platform - for devs who like to learn web development!",
+    "stars": 26,
+    "language": "JavaScript",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2021-04-06T07:22:17Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-06T21:19:30Z",
     "retryCount": 1
   },
   {
@@ -770,7 +994,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-09T02:17:53Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "qubik89/MicControl-APP",
@@ -786,7 +1010,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-09T14:00:37Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "QwenAudio/FunCineForge",
@@ -802,7 +1026,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T07:28:45Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Retro-Diffusion/rd-flow-64",
@@ -818,7 +1042,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-25T13:57:44Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "rolyatmax/sketches",
@@ -834,7 +1058,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T03:55:26Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "ruanchaves/napolab",
@@ -855,15 +1079,47 @@
   {
     "repo": "RuoJi6/ARTEX",
     "desc": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
-    "stars": 3752,
+    "stars": 3754,
     "language": "Go",
     "topics": [],
     "source": "trending",
     "starGrowth": 115,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T09:17:32.558Z",
-    "retryCount": 3
+    "ts": "2026-12-12T10:40:10.028Z",
+    "retryCount": 4
+  },
+  {
+    "repo": "savaughn/pokerom-trader",
+    "desc": "A Pokemon trading app for save files for Generations 1 and 2",
+    "stars": 8,
+    "language": "C",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-09-22T04:37:24Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-06T05:11:12Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "sercontri/nookmesh",
+    "desc": "Private, secure and self-hosted real-time location sharing with OwnTracks, MQTT and GeoJSON APIs.",
+    "stars": 4,
+    "language": "Python",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-05-22T18:56:40Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-06T14:00:07Z",
+    "retryCount": 1
   },
   {
     "repo": "shengmojiaogexing/godox-firmware-lab",
@@ -878,8 +1134,8 @@
     "createdAt": "2026-11-07T14:30:28Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-10T16:54:09Z",
-    "retryCount": 1
+    "ts": "2026-12-12T08:44:26Z",
+    "retryCount": 2
   },
   {
     "repo": "sjtuyinjie/Ultra-Fusion",
@@ -895,7 +1151,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-27T10:31:43Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Skill-Issue-Studios-LLC/starpod",
@@ -911,7 +1167,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T06:25:14Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "stonemillkeystone33/nsp-box-emulator-x64",
@@ -927,7 +1183,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-30T20:31:34Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "supermochi64/earth64",
@@ -943,7 +1199,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T01:22:10Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "surfinzap/typopo",
+    "desc": "Fix frequent microtypography errors in multiple languages. Write neat texts without bothering about typography rules. Typopo works for English, German, Slovak, Czech and Rusyn language.",
+    "stars": 104,
+    "language": "JavaScript",
+    "topics": [
+      "english"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2015-11-18T21:36:44Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-07T06:32:01Z",
+    "retryCount": 1
   },
   {
     "repo": "SwankyMan88/Smolder",
@@ -959,7 +1231,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T21:58:34Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Tencent/LoopForge",
@@ -974,8 +1246,8 @@
     "createdAt": "2026-07-28T03:51:01Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T06:28:40Z",
-    "retryCount": 3
+    "ts": "2026-12-12T09:11:02Z",
+    "retryCount": 4
   },
   {
     "repo": "Trip-com-Group/trip-deals-plugin",
@@ -991,7 +1263,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T02:52:04Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "tsuru0805/drift-roadbook",
@@ -1007,20 +1279,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T05:19:54Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "usemoss/moss",
     "desc": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
-    "stars": 4648,
+    "stars": 4659,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 547,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T09:17:32.558Z",
-    "retryCount": 3
+    "ts": "2026-12-12T10:40:10.028Z",
+    "retryCount": 4
   },
   {
     "repo": "Veronikalab/ashampoo-photo-commander-18",
@@ -1036,7 +1308,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-03T23:59:58Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Vocaler-AI/music-skills",
@@ -1052,7 +1324,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T20:48:46Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "weaviate/weaviate-python-client",
@@ -1068,7 +1340,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T08:24:08Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "weightspacelabs/theta",
@@ -1083,24 +1355,8 @@
     "createdAt": "2026-12-08T11:59:52Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-09T14:03:07Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "Wiraddapa/ableton-live-vejalor-music-studio",
-    "desc": "Ableton Live Vejalor Music Studio launches clip combinations and arranges clips on a timeline.",
-    "stars": 108,
-    "language": "HTML",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-09T14:05:14Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-12T05:39:01Z",
-    "retryCount": 1
+    "ts": "2026-12-11T16:11:52Z",
+    "retryCount": 2
   },
   {
     "repo": "xorespesp/NppDOOM",
@@ -1116,6 +1372,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-06T05:34:43Z",
-    "retryCount": 2
+    "retryCount": 3
   }
 ]
