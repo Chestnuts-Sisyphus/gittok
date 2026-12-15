@@ -12,8 +12,8 @@
     "createdAt": "2026-12-13T08:24:48Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-13T20:19:49Z",
-    "retryCount": 4
+    "ts": "2026-12-14T23:41:42Z",
+    "retryCount": 5
   },
   {
     "repo": "51bodila/all-uncensored-ai",
@@ -29,7 +29,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T08:12:37Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "academic-templates/tex-course-index-template",
@@ -45,20 +45,36 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T23:56:36Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "ad-si/Coding-Flashcards",
+    "desc": "Over 1000 flashcards to learn Rust, SQLite, Lua, C, Godot, or Wolfram Language from first principles. Written in markdown with script to convert them to Anki decks or PDF files.",
+    "stars": 779,
+    "language": "Rust",
+    "topics": [
+      "learning"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2024-03-03T10:58:05Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T08:26:18Z",
+    "retryCount": 1
   },
   {
     "repo": "AgnesAI-Labs/agnes-harness",
     "desc": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
-    "stars": 4387,
+    "stars": 4524,
     "language": "TypeScript",
     "topics": [],
     "source": "trending",
-    "starGrowth": 149,
+    "starGrowth": 182,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-14T09:01:43.917Z",
-    "retryCount": 5
+    "ts": "2026-12-15T11:03:46.957Z",
+    "retryCount": 1
   },
   {
     "repo": "AienTech/dossier",
@@ -71,6 +87,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T04:46:59.211Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "AlienTechSoftware/notecraft",
+    "desc": "Note taking and organization; an open-source, clean-room reimplementation of Microsoft OneNote, rebuilt in pure Rust.",
+    "stars": 471,
+    "language": "Rust",
+    "topics": [
+      "note-taking"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-17T18:30:53Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T07:33:55Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "amcharts/amcharts5",
+    "desc": "JavaScript and TypeScript charts and maps: XY, pie, map, stock, Gantt, hierarchy, flow, radar and timeline charts, on canvas or as SVG",
+    "stars": 450,
+    "language": "TypeScript",
+    "topics": [
+      "maps"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2021-07-12T11:14:21Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-07T06:39:41Z",
     "retryCount": 1
   },
   {
@@ -87,7 +135,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T13:37:23Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "andresmoschini/monospace",
@@ -103,7 +151,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T00:52:08Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "ANDRETRIPOL/OpenGhost",
@@ -116,7 +164,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T04:44:29.728Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Anil-matcha/glm-uncensored",
@@ -132,7 +180,23 @@
     "silentRounds": 4,
     "bigbros": [],
     "ts": "2026-11-25T07:41:23Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "apetavern/grubs",
+    "desc": "A worms-inspired artillery game for s&box with randomly generated levels.",
+    "stars": 50,
+    "language": "C#",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2021-11-21T15:03:32Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T00:57:19Z",
+    "retryCount": 1
   },
   {
     "repo": "ashmitmittal/photo-atlas-skill",
@@ -147,24 +211,8 @@
     "createdAt": "2026-12-08T15:36:10Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-08T15:36:20Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "b12n-oss/lisp-games",
-    "desc": "Small graphical programs, each ported to several Clojure-family runtimes, one directory per game and runtime",
-    "stars": 3,
-    "language": "Clojure",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-09-21T08:46:20Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-11T23:28:11Z",
-    "retryCount": 1
+    "ts": "2026-12-15T09:02:49Z",
+    "retryCount": 5
   },
   {
     "repo": "Benboerba620/ai-signal",
@@ -179,8 +227,8 @@
     "createdAt": "2026-06-30T01:36:49Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-13T22:35:41Z",
-    "retryCount": 1
+    "ts": "2026-12-14T22:35:46Z",
+    "retryCount": 2
   },
   {
     "repo": "bex-co/bex",
@@ -193,7 +241,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T06:52:42.228Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "bharinosha/portfolio-analysis",
+    "desc": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
+    "stars": 482,
+    "language": "Python",
+    "topics": [
+      "finance"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T23:27:31Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T00:02:21Z",
+    "retryCount": 1
   },
   {
     "repo": "bohr109/cs329z-learning-notes",
@@ -206,7 +270,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T08:36:59.024Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "bowang-lab/BioReason",
@@ -222,38 +286,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T03:16:43Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
-    "repo": "brandondatasets/cities-canada",
-    "desc": "List of cities in Canada.",
-    "stars": 4,
-    "language": "Python",
+    "repo": "carolynkuznetsov/mylio",
+    "desc": "Mylio; photo management app for Windows desktop; library sync across devices, face tagging, calendar-based browsing. Photographers and families.",
+    "stars": 70,
+    "language": "Rust",
     "topics": [
-      "travel"
+      "photography"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2023-04-29T16:04:45Z",
+    "createdAt": "2026-12-13T02:33:01Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-04T20:59:43Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "CharmingBlaze/moonbasic",
-    "desc": "moonBASIC — modern BASIC for 2D/3D games. Download IDE + runtime + docs. No Go required.",
-    "stars": 91,
-    "language": "HTML",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-04-03T13:22:50Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-08T00:32:07Z",
+    "ts": "2026-12-13T02:42:16Z",
     "retryCount": 1
   },
   {
@@ -271,7 +319,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T16:08:11Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "davidondrej/cloudroom",
@@ -284,7 +332,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T08:36:59.024Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "dKruger93/spectrasonics-omnisphere-2-pro",
@@ -300,7 +348,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T14:45:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Duke486/Web-Dev-Beginner",
@@ -316,7 +364,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T14:32:55Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "EBOLABOY/flight-scout-mcp",
+    "desc": "Official MCP server config, CLI Agent Skill, and API examples for Flight Scout — real-time flight & hidden-city (skiplagging) search across 10 currencies",
+    "stars": 4,
+    "language": "Python",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-08T10:08:56Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T15:00:26Z",
+    "retryCount": 1
   },
   {
     "repo": "educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2",
@@ -332,7 +396,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T07:29:39Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "EthanYoQ/Pagekin",
@@ -348,6 +412,22 @@
     "retryCount": 1
   },
   {
+    "repo": "fangpetrov/smaart",
+    "desc": "Smaart is a live sound measurement and analysis software for Windows. Includes dual-channel FFT analysis, real-time spectrum monitoring, and impulse response measurement.",
+    "stars": 68,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T03:56:28Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-13T04:01:56Z",
+    "retryCount": 1
+  },
+  {
     "repo": "feature23/StringSimilarity.NET",
     "desc": "A .NET port of java-string-similarity",
     "stars": 504,
@@ -360,34 +440,56 @@
     "createdAt": "2016-08-07T20:00:37Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-14T04:17:44Z",
-    "retryCount": 4
+    "ts": "2026-12-14T16:51:04Z",
+    "retryCount": 5
   },
   {
-    "repo": "forcedotcom/sf-skills",
-    "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-    "stars": 1408,
-    "language": "Python",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 6,
+    "repo": "flajann2/mitchell-gravity-set-hs",
+    "desc": "Mitchell Gravity Set implemented in Haskell",
+    "stars": 4,
+    "language": "Haskell",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2020-09-18T05:45:34Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-11T06:52:42.228Z",
+    "ts": "2026-12-13T03:39:25Z",
     "retryCount": 1
   },
   {
-    "repo": "GitHubSecurityLab/gh-secure",
-    "desc": "A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab.",
-    "stars": 805,
-    "language": "Go",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 7,
+    "repo": "foxsolutions479/isadora",
+    "desc": "Isadora; modular visual programming environment for Windows desktop; realtime media processing, interactive stage control, sensor and MIDI input mapping. Live performance and installation artists.",
+    "stars": 71,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T05:09:39Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T10:40:10.028Z",
-    "retryCount": 3
+    "ts": "2026-12-13T05:15:16Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "GiantInfiltrator/irfanview",
+    "desc": "IrfanView 4.85 local workstation deployment package, optimized for rapid desktop utility integration in 2023.",
+    "stars": 101,
+    "language": "HTML",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-06-10T11:31:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T13:06:26Z",
+    "retryCount": 1
   },
   {
     "repo": "glincker/awesome-selfhosted-ai",
@@ -403,7 +505,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T05:26:09Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "gnovotny/nothing-to-watch",
@@ -418,20 +520,36 @@
     "createdAt": "2025-03-03T16:08:41Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-13T16:15:05Z",
-    "retryCount": 4
+    "ts": "2026-12-14T09:45:17Z",
+    "retryCount": 5
   },
   {
     "repo": "google-research/harness2",
     "desc": "",
-    "stars": 28834,
+    "stars": 28923,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 310,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-15T04:44:29.728Z",
+    "ts": "2026-12-15T11:03:46.957Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "gregoryworks345/dolby-atmos-production-suite",
+    "desc": "Dolby Atmos Production Suite is audio mixing software for creating and delivering immersive Dolby Atmos soundtracks in film and music production.",
+    "stars": 66,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T04:47:59Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-13T04:56:35Z",
     "retryCount": 1
   },
   {
@@ -448,7 +566,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-07T14:21:02Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Halley-Lab/Awesome-3D-Coding",
@@ -463,8 +581,8 @@
     "createdAt": "2026-11-20T02:36:37Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-14T03:12:49Z",
-    "retryCount": 1
+    "ts": "2026-12-15T07:46:04Z",
+    "retryCount": 2
   },
   {
     "repo": "Hithink-Tech-Org/Financial-API",
@@ -480,7 +598,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T07:28:22Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "horizon-rust/horizon",
@@ -493,6 +611,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T08:36:59.024Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "HP-Patience/undergrad-thesis-crw",
+    "desc": "应用统计学本科毕业论文：基于LoRA微调的大语言模型中文金融情感分类研究",
+    "stars": 0,
+    "language": "TeX",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-09-27T08:50:26Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-13T09:23:11Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "iamnbutler/world-kit",
+    "desc": "A modular 3D pixel-art building kit: Blender build scripts, GLB models with metadata, a preview renderer and a town generator.",
+    "stars": 56,
+    "language": "Python",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-28T22:38:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:54:30Z",
     "retryCount": 1
   },
   {
@@ -509,7 +659,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T04:36:05Z",
-    "retryCount": 3
+    "retryCount": 4
+  },
+  {
+    "repo": "ivanvasiliev3173/qgis",
+    "desc": "Views, edits, and analyzes geospatial vector and raster layers with the Windows desktop application QGIS.",
+    "stars": 70,
+    "language": "Rust",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T15:07:07Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-13T15:12:31Z",
+    "retryCount": 1
   },
   {
     "repo": "Jakeschincariol/youtube-agent-skill",
@@ -522,6 +688,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T04:44:29.728Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "jhassan8/crunchyroll-tizen",
+    "desc": "Crunchyroll unofficial app for Smart TV Samsung Tizen OS that currently doesnt exist in appstore, requires crunchyrrol account.",
+    "stars": 198,
+    "language": "JavaScript",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2021-11-20T00:29:09Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-12T22:15:15Z",
     "retryCount": 1
   },
   {
@@ -538,38 +720,86 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T14:14:14Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
-    "repo": "keptaduona/wickline",
-    "desc": "Free, open-source charting app: live crypto, stocks, forex and futures on any timeframe, 100 indicators, option chains, JavaScript strategies with backtesting, community scripts. Windows, macOS and Linux.",
-    "stars": 496,
-    "language": "JavaScript",
+    "repo": "Kamolia00/ArcadeGames",
+    "desc": "Retro Games using cpp ",
+    "stars": 6,
+    "language": "C++",
     "topics": [
-      "finance"
+      "raylib"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-11-13T09:14:09Z",
+    "createdAt": "2026-05-12T12:56:45Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-12T10:49:43Z",
+    "ts": "2026-12-14T08:57:01Z",
     "retryCount": 1
   },
   {
-    "repo": "komako-workshop/digital-oracle",
-    "desc": "Don't read news. Read market prices. Open-source AI agent skill that queries 24 live zero-API-key financial data sources (Polymarket, Kalshi, FRED, CFTC, CBOE, NY Fed, Hyperliquid, H100 GPU spot, SEC EDGAR & more) for real-time cross-market forecasting.",
-    "stars": 924,
-    "language": "Python",
+    "repo": "khoai-tay-lab/khoai-fish",
+    "desc": "Lightweight Rust desktop aquarium overlay (ASCII / Unicode) for Linux X11 and Windows",
+    "stars": 10,
+    "language": "Rust",
     "topics": [
-      "finance"
+      "ascii-art"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-03-11T05:53:21Z",
+    "createdAt": "2026-12-10T19:17:58Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-14T06:32:35Z",
+    "ts": "2026-12-14T17:36:07Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "kimberly-shukla-9/klevgrand-brusfri",
+    "desc": "Removes background noise and hum from audio recordings using spectral subtraction in the Windows app Brusfri.",
+    "stars": 68,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:19:21Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:20:52Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "kreiach/8Blit",
+    "desc": "Episode source code for the 8-bit Atari 2600 / VCS / Video Computer System, one of the pioneering home gaming consoles.",
+    "stars": 59,
+    "language": "Assembly",
+    "topics": [
+      "retrocomputing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2020-11-09T19:45:43Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-12T20:43:55Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "lakka-ai/lakka",
+    "desc": "Lakka is a self-hosted AI control plane for teams of 10 to 50 people: one install, your own model keys, and one identity and policy model applied across web chat, an OpenAI-compatible API and MCP. Spend cannot exceed a cap, every request is attributed and traced, and a tool can never do what the requesting user is not allowed to do.",
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-11T16:06:56Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-12T13:03:08Z",
     "retryCount": 1
   },
   {
@@ -586,7 +816,39 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-20T22:40:34Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "lustewart/plogue-bidule",
+    "desc": "Plogue Bidule is a modular audio and MIDI patching environment for building custom signal routing and generative setups on Windows.",
+    "stars": 68,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:14:37Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:15:25Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "M4slan/heavyocity-novo-modern-strings",
+    "desc": "Heavyocity Novo Modern Strings provides the company's hybrid string library for film and game composers, combining a full chamber ensemble with granular and rhythmic sound design, usable on Windows.",
+    "stars": 70,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:37:02Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:37:57Z",
+    "retryCount": 1
   },
   {
     "repo": "mannietech15/system-design-mastery",
@@ -605,6 +867,70 @@
     "retryCount": 1
   },
   {
+    "repo": "Marigold1122/WebUtau",
+    "desc": "浏览器端虚拟歌姬工作站 — 导入 MIDI，填写歌词，驱动 UTAU 声库演唱，支持 SeedVC 音色转换与多轨伴奏混音。",
+    "stars": 53,
+    "language": "C#",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-02-25T04:41:19Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T03:33:49Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "maxliebscher/WeedsJS",
+    "desc": "Procedural grass, row crops, vineyards and wildflower habitats for Three.js and WebGPU.",
+    "stars": 49,
+    "language": "JavaScript",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T11:27:04Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T07:49:08Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "mehmetbarbosa/cinesamples-hollywoodwinds",
+    "desc": "Cinesamples Hollywoodwinds is an orchestral woodwind sample library that layers ensemble runs and sustains into film score arrangements on Windows.",
+    "stars": 70,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:30:55Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:32:02Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "melissatiwari/garritan-cfx-concert-grand",
+    "desc": "Garritan CFX Concert Grand is a sampled Yamaha CFX concert grand piano library for Windows. Includes close and ambient mic perspectives, 24-bit sample depth and a configurable sympathetic resonance engine.",
+    "stars": 68,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:14:58Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:15:46Z",
+    "retryCount": 1
+  },
+  {
     "repo": "mgtaco/terminal-lyrics",
     "desc": "Perfectly synced giant block lyrics in your terminal",
     "stars": 18,
@@ -618,7 +944,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T16:36:23Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mifsopo1/MifBlender",
@@ -634,7 +960,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T04:40:38Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "millida/launcher",
@@ -647,19 +973,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T04:44:29.728Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "MiniMax-AI/minimax-code",
-    "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-    "stars": 3114,
-    "language": "TypeScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 201,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-11T06:52:42.228Z",
     "retryCount": 2
   },
   {
@@ -673,7 +986,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T21:38:58.706Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -689,7 +1002,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mrnote-ai/MRNote",
@@ -705,7 +1018,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T22:49:07Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "NextAgentX/qoder-trae-workbuddy-switch",
+    "desc": "WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.",
+    "stars": 616,
+    "language": "Rust",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 25,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T11:03:46.957Z",
+    "retryCount": 1
   },
   {
     "repo": "Nexvyn/rynix-studio",
@@ -721,7 +1047,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-27T19:08:27Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Nibdi/asciiglow",
@@ -736,7 +1062,7 @@
     "createdAt": "2026-12-03T20:02:58Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-11T16:46:35Z",
+    "ts": "2026-12-14T23:35:45Z",
     "retryCount": 1
   },
   {
@@ -753,6 +1079,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T04:26:35Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Now4k4003/tal-filter-2",
+    "desc": "Tal Filter 2 continues the Tal series with a refined resonant filter bank for Windows, adding an envelope follower and stereo-linked modulation for sound design.",
+    "stars": 67,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:17:45Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:18:54Z",
     "retryCount": 1
   },
   {
@@ -768,8 +1110,8 @@
     "createdAt": "2026-12-07T12:33:57Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-14T00:55:19Z",
-    "retryCount": 1
+    "ts": "2026-12-15T00:58:23Z",
+    "retryCount": 2
   },
   {
     "repo": "Orkas-AI/Orkas-VideoStudio",
@@ -785,7 +1127,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T10:05:07Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "orkeveli1976/thicketry-scatter",
@@ -801,22 +1143,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T09:53:17Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "ovis-sh/ovis",
-    "desc": "Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.",
-    "stars": 2334,
-    "language": "TypeScript",
-    "topics": [
-      "mobile"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-09-17T18:52:07Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-14T08:45:26Z",
     "retryCount": 2
   },
   {
@@ -830,35 +1156,118 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T04:44:29.728Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
-    "repo": "piotrmocko/mzd-v74-tweaks",
-    "desc": "Modifications of Mazda MZD Connect infotainment system version 74.00.324",
-    "stars": 56,
-    "language": "JavaScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 1,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-13T08:36:59.024Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "podverse/podverse-api",
-    "desc": "Data API, database migration scripts, and backend services for all Podverse apps",
-    "stars": 34,
-    "language": "TypeScript",
+    "repo": "Paulghosh5583/impact-soundworks-koto-nation",
+    "desc": "Koto Nation; Japanese koto sample library for the Windows desktop; 13-string and 17-string koto articulations, tremolo and glissando techniques, plus bass koto. Film and game composers.",
+    "stars": 70,
+    "language": "Rust",
     "topics": [
-      "podcast"
+      "music-production"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2018-09-03T23:32:34Z",
+    "createdAt": "2026-12-14T00:24:17Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-09T02:17:53Z",
+    "ts": "2026-12-14T00:25:31Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Peng-sharma/steinberg-backbone-2",
+    "desc": "Loads and triggers sampled drum kits and loops for live performance and production in the Windows app Backbone 2.",
+    "stars": 67,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:22:41Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:24:02Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Pengmarcus08/merging-pyramix",
+    "desc": "Merging Pyramix is a digital audio workstation for professional recording, editing, and mixing of multichannel audio projects on Windows.",
+    "stars": 69,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T18:31:16Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-13T18:37:30Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "pharmai/plip",
+    "desc": "Protein-Ligand Interaction Profiler - Analyze and visualize non-covalent protein-ligand interactions in PDB files according to 📝 Schake, Bolz, et al. (2025), https://doi.org/10.1093/nar/gkaf361",
+    "stars": 741,
+    "language": "Python",
+    "topics": [
+      "bioinformatics"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2014-12-16T09:06:43Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-13T11:21:26Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "pillowsofwind/Knowledge-Conflicts-Survey",
+    "desc": "[EMNLP 2024] The official GitHub repo for the survey paper \"Knowledge Conflicts for LLMs: A Survey\"",
+    "stars": 163,
+    "language": "",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2024-06-20T10:35:55Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T07:11:06Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Pr4kashlabs/tal-j-8",
+    "desc": "Tal J 8 is built by Tal Software for Windows music producers, offering a hybrid synthesizer with wavetable oscillators and an onboard effects section for sound design.",
+    "stars": 71,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:14:46Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:15:51Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "pwood752/arturia-pigments-6",
+    "desc": "Synthesizes and modulates layered wavetable, sample and granular engines with dual filter routing in Pigments 6.",
+    "stars": 67,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:17:16Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:18:49Z",
     "retryCount": 1
   },
   {
@@ -875,7 +1284,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-09T14:00:37Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "quecot/procedural-animals",
+    "desc": "Procedural animation technique to create a snake-like movement using raylib and C.",
+    "stars": 12,
+    "language": "C",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2024-07-26T19:38:52Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T04:44:44Z",
+    "retryCount": 1
   },
   {
     "repo": "QwenAudio/FunCineForge",
@@ -891,36 +1316,36 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T07:28:45Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "rajivsolutions/impact-soundworks-shreddage-3-stratus",
+    "desc": "Impact Soundworks Shreddage 3 Stratus; electric guitar sample library for Windows desktop; drop tuning support, DI signal paths and articulation switching. Metal and rock producers.",
+    "stars": 72,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:29:55Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:30:45Z",
     "retryCount": 1
   },
   {
-    "repo": "Ray-lea/Argus",
-    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "stars": 16739,
-    "language": "Rust",
+    "repo": "razeencheng/iosbackup",
+    "desc": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。",
+    "stars": 557,
+    "language": "Go",
     "topics": [],
     "source": "trending",
-    "starGrowth": 1458,
+    "starGrowth": 67,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-13T08:36:59.024Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "Retro-Diffusion/rd-flow-64",
-    "desc": "Inference code for RD Flow 64, a 271M-parameter model that draws real 64x64 pixel art. Windows, Linux and macOS.",
-    "stars": 83,
-    "language": "Python",
-    "topics": [
-      "pixel-art"
-    ],
-    "source": "search",
-    "starGrowth": 9,
-    "createdAt": "2026-11-24T17:20:47Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-11-25T13:57:44Z",
-    "retryCount": 2
+    "ts": "2026-12-15T11:03:46.957Z",
+    "retryCount": 1
   },
   {
     "repo": "RobinsAviary/YueCat",
@@ -936,7 +1361,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T23:56:15Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "rolyatmax/sketches",
@@ -952,7 +1377,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T03:55:26Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "rs6-41/TransitICScanner",
+    "desc": "全世界の交通系ICをスキャンできるアプリ",
+    "stars": 7,
+    "language": "Swift",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-09-05T14:52:18Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T17:22:04Z",
+    "retryCount": 1
   },
   {
     "repo": "ruanchaves/napolab",
@@ -968,20 +1409,36 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-09T13:09:56Z",
-    "retryCount": 5
+    "retryCount": 6
+  },
+  {
+    "repo": "s40homebrew/s40",
+    "desc": "Run native code and homebrew on Nokia Series 40 Platform 2nd-6th gen phones",
+    "stars": 20,
+    "language": "Java",
+    "topics": [
+      "retrocomputing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-14T20:55:32Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-11-17T01:39:39Z",
+    "retryCount": 1
   },
   {
     "repo": "S4YN3X/F_ckCensor",
     "desc": "Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы",
-    "stars": 513,
+    "stars": 529,
     "language": "JavaScript",
     "topics": [],
     "source": "trending",
     "starGrowth": 109,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-15T04:44:29.728Z",
-    "retryCount": 1
+    "ts": "2026-12-15T11:03:46.957Z",
+    "retryCount": 2
   },
   {
     "repo": "shengmojiaogexing/godox-firmware-lab",
@@ -996,7 +1453,39 @@
     "createdAt": "2026-11-07T14:30:28Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-14T08:36:24Z",
+    "ts": "2026-12-14T19:06:33Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "shirleyd4327/east-west-hollywood-orchestra-opus",
+    "desc": "East West Hollywood Orchestra Opus is an orchestral sample library and player for Windows. Includes 60+ articulations, a built-in mixer, and Opus engine preset management.",
+    "stars": 69,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:15:07Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:16:00Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "simsekmason/east-west-voices-of-opera",
+    "desc": "East West Voices Of Opera; operatic solo vocal sample library for Windows desktop; soprano and tenor legato, phrase builder, mood-based articulation switching. Film and classical composers.",
+    "stars": 68,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:28:34Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:30:05Z",
     "retryCount": 1
   },
   {
@@ -1013,7 +1502,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-27T10:31:43Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Skill-Issue-Studios-LLC/starpod",
@@ -1028,20 +1517,55 @@
     "createdAt": "2024-03-20T01:58:26Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-14T04:30:10Z",
-    "retryCount": 4
+    "ts": "2026-12-15T03:01:16Z",
+    "retryCount": 5
   },
   {
-    "repo": "spin311/epic-free-games-claim",
-    "desc": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome &amp; Firefox. Free and open source (GPL-3.0).",
-    "stars": 1314,
-    "language": "TypeScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 372,
+    "repo": "snowworks35/steinberg-dorico-pro-5",
+    "desc": "Steinberg Dorico Pro 5 is the company's professional notation software for Windows composers, with score layout Engrave mode and sample-based playback via NotePerformer support.",
+    "stars": 67,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:21:11Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-13T08:36:59.024Z",
+    "ts": "2026-12-14T00:22:05Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "sophiapro20/plogue-aria-engine",
+    "desc": "Plogue's Aria Engine powers the company's software synthesizers and sample players on Windows, built around a modular synthesis core and sample playback with SFZ support.",
+    "stars": 70,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:31:34Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:32:27Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "stephani3d/presonus-studio-one-7",
+    "desc": "PreSonus Studio One 7 gives producers the company's DAW for Windows recording and mixing, adding clip gain editing and an updated browser for session work.",
+    "stars": 67,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:32:33Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:33:35Z",
     "retryCount": 1
   },
   {
@@ -1061,6 +1585,38 @@
     "retryCount": 1
   },
   {
+    "repo": "StudioFast5/steinberg-retrologue-2",
+    "desc": "Steinberg Retrologue 2 delivers the company's analog-modeling synthesizer for Windows music producers, with three oscillators and a multi-mode filter section for sound design.",
+    "stars": 67,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:19:34Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:20:28Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "studiohillhawk05/klevgrand-faffner",
+    "desc": "Klevgrand Faffner brings the Swedish developer's multi-effect processor to Windows, combining modulation, delay and filtering in one chain for sound design work.",
+    "stars": 67,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:29:26Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:31:02Z",
+    "retryCount": 1
+  },
+  {
     "repo": "swallow-llm/leaderboard",
     "desc": "Swallow LLM Leaderboard",
     "stars": 1,
@@ -1074,7 +1630,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T05:45:36Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "SwankyMan88/Smolder",
@@ -1090,35 +1646,54 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T22:48:16Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
-    "repo": "syswraith/chip8",
-    "desc": "CHIP-8 emulator written using Raylib in C.",
-    "stars": 3,
-    "language": "C",
+    "repo": "tetsu97/klipper-phase-correction",
+    "desc": "Step-timing phase correction for Klipper/Kalico: calibrates and cancels stepper motor harmonic errors with an accelerometer. Plugin, no firmware fork. Inspired by Prusa's phase stepping.",
+    "stars": 168,
+    "language": "Python",
     "topics": [
-      "raylib"
+      "3d-printing"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-06-10T08:52:04Z",
+    "createdAt": "2026-12-03T14:41:04Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-01T11:45:11Z",
+    "ts": "2026-12-14T17:08:38Z",
     "retryCount": 1
   },
   {
-    "repo": "T-Auto/dsh-ops",
-    "desc": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
-    "stars": 6343,
-    "language": "JavaScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 80,
+    "repo": "thembab1999/heavyocity-mosaic-keys",
+    "desc": "For composers scoring to picture, Heavyocity Mosaic Keys is the Windows instrument that layers hybrid keyboard textures into cinematic cues.",
+    "stars": 69,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:16:29Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-15T04:44:29.728Z",
+    "ts": "2026-12-14T00:17:27Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "thompsonemily2000/audiobro-la-scoring-strings-3",
+    "desc": "Audiobro La Scoring Strings 3; orchestral string sample library for Windows desktop; legato phrasing, divisi sections and dynamic articulation control. Film and game composers.",
+    "stars": 69,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T00:17:51Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T00:18:54Z",
     "retryCount": 1
   },
   {
@@ -1135,6 +1710,22 @@
     "retryCount": 1
   },
   {
+    "repo": "VandanaSh178/WanderLust",
+    "desc": "Full-stack travel listing application inspired by Airbnb, featuring property listings and user interactions.",
+    "stars": 8,
+    "language": "JavaScript",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-12-18T07:24:04Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T06:11:20Z",
+    "retryCount": 1
+  },
+  {
     "repo": "Veronikalab/ashampoo-photo-commander-18",
     "desc": "Ashampoo Photo Commander 18: all-in-one photo management and editing suite for Windows 10/11, with batch conversion, RAW file support, panorama stitching and face recognition for home photo libraries and print projects.",
     "stars": 55,
@@ -1148,7 +1739,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-03T23:59:58Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Vocaler-AI/music-skills",
@@ -1164,23 +1755,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T20:48:46Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "WCY-dt/SEU-CyberSecurity-courses",
-    "desc": "东南大学网络空间安全学院学习资料整理。包含课件、笔记、试卷、作业等。",
-    "stars": 438,
-    "language": "C++",
-    "topics": [
-      "course"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2021-04-23T16:58:27Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-13T13:12:47Z",
-    "retryCount": 4
+    "retryCount": 2
   },
   {
     "repo": "weightspacelabs/theta",
@@ -1196,38 +1771,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T16:11:52Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
-    "repo": "wink-travel/wink-sdk-java",
-    "desc": "wink.travel SDK for Java",
-    "stars": 5,
-    "language": "Shell",
-    "topics": [
-      "travel"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2021-08-07T08:17:59Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-13T08:10:02Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "xorespesp/NppDOOM",
-    "desc": "Play DOOM in Notepad++",
-    "stars": 7,
-    "language": "C",
+    "repo": "yantavares/ascii.mp4",
+    "desc": "Turns videos and your webcam into ASCII art in the terminal!",
+    "stars": 116,
+    "language": "Python",
     "topics": [
       "ascii-art"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2024-03-21T06:00:32Z",
+    "createdAt": "2024-05-01T16:02:03Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-06T05:34:43Z",
+    "ts": "2026-12-15T02:08:05Z",
     "retryCount": 1
   }
 ]
