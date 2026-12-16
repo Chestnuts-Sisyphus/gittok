@@ -13,7 +13,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T23:41:42Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "51bodila/all-uncensored-ai",
@@ -29,7 +29,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T08:12:37Z",
-    "retryCount": 3
+    "retryCount": 4
+  },
+  {
+    "repo": "981377660LMT/algorithm-study",
+    "desc": "Algorithm Notes and Templates (written in python,golang and typescript) ",
+    "stars": 276,
+    "language": "TypeScript",
+    "topics": [
+      "algorithms"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2021-07-14T08:03:03Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-16T15:55:13Z",
+    "retryCount": 1
   },
   {
     "repo": "absswds/GameNest",
@@ -61,23 +77,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T23:56:36Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "ad-si/Coding-Flashcards",
-    "desc": "Over 1000 flashcards to learn Rust, SQLite, Lua, C, Godot, or Wolfram Language from first principles. Written in markdown with script to convert them to Anki decks or PDF files.",
-    "stars": 779,
-    "language": "Rust",
-    "topics": [
-      "learning"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2024-03-03T10:58:05Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-14T08:26:18Z",
-    "retryCount": 6
+    "retryCount": 4
   },
   {
     "repo": "AgnesAI-Labs/agnes-harness",
@@ -103,23 +103,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T04:46:59.211Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "AlienTechSoftware/notecraft",
-    "desc": "Note taking and organization; an open-source, clean-room reimplementation of Microsoft OneNote, rebuilt in pure Rust.",
-    "stars": 471,
-    "language": "Rust",
-    "topics": [
-      "note-taking"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-10-17T18:30:53Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-16T04:31:27Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "allswebtech/hoprig",
@@ -134,8 +118,8 @@
     "createdAt": "2026-11-14T15:18:37Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-14T12:48:31Z",
-    "retryCount": 3
+    "ts": "2026-12-16T12:26:17Z",
+    "retryCount": 4
   },
   {
     "repo": "AmandaZheng03/photools-imatch",
@@ -151,23 +135,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T04:01:45Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
-    "repo": "amcharts/amcharts5",
-    "desc": "JavaScript and TypeScript charts and maps: XY, pie, map, stock, Gantt, hierarchy, flow, radar and timeline charts, on canvas or as SVG",
-    "stars": 450,
-    "language": "TypeScript",
+    "repo": "andresmoschini/monospace",
+    "desc": "Draw ASCII and Unicode box-drawing diagrams in your terminal: an interactive editor, a CLI renderer and Rust libraries for plain-text diagrams that diff cleanly, embed in Markdown and live in git.",
+    "stars": 9,
+    "language": "Rust",
     "topics": [
-      "maps"
+      "ascii-art"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2021-07-12T11:14:21Z",
+    "createdAt": "2026-09-04T20:32:34Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-16T07:58:48Z",
-    "retryCount": 6
+    "ts": "2026-12-16T21:52:47Z",
+    "retryCount": 1
   },
   {
     "repo": "Anil-matcha/glm-uncensored",
@@ -186,33 +170,17 @@
     "retryCount": 1
   },
   {
-    "repo": "apetavern/grubs",
-    "desc": "A worms-inspired artillery game for s&box with randomly generated levels.",
-    "stars": 50,
-    "language": "C#",
-    "topics": [
-      "procedural-generation"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2021-11-21T15:03:32Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-15T21:24:28Z",
-    "retryCount": 6
-  },
-  {
     "repo": "ardia-browser/ardia",
     "desc": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.",
-    "stars": 4415,
+    "stars": 4451,
     "language": "Rust",
     "topics": [],
     "source": "trending",
     "starGrowth": 166,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-16T15:12:40.413Z",
-    "retryCount": 1
+    "ts": "2026-12-16T22:00:04.100Z",
+    "retryCount": 2
   },
   {
     "repo": "Augmenta-tech/Augmenta",
@@ -231,6 +199,22 @@
     "retryCount": 1
   },
   {
+    "repo": "Bai-2008/Hassle-Kam-CN",
+    "desc": "原作者授权中文版 Hassle Kam.｜哈苏风格相机：XPAN 65:24 宽幅 / X2D II 4:3 · LUNA.4I 影像算法 · 胶片滤镜与 3D LUT · 电影感相框 · 桌面小部件",
+    "stars": 224,
+    "language": "",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-11T05:43:27Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-16T16:24:05Z",
+    "retryCount": 1
+  },
+  {
     "repo": "Benboerba620/ai-signal",
     "desc": "和奔波儿r一起追踪 AI 一线声音：每天自动抓取一线播客、人物访谈、精选 X 和官方博客，让你的 Agent 生成个性化日报。",
     "stars": 86,
@@ -244,7 +228,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T22:35:46Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "bex-co/bex",
@@ -257,23 +241,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T06:52:42.228Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "bharinosha/portfolio-analysis",
-    "desc": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
-    "stars": 482,
-    "language": "Python",
-    "topics": [
-      "finance"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T23:27:31Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-15T00:02:21Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "bowang-lab/BioReason",
@@ -308,6 +276,22 @@
     "retryCount": 1
   },
   {
+    "repo": "Chaotic-Pendulum/Gensokyo-3D",
+    "desc": "幻想乡 3D：由 GPT-6.3 Astra 编写代码、程序化生成的东方幻想乡（33 处区域实时漫游 / 35 个 Blender 工程 / 4K 短片）｜Procedural 3D Touhou Gensokyo built with GPT-6.3 Astra",
+    "stars": 57,
+    "language": "C++",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T13:44:29Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-16T08:22:12Z",
+    "retryCount": 1
+  },
+  {
     "repo": "chowdhurydebra636/massive-prime",
     "desc": "For PC builders and system integrators, Massive Prime is the Windows tool that selects compatible parts and estimates power draw and cost before purchase.",
     "stars": 122,
@@ -321,7 +305,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T02:46:32Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "coreguardianswell76/serato-dj-pro",
@@ -337,7 +321,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T13:53:30Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "csinva/weight-space-programming-autoresearch",
@@ -353,7 +337,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T14:01:26Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "d3xvn/pawn",
@@ -370,20 +354,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T16:08:11Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "davidondrej/cloudroom",
-    "desc": "Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
-    "stars": 2477,
-    "language": "TypeScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 41,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-13T08:36:59.024Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "deployserverquery1/helicon-focus",
@@ -430,8 +401,8 @@
     "createdAt": "2026-12-06T11:32:02Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-16T04:54:24Z",
-    "retryCount": 1
+    "ts": "2026-12-16T10:26:59Z",
+    "retryCount": 2
   },
   {
     "repo": "dwiwozniak/autopsy",
@@ -450,6 +421,38 @@
     "retryCount": 1
   },
   {
+    "repo": "educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2",
+    "desc": "Raylib C++ Starter Template for VSCODE V2",
+    "stars": 1085,
+    "language": "C++",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-05-11T07:35:57Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T07:29:39Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "eecavanna/open-code-review-container",
+    "desc": "Container image for Open Code Review",
+    "stars": 1,
+    "language": "Dockerfile",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-16T07:11:19Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-16T20:59:06Z",
+    "retryCount": 1
+  },
+  {
     "repo": "fajarsong1986/pomfort-livegrade-pro",
     "desc": "Pomfort Livegrade Pro is a live color grading and look management tool for film sets. Supports real-time camera grading, LUT box control and CDL workflows on Windows.",
     "stars": 117,
@@ -464,22 +467,6 @@
     "bigbros": [],
     "ts": "2026-12-13T04:24:00Z",
     "retryCount": 1
-  },
-  {
-    "repo": "fangpetrov/smaart",
-    "desc": "Smaart is a live sound measurement and analysis software for Windows. Includes dual-channel FFT analysis, real-time spectrum monitoring, and impulse response measurement.",
-    "stars": 68,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T03:56:28Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-13T04:01:56Z",
-    "retryCount": 6
   },
   {
     "repo": "feature23/StringSimilarity.NET",
@@ -510,40 +497,8 @@
     "createdAt": "2020-09-18T05:45:34Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-13T03:39:25Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "foxsolutions479/isadora",
-    "desc": "Isadora; modular visual programming environment for Windows desktop; realtime media processing, interactive stage control, sensor and MIDI input mapping. Live performance and installation artists.",
-    "stars": 71,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T05:09:39Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-13T05:15:16Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "GiantInfiltrator/irfanview",
-    "desc": "IrfanView 4.85 local workstation deployment package, optimized for rapid desktop utility integration in 2023.",
-    "stars": 101,
-    "language": "HTML",
-    "topics": [
-      "photography"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-06-10T11:31:50Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-14T13:06:26Z",
-    "retryCount": 6
+    "ts": "2026-12-16T19:33:58Z",
+    "retryCount": 2
   },
   {
     "repo": "gnovotny/nothing-to-watch",
@@ -559,7 +514,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T09:45:17Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "google-research/harness2",
@@ -575,22 +530,6 @@
     "retryCount": 1
   },
   {
-    "repo": "gregoryworks345/dolby-atmos-production-suite",
-    "desc": "Dolby Atmos Production Suite is audio mixing software for creating and delivering immersive Dolby Atmos soundtracks in film and music production.",
-    "stars": 66,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T04:47:59Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-13T04:56:35Z",
-    "retryCount": 6
-  },
-  {
     "repo": "GustavoDing/kaleidoscope",
     "desc": "Kaleidoscope is a color palette and theme manager app for Windows. Includes palette extraction, live theme preview, and export to CSS, JSON and ASE formats.",
     "stars": 121,
@@ -604,7 +543,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T04:51:42Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Halley-Lab/Awesome-3D-Coding",
@@ -620,22 +559,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T07:46:04Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "hendrawalker/mevislab",
-    "desc": "Mevislab is a medical image processing and visualization framework for research and development. Supports rapid prototyping, DICOM import and a visual programming interface on Windows.",
-    "stars": 116,
-    "language": "Rust",
-    "topics": [
-      "photography"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T03:39:19Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-13T03:44:29Z",
     "retryCount": 2
   },
   {
@@ -681,7 +604,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T15:12:31Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Jakeschincariol/youtube-agent-skill",
@@ -713,6 +636,22 @@
     "retryCount": 1
   },
   {
+    "repo": "joeseesun/sip",
+    "desc": "Sip 细品 · 在 Mac 上读 RSS 和电子书，逐句听播客，重温划线与生词。 | A native macOS reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance.",
+    "stars": 104,
+    "language": "Rust",
+    "topics": [
+      "podcast"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-11T08:50:51Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-16T16:29:59Z",
+    "retryCount": 1
+  },
+  {
     "repo": "jpoindexter/ableton-mcp",
     "desc": "Control Ableton Live with AI - 200+ tools via MCP, REST API, and Max for Live. Works with Claude, Ollama, OpenAI, Groq.",
     "stars": 63,
@@ -725,8 +664,8 @@
     "createdAt": "2026-01-27T17:11:11Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-15T19:54:57Z",
-    "retryCount": 1
+    "ts": "2026-12-16T19:19:07Z",
+    "retryCount": 2
   },
   {
     "repo": "lainejones/Execintosh",
@@ -742,23 +681,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T03:52:24Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "mannietech15/system-design-mastery",
-    "desc": "Ace your system design interview by running the systems, not memorizing diagrams. 26 concepts (rate limiters to Raft to capacity estimation), each about 150 lines of tested, zero-dependency Python, plus 4 end-to-end designs, 11 mock interviews, a 4-week study plan and 208 Anki flashcards.",
-    "stars": 299,
-    "language": "Python",
-    "topics": [
-      "backend"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-30T23:41:17Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-11T19:01:27Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Marigold1122/WebUtau",
@@ -774,20 +697,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T03:33:49Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mattdesl/gifenc",
     "desc": "fast GIF encoding",
-    "stars": 572,
+    "stars": 580,
     "language": "JavaScript",
     "topics": [],
     "source": "trending",
     "starGrowth": 47,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-16T15:12:40.413Z",
-    "retryCount": 1
+    "ts": "2026-12-16T22:00:04.100Z",
+    "retryCount": 2
   },
   {
     "repo": "mifsopo1/MifBlender",
@@ -803,7 +726,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T18:08:01Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -819,7 +742,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "mrnote-ai/MRNote",
@@ -835,7 +758,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T22:49:07Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "NextAgentX/qoder-trae-workbuddy-switch",
@@ -864,7 +787,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-27T19:08:27Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "OpenBeta/open-tacos",
@@ -879,8 +802,8 @@
     "createdAt": "2021-03-10T15:01:47Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-16T02:25:05Z",
-    "retryCount": 2
+    "ts": "2026-12-16T20:58:44Z",
+    "retryCount": 1
   },
   {
     "repo": "Orkas-AI/Orkas-VideoStudio",
@@ -896,7 +819,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-28T10:05:07Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "pillowsofwind/Knowledge-Conflicts-Survey",
@@ -928,7 +851,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T09:00:10Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "pranavgn12/Tic-Tac-Toe-C-Minimax-Raylib-Animated",
@@ -944,7 +867,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T06:18:26Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "proxy-light-12/autodesk-lustre-2026",
@@ -960,7 +883,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T00:17:14Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "razeencheng/iosbackup",
@@ -973,7 +896,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T11:03:46.957Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "reylosql/kyber",
@@ -988,8 +911,8 @@
     "createdAt": "2026-11-02T07:50:31Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-16T07:57:21Z",
-    "retryCount": 3
+    "ts": "2026-12-16T21:53:48Z",
+    "retryCount": 4
   },
   {
     "repo": "Ryan-PG/Ry-SRT",
@@ -1005,7 +928,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T14:55:35Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "s40homebrew/s40",
@@ -1021,7 +944,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-17T01:39:39Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "S4YN3X/F_ckCensor",
@@ -1034,7 +957,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T11:03:46.957Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "shengmojiaogexing/godox-firmware-lab",
@@ -1050,7 +973,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T22:24:36Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "sjtuyinjie/Ultra-Fusion",
@@ -1066,7 +989,7 @@
     "silentRounds": 1,
     "bigbros": [],
     "ts": "2026-11-27T10:31:43Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "swallow-llm/leaderboard",
@@ -1082,6 +1005,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T05:45:36Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "takismartgamer123-rgb/RaymothFM",
+    "desc": "Next-Gen linux file manager Speed focused ⚡",
+    "stars": 4,
+    "language": "C++",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-08-23T10:37:45Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T21:39:20Z",
     "retryCount": 1
   },
   {
@@ -1111,23 +1050,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T13:30:31Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "Veronikalab/ashampoo-photo-commander-18",
-    "desc": "Ashampoo Photo Commander 18: all-in-one photo management and editing suite for Windows 10/11, with batch conversion, RAW file support, panorama stitching and face recognition for home photo libraries and print projects.",
-    "stars": 55,
-    "language": "Rust",
-    "topics": [
-      "photography"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-03T23:55:03Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-03T23:59:58Z",
-    "retryCount": 1
+    "retryCount": 3
   },
   {
     "repo": "Vocaler-AI/music-skills",
@@ -1143,7 +1066,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T20:48:46Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "walidboulanouar/freefall",
@@ -1159,32 +1082,64 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T08:52:30Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "Xzhisan/volt-4wd",
+    "desc": "电光四驱 · VOLT 4WD ｜ 主打一个爽。40 辆赛车，9 条双向赛道，32 条捷径。连漂抵时，完美氮气。Free WebGL 2 arcade racing game for mobile and desktop. One offline HTML file.",
+    "stars": 48,
+    "language": "JavaScript",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T09:11:40Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T03:30:45Z",
+    "retryCount": 1
   },
   {
     "repo": "yreidev/workbuddy2api-panel",
     "desc": "把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。",
-    "stars": 320,
+    "stars": 321,
     "language": "Go",
     "topics": [],
     "source": "trending",
     "starGrowth": 5,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-16T15:12:40.413Z",
-    "retryCount": 1
+    "ts": "2026-12-16T22:00:04.100Z",
+    "retryCount": 2
   },
   {
     "repo": "Zaneris/passenger",
     "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-    "stars": 1735,
+    "stars": 1855,
     "language": "C#",
     "topics": [],
     "source": "trending",
     "starGrowth": 521,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-16T15:12:40.413Z",
+    "ts": "2026-12-16T22:00:04.100Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "zju3dv/PhysStudio",
+    "desc": "A vibe-coded world simulator for recreating and exploring physics-based animation.",
+    "stars": 108,
+    "language": "Python",
+    "topics": [
+      "physics"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-30T04:23:34Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-16T04:33:59Z",
     "retryCount": 1
   }
 ]
