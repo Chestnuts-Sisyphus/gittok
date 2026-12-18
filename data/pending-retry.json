@@ -1,37 +1,5 @@
 [
   {
-    "repo": "0smanturgut/Dem-Bilge-9B-Instruct-TR",
-    "desc": "Dem: kendi bilgisayarınızda çalışan Türkçe sohbet asistanı · Bilge-9B-Base tabanlı · GGUF, Ollama, transformers · Built with Bilge",
-    "stars": 1,
-    "language": "Python",
-    "topics": [
-      "llm-model"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T08:24:48Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-14T23:41:42Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "51bodila/all-uncensored-ai",
-    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 7349,
-    "language": "Python",
-    "topics": [
-      "privacy"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-10T16:25:28Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T15:14:11Z",
-    "retryCount": 6
-  },
-  {
     "repo": "981377660LMT/algorithm-study",
     "desc": "Algorithm Notes and Templates (written in python,golang and typescript) ",
     "stars": 276,
@@ -45,7 +13,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T15:55:13Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "absswds/GameNest",
@@ -61,7 +29,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T17:52:49Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "AienTech/dossier",
@@ -74,7 +42,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T04:46:59.211Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "albert-kowalczyk/steinberg-wavelab-pro",
@@ -119,7 +87,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T02:32:56Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "Chaotic-Pendulum/Gensokyo-3D",
@@ -135,39 +103,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T08:22:12Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases",
-    "desc": "GPT-6.3 Astra community demos and use cases in 11 languages. Explore games, 3D worlds, animation, audio, video editing and coding with original sources.",
-    "stars": 75,
-    "language": "Python",
-    "topics": [
-      "creative-coding"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-03T05:39:54Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T13:24:57Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "client-hub-north27/magix-sound-forge-pro",
-    "desc": "Magix Sound Forge Pro is a digital audio editor for recording, editing, and mastering sound files on Windows.",
-    "stars": 192,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T04:59:06Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T17:02:11Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "csinva/weight-space-programming-autoresearch",
@@ -186,22 +122,6 @@
     "retryCount": 1
   },
   {
-    "repo": "Daniel-dutta/topaz-jpeg-to-raw-ai",
-    "desc": "Topaz Jpeg To Raw Ai is an image converter that turns JPEG photos into RAW files for editing on Windows.",
-    "stars": 122,
-    "language": "Rust",
-    "topics": [
-      "photography"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-15T22:45:01Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:44:55Z",
-    "retryCount": 1
-  },
-  {
     "repo": "degenview/degenview",
     "desc": "Open-source TradingView alternative with Pine script support",
     "stars": 449,
@@ -212,6 +132,19 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "digitalsamba/agent-video-toolkit",
+    "desc": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
+    "stars": 3064,
+    "language": "Python",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 11,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-18T12:17:15.375Z",
     "retryCount": 1
   },
   {
@@ -228,7 +161,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:02:51Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2",
@@ -260,7 +193,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T20:59:06Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "EmmaAydin6423/topaz-adjust-ai",
@@ -276,23 +209,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T17:08:49Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "fengkumar/orcaslicer",
-    "desc": "Slices and prepares 3D printing models with multi-material support and G-code preview in the Windows app OrcaSlicer.",
-    "stars": 190,
-    "language": "Rust",
-    "topics": [
-      "3d-printing"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T15:39:12Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T17:02:58Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "FortoGraphy/prism-download-manager",
@@ -305,54 +222,32 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "getopenpost/openpost",
+    "desc": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.",
+    "stars": 1159,
+    "language": "Go",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 34,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-18T12:17:15.375Z",
     "retryCount": 1
   },
   {
-    "repo": "gnovotny/nothing-to-watch",
-    "desc": "Experimental webgpu/webgl gallery that can visualize hundreds of thousands of film posters as a voronoi diagram",
-    "stars": 718,
-    "language": "TypeScript",
-    "topics": [
-      "creative-coding"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-03-03T16:08:41Z",
+    "repo": "grapedjuice/ytm-rs",
+    "desc": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+    "stars": 5091,
+    "language": "Rust",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 114,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-14T09:45:17Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "goccy/go-linux",
-    "desc": "A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo",
-    "stars": 619,
-    "language": "Go",
-    "topics": [
-      "emulator"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-30T09:36:10Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-16T07:45:04Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "Halley-Lab/Awesome-3D-Coding",
-    "desc": "Papers, benchmarks, datasets, and tools for 3D coding, from parametric CAD to interactive worlds.",
-    "stars": 202,
-    "language": "",
-    "topics": [
-      "procedural-generation"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-20T02:36:37Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T12:33:00Z",
+    "ts": "2026-12-18T12:17:15.375Z",
     "retryCount": 1
   },
   {
@@ -395,7 +290,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T07:39:54Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "jaisurya-dev-art/rigby2d",
@@ -408,7 +303,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "joeseesun/sip",
@@ -424,39 +319,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T20:08:26Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "Kowalczykgalih5307/audiobro-la-modern-strings",
-    "desc": "Audiobro La Modern Strings is a sampled string library for orchestral composition on Windows. Includes 60-piece ensemble sections, divisi articulation control and tempo-synced performance phrases.",
-    "stars": 192,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-14T00:27:13Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:52:55Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "kusumajoaquin/8dio-adagio-violins",
-    "desc": "8Dio Adagio Violins is a deep-sampled orchestral string library for Windows. Includes solo and ensemble legato patches, 3 mic positions, and expressive dynamic bowing articulations.",
-    "stars": 191,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-14T00:11:42Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:51:33Z",
-    "retryCount": 6
+    "retryCount": 5
   },
   {
     "repo": "Kylew10/vir2-syncussion-sy-1",
@@ -472,7 +335,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:58:57Z",
-    "retryCount": 5
+    "retryCount": 1
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -504,20 +367,17 @@
     "retryCount": 1
   },
   {
-    "repo": "loudcraftfire2004/klevgrand-digiphaser",
-    "desc": "Klevgrand Digiphaser brings the Swedish studio's phase modulation effect to Windows, with dual phaser engines and tempo-synced modulation for guitar and synth tracks.",
-    "stars": 191,
+    "repo": "longbridge/nsh",
+    "desc": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+    "stars": 5014,
     "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-14T00:43:26Z",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 120,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-17T16:55:19Z",
-    "retryCount": 6
+    "ts": "2026-12-18T12:17:15.375Z",
+    "retryCount": 1
   },
   {
     "repo": "Marigold1122/WebUtau",
@@ -549,7 +409,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-01T13:11:53Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -581,7 +441,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T22:49:07Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "NextAgentX/qoder-trae-workbuddy-switch",
@@ -610,7 +470,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-27T19:08:27Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "openai/community-plugins",
@@ -639,7 +499,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:55:47Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "redsnow587/arturia-filter-mini",
@@ -658,22 +518,6 @@
     "retryCount": 1
   },
   {
-    "repo": "reylosql/kyber",
-    "desc": "An in-database reactivity engine & extension for live queries in Postgres",
-    "stars": 747,
-    "language": "TypeScript",
-    "topics": [
-      "backend"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-02T07:50:31Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T18:40:25Z",
-    "retryCount": 6
-  },
-  {
     "repo": "ridho-app2003/plogue-chipsounds",
     "desc": "Plogue Chipsounds is a chiptune-style software instrument plugin for Windows. Includes emulations of vintage 8-bit sound chips, per-chip synthesis parameters and MIDI CC mapping.",
     "stars": 189,
@@ -687,7 +531,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:56:43Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "romerojoyce39/8dio-hybrid-tools",
@@ -722,22 +566,6 @@
     "retryCount": 1
   },
   {
-    "repo": "sdkowl7583/on1-nonoise-ai-2025",
-    "desc": "On1 NoNoise AI 2025 is photo noise reduction software that removes luminance and color noise from RAW images while recovering fine detail.",
-    "stars": 94,
-    "language": "Rust",
-    "topics": [
-      "photography"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-15T22:17:03Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:50:42Z",
-    "retryCount": 1
-  },
-  {
     "repo": "shell-media478/steinberg-groove-agent-6",
     "desc": "Steinberg Groove Agent 6 is a drum workstation and beat production plugin for Windows. Supports acoustic and electronic kits, pattern sequencing and multi-output mixing.",
     "stars": 189,
@@ -751,7 +579,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:58:11Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "sirmick/mac-phoenix",
@@ -767,7 +595,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T19:18:24Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "soumatheusgomes/vibe-coding-toolkit",
@@ -780,7 +608,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "storytold/pdfcraft",
@@ -793,7 +621,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "sun168567/cc-desk-tunnel",
@@ -822,7 +650,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T05:45:36Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "takismartgamer123-rgb/RaymothFM",
@@ -838,7 +666,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T21:39:20Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "TerraForged/TerraForged",
@@ -854,7 +682,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T22:41:40Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Xzhisan/volt-4wd",
@@ -870,20 +698,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T03:30:45Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "Zaneris/passenger",
-    "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-    "stars": 2052,
-    "language": "C#",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 388,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "zju3dv/PhysStudio",
@@ -899,6 +714,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T03:07:59Z",
-    "retryCount": 3
+    "retryCount": 1
   }
 ]
