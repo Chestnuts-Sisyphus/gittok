@@ -1,5 +1,37 @@
 [
   {
+    "repo": "0smanturgut/Dem-Bilge-9B-Instruct-TR",
+    "desc": "Dem: kendi bilgisayarınızda çalışan Türkçe sohbet asistanı · Bilge-9B-Base tabanlı · GGUF, Ollama, transformers · Built with Bilge",
+    "stars": 1,
+    "language": "Python",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T08:24:48Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T23:41:42Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "51bodila/all-uncensored-ai",
+    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "stars": 7895,
+    "language": "Python",
+    "topics": [
+      "privacy"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-10T16:25:28Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T15:14:11Z",
+    "retryCount": 1
+  },
+  {
     "repo": "981377660LMT/algorithm-study",
     "desc": "Algorithm Notes and Templates (written in python,golang and typescript) ",
     "stars": 276,
@@ -13,7 +45,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T15:55:13Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "absswds/GameNest",
@@ -29,7 +61,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T17:52:49Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "ad-si/Coding-Flashcards",
+    "desc": "Over 1000 flashcards to learn Rust, SQLite, Lua, C, Godot, or Wolfram Language from first principles. Written in markdown with script to convert them to Anki decks or PDF files.",
+    "stars": 779,
+    "language": "Rust",
+    "topics": [
+      "learning"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2024-03-03T10:58:05Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T08:26:18Z",
+    "retryCount": 1
   },
   {
     "repo": "AienTech/dossier",
@@ -58,6 +106,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T17:04:07Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Annarivera34/strezov-sampling-thunder-ensemble-brass",
+    "desc": "Strezov Sampling Thunder Ensemble Brass; cinematic brass ensemble library for the Windows desktop; layered low brass sections, dynamic swells and ensemble articulations. Film and game composers.",
+    "stars": 225,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T23:13:44Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:44:44Z",
     "retryCount": 1
   },
   {
@@ -74,6 +138,22 @@
     "retryCount": 6
   },
   {
+    "repo": "aureth-labs/dsh-aurabot",
+    "desc": "运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。",
+    "stars": 862,
+    "language": "TypeScript",
+    "topics": [
+      "chatbot"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-24T06:43:38Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-18T04:29:35Z",
+    "retryCount": 1
+  },
+  {
     "repo": "Bai-2008/Hassle-Kam-CN",
     "desc": "原作者授权中文版 Hassle Kam.｜哈苏风格相机：XPAN 65:24 宽幅 / X2D II 4:3 · LUNA.4I 影像算法 · 胶片滤镜与 3D LUT · 电影感相框 · 桌面小部件",
     "stars": 256,
@@ -87,6 +167,54 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T02:32:56Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Bayusite284/8dio-lacrimosa-choirs",
+    "desc": "Loads syllable-based choir phrases with legato, poly-syllabic and ostinato articulations for ensemble scoring in the Windows plugin 8Dio Lacrimosa Choirs.",
+    "stars": 236,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:13:52Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:44:44Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Birdwolfopen/cinesamples-cinewinds-core",
+    "desc": "Samples orchestral woodwind phrases into interchangeable articulation patches for the Windows sampler library Cinewinds Core.",
+    "stars": 235,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:52:29Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:44:49Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "blackdesign58/presonus-studio-one-7-artist",
+    "desc": "For home studio producers, PreSonus Studio One 7 Artist is the Windows DAW that records, arranges, and mixes multitrack audio and MIDI projects.",
+    "stars": 239,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:36:59Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:47:12Z",
     "retryCount": 1
   },
   {
@@ -103,6 +231,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T08:22:12Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "clipy-recorder/clipy",
+    "desc": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+    "stars": 4138,
+    "language": "Rust",
+    "topics": [
+      "privacy"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-22T16:08:49Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-10T23:04:33Z",
     "retryCount": 1
   },
   {
@@ -119,33 +263,52 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-05T14:01:26Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "dedishah/mixvibes-remixlive",
+    "desc": "Triggers live loops and scenes from pads with tempo sync and effects in the Windows music app Remixlive by Mixvibes.",
+    "stars": 226,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:40:22Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:47:37Z",
     "retryCount": 1
   },
   {
-    "repo": "degenview/degenview",
-    "desc": "Open-source TradingView alternative with Pine script support",
-    "stars": 449,
+    "repo": "Deepcorehawk/bitwig-studio-5-3",
+    "desc": "Bitwig Studio 5 3 is a modular DAW for music production and live performance. Supports clip launcher workflow, modular devices and per-note modulation, plus multitouch support on Windows.",
+    "stars": 238,
     "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 26,
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:13:23Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 2
+    "ts": "2026-12-17T16:44:58Z",
+    "retryCount": 1
   },
   {
     "repo": "digitalsamba/agent-video-toolkit",
     "desc": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
-    "stars": 3064,
+    "stars": 3070,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 11,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-18T12:17:15.375Z",
-    "retryCount": 1
+    "ts": "2026-12-18T18:31:03.253Z",
+    "retryCount": 2
   },
   {
     "repo": "doorlessai/explainer-video",
@@ -160,8 +323,8 @@
     "createdAt": "2026-12-06T11:32:02Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-17T12:02:51Z",
-    "retryCount": 2
+    "ts": "2026-12-18T05:23:44Z",
+    "retryCount": 3
   },
   {
     "repo": "educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2",
@@ -177,7 +340,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T07:29:39Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "eecavanna/open-code-review-container",
@@ -209,45 +372,112 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T17:08:49Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
-    "repo": "FortoGraphy/prism-download-manager",
-    "desc": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume.",
-    "stars": 5262,
+    "repo": "faststackquery76/mixcraft-10-pro-studio",
+    "desc": "Acoustica's Mixcraft 10 Pro Studio serves as a Windows recording and production suite for musicians and home studios, with loop-based arrangement and built-in melodyne-style pitch editing.",
+    "stars": 237,
     "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 319,
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:38:47Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 2
+    "ts": "2026-12-17T16:47:54Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "freitaslata07/native-instruments-enhanced-eq",
+    "desc": "Native Instruments Enhanced EQ delivers the company's analog-modeled equalizer for Windows mixing sessions, with four bands and low/high cut filters for shaping tracks.",
+    "stars": 226,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:15:00Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:48:30Z",
+    "retryCount": 1
   },
   {
     "repo": "getopenpost/openpost",
     "desc": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.",
-    "stars": 1159,
+    "stars": 1162,
     "language": "Go",
     "topics": [],
     "source": "trending",
     "starGrowth": 34,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-18T12:17:15.375Z",
+    "ts": "2026-12-18T18:31:03.253Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "gnovotny/nothing-to-watch",
+    "desc": "Experimental webgpu/webgl gallery that can visualize hundreds of thousands of film posters as a voronoi diagram",
+    "stars": 719,
+    "language": "TypeScript",
+    "topics": [
+      "creative-coding"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-03-03T16:08:41Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-14T09:45:17Z",
     "retryCount": 1
   },
   {
     "repo": "grapedjuice/ytm-rs",
     "desc": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
-    "stars": 5091,
+    "stars": 5113,
     "language": "Rust",
     "topics": [],
     "source": "trending",
     "starGrowth": 114,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-18T12:17:15.375Z",
+    "ts": "2026-12-18T18:31:03.253Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "gunesmohamed/heavyocity-symphonic-destruction",
+    "desc": "Heavyocity Symphonic Destruction is a virtual instrument library that layers distorted hybrid orchestral ensembles for film and game scoring.",
+    "stars": 226,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:10:05Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:48:39Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "hamzafarooq/multi-agent-course",
+    "desc": "Forward Deployed Engineering Bootcamp course repo: build production AI agents with Claude Code, ReAct, MCP, Google ADK, A2A, agentic RAG, voice agents and evals.",
+    "stars": 102,
+    "language": "Jupyter Notebook",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-04-22T15:04:01Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-18T09:44:33Z",
     "retryCount": 1
   },
   {
@@ -261,19 +491,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
-    "repo": "horizon-rust/horizon",
-    "desc": "Minecraft 26.3 rewritten in Rust.",
-    "stars": 12140,
+    "repo": "Igorwu06/ujam-virtual-drummer-solid-2",
+    "desc": "Ujam Virtual Drummer Solid 2 is a drum instrument plugin for Windows DAWs. Includes 5 drum kits, 138 styles and built-in mixer presets.",
+    "stars": 226,
     "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 62,
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T23:00:45Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-13T08:36:59.024Z",
+    "ts": "2026-12-17T16:45:17Z",
     "retryCount": 1
   },
   {
@@ -290,6 +523,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-08T07:39:54Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "irfansystems/mixcraft-10-recording-studio",
+    "desc": "Mixcraft 10 Recording Studio; multitrack audio recording and mixing workstation for Windows desktop; loop library, MIDI sequencing, virtual instruments and effects. Home studio musicians and podcasters.",
+    "stars": 236,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:24:22Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:48:48Z",
     "retryCount": 1
   },
   {
@@ -303,7 +552,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "jblang/z80ctrl",
+    "desc": "AVR-based bootloader, I/O, and debugging for Z80-based computers",
+    "stars": 73,
+    "language": "C",
+    "topics": [
+      "retrocomputing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2018-01-07T01:37:33Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-18T14:29:06Z",
+    "retryCount": 1
   },
   {
     "repo": "joeseesun/sip",
@@ -318,8 +583,56 @@
     "createdAt": "2026-12-11T08:50:51Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-17T20:08:26Z",
-    "retryCount": 5
+    "ts": "2026-12-18T18:25:51Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "juzhang1999/ai-image-enlarger-pro",
+    "desc": "For photographers and designers, Ai Image Enlarger Pro is the Windows app that upscales low-resolution images and photos to higher pixel dimensions.",
+    "stars": 238,
+    "language": "Rust",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T23:08:32Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:51:21Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "kelseyde/calvin-chess-engine",
+    "desc": "The world's strongest Java chess engine.",
+    "stars": 45,
+    "language": "Java",
+    "topics": [
+      "chess"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-09-09T09:48:54Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-18T12:42:44Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "konakona418/slug-raylib",
+    "desc": "Naive Slug text rendering algorithm implementation with Raylib and RLGL",
+    "stars": 3,
+    "language": "C++",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-03-27T10:23:20Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-18T13:15:14Z",
+    "retryCount": 1
   },
   {
     "repo": "Kylew10/vir2-syncussion-sy-1",
@@ -335,6 +648,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:58:57Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Labgr0up/presonus-studio-one-7-prime",
+    "desc": "For home studio musicians, PreSonus Studio One 7 Prime is the free Windows DAW that records, edits, and mixes multitrack audio and MIDI projects.",
+    "stars": 225,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:37:36Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:45:22Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "leafeastsync/harrison-ava-mastering-eq",
+    "desc": "Harrison Ava Mastering Eq is a mastering equalizer plugin for Windows audio workflows. Includes parametric EQ bands, Mid/Side processing, and precision filtering for tonal balance.",
+    "stars": 237,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T23:12:13Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:49:50Z",
     "retryCount": 1
   },
   {
@@ -369,14 +714,30 @@
   {
     "repo": "longbridge/nsh",
     "desc": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-    "stars": 5014,
+    "stars": 5077,
     "language": "Rust",
     "topics": [],
     "source": "trending",
     "starGrowth": 120,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-18T12:17:15.375Z",
+    "ts": "2026-12-18T18:31:03.253Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "manle09/spitfire-audio-bbc-symphony-orchestra-core",
+    "desc": "For film and game composers, Spitfire Audio BBC Symphony Orchestra Core is the sample library plugin that delivers orchestral instrument recordings via a dedicated playback engine.",
+    "stars": 226,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:44:11Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:49:34Z",
     "retryCount": 1
   },
   {
@@ -393,6 +754,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T03:33:49Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "marta6502/spitfire-audio-originals-epic-choir",
+    "desc": "Spitfire Audio Originals Epic Choir; sampled choir library for Windows desktop; phrase-based ensembles, close and room mic positions, dynamic layers. Composers and trailer music producers.",
+    "stars": 237,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T23:17:44Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:49:54Z",
     "retryCount": 1
   },
   {
@@ -409,7 +786,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-01T13:11:53Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "mishrarashid2000/sgo-mistika-boutique",
+    "desc": "Sgo Mistika Boutique is a color grading and finishing suite for post-production on Windows. Covers node-based grading, HDR mastering, and timeline conform, all in one app.",
+    "stars": 235,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:08:21Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:49:56Z",
+    "retryCount": 1
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -441,7 +834,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T22:49:07Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "NextAgentX/qoder-trae-workbuddy-switch",
@@ -454,7 +847,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T11:03:46.957Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Nexvyn/rynix-studio",
@@ -470,7 +863,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-27T19:08:27Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "openai/community-plugins",
@@ -483,7 +876,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "perryirina/klevgrand-squaad",
@@ -499,7 +892,39 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:55:47Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "qford1991/reason-studios-friktion",
+    "desc": "Reason Studios Friktion models bowed string physical behavior for Windows composers, with per-string excitation control and a resonance body editor for realistic string ensemble tones.",
+    "stars": 236,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T23:03:53Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:50:21Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "rafael-media/cinesamples-abbey-road-orchestra",
+    "desc": "Cinesamples Abbey Road Orchestra is a virtual instrument library that reproduces the sound of the Abbey Road scoring stage for film composers.",
+    "stars": 236,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:49:19Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:50:26Z",
+    "retryCount": 1
   },
   {
     "repo": "redsnow587/arturia-filter-mini",
@@ -518,6 +943,22 @@
     "retryCount": 1
   },
   {
+    "repo": "reylosql/kyber",
+    "desc": "An in-database reactivity engine & extension for live queries in Postgres",
+    "stars": 763,
+    "language": "TypeScript",
+    "topics": [
+      "backend"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-02T07:50:31Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-18T04:11:29Z",
+    "retryCount": 1
+  },
+  {
     "repo": "ridho-app2003/plogue-chipsounds",
     "desc": "Plogue Chipsounds is a chiptune-style software instrument plugin for Windows. Includes emulations of vintage 8-bit sound chips, per-chip synthesis parameters and MIDI CC mapping.",
     "stars": 189,
@@ -531,7 +972,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:56:43Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "riverkernelrepo6734/xln-audio-addictive-keys",
+    "desc": "Xln Audio Addictive Keys; virtual keyboard instrument for the Windows desktop; acoustic piano, electric piano and upright bass models, studio and live room mic setups, tone and effects controls. Producers, composers and home studio musicians.",
+    "stars": 226,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:40:44Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:50:33Z",
+    "retryCount": 1
   },
   {
     "repo": "romerojoyce39/8dio-hybrid-tools",
@@ -547,6 +1004,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:51:43Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "rudipetrov/reason-studios-objekt",
+    "desc": "Sculpts and models physical-modeling instruments with modal synthesis and a visual node editor in the Windows rack plugin Objekt.",
+    "stars": 236,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:16:29Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:50:42Z",
     "retryCount": 1
   },
   {
@@ -563,6 +1036,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T14:55:35Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
+    "desc": "Spitfire Audio BBC Symphony Orchestra Pro; orchestral sample library for Windows music production; full symphonic sections, articulations and mic positions, multi-mic mixing presets. Composers and film scoring teams.",
+    "stars": 237,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:11:18Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:50:44Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "sdkbranchteam/algoriddim-djay-pro-ai-windows",
+    "desc": "Algoriddim djay Pro AI is a DJ mixing application for Windows. Includes neural mix stem separation, multi-deck mixing and beat-matched looping.",
+    "stars": 226,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:25:45Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:50:46Z",
     "retryCount": 1
   },
   {
@@ -579,7 +1084,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:58:11Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "sirmick/mac-phoenix",
@@ -594,8 +1099,8 @@
     "createdAt": "2026-03-06T18:47:06Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-17T19:18:24Z",
-    "retryCount": 2
+    "ts": "2026-12-18T17:52:45Z",
+    "retryCount": 3
   },
   {
     "repo": "soumatheusgomes/vibe-coding-toolkit",
@@ -608,20 +1113,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "storytold/pdfcraft",
-    "desc": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
-    "stars": 23735,
-    "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 199,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "sun168567/cc-desk-tunnel",
@@ -634,6 +1126,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Suryabarnes4245/vienna-symphonic-library-synchron-strings-pro",
+    "desc": "Vienna Symphonic Library Synchron Strings Pro is a virtual string ensemble library for Windows. Includes 16 first violins, 14 second violins and 12 violas recorded in Synchron Stage Vienna.",
+    "stars": 225,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T23:17:51Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:46:04Z",
     "retryCount": 1
   },
   {
@@ -650,23 +1158,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T05:45:36Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "takismartgamer123-rgb/RaymothFM",
-    "desc": "Next-Gen linux file manager Speed focused ⚡",
-    "stars": 4,
-    "language": "C++",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-08-23T10:37:45Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-14T21:39:20Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "TerraForged/TerraForged",
@@ -681,24 +1173,40 @@
     "createdAt": "2020-01-16T09:52:40Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-17T22:41:40Z",
-    "retryCount": 4
+    "ts": "2026-12-18T17:28:03Z",
+    "retryCount": 5
   },
   {
-    "repo": "Xzhisan/volt-4wd",
-    "desc": "电光四驱 · VOLT 4WD ｜ 主打一个爽。40 辆赛车，9 条双向赛道，32 条捷径。连漂抵时，完美氮气。Free WebGL 2 arcade racing game for mobile and desktop. One offline HTML file.",
-    "stars": 48,
-    "language": "JavaScript",
+    "repo": "Vishal-scott-663/pianoteq-hohner-collection",
+    "desc": "For Pianoteq users, the Hohner Collection adds five reed and harmonica instruments to the modeled piano engine for accurate acoustic tones.",
+    "stars": 225,
+    "language": "Rust",
     "topics": [
-      "procedural-generation"
+      "music-production"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-14T09:11:40Z",
+    "createdAt": "2026-12-15T22:26:01Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-15T03:30:45Z",
-    "retryCount": 2
+    "ts": "2026-12-17T16:46:55Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "WindLabs66/vienna-symphonic-library-vienna-instruments-pro",
+    "desc": "Vienna Instruments Pro is a sample player and virtual instrument engine for Windows. Supports custom instrument matrix editing, real-time cell crossfading and multi-timbral patch management.",
+    "stars": 236,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:42:51Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:46:46Z",
+    "retryCount": 1
   },
   {
     "repo": "zju3dv/PhysStudio",
@@ -713,7 +1221,7 @@
     "createdAt": "2026-10-30T04:23:34Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-17T03:07:59Z",
+    "ts": "2026-12-18T05:42:15Z",
     "retryCount": 1
   }
 ]
