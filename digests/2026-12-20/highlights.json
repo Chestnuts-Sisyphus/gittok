@@ -1,0 +1,62 @@
+{
+  "zh": {
+    "ai-cli": [
+      "GitHub Copilot CLI v1.0.129 行为反馈活跃",
+      "OpenCode 发布 v2.6.5 并修复多 bug",
+      "Pi 高强度迭代 50+ PR",
+      "Qwen Code 发布 v0.30.6-nightly",
+      "Kimi Code 过去 24 小时无活动",
+      "Claude Code 摘要生成失败"
+    ],
+    "ai-agents": [
+      "Moltis 疯狂合并 Apple Silicon 虚拟化栈",
+      "Hermes Agent 桌面端重设计引发 Bug 修复",
+      "NanoClaw 关注 GitHub App 认证",
+      "LobsterAI 聚焦 UI/UX 细节清理",
+      "NullClaw 维护停滞且 Issues 增加",
+      "PicoClaw 极低活跃且仅修复兼容性"
+    ],
+    "ai-trending": [
+      "HuggingFace Transformers 星数突破 17 万",
+      "NVIDIA PhysicsNeMo 突破 4k 星",
+      "OpenCode 今日新增 337 星",
+      "Gemini Skills 今日新增 464 星",
+      "HexStrike-AI 今日新增 334 星",
+      "OpenHands 支持代码指令双向交互"
+    ],
+    "ai-community": [
+      "Can you prove why your AI declined a customer?",
+      "When does an MLflow span end for streamed response?",
+      "Thread level memory for AI Agents with Langchain",
+      "Your AI Agent failed but logs say everything is fine",
+      "QLoRA on 8GB GPU Gemma 4 E2B beats 12B",
+      "Your LLM port returns str so maxtokens cutoff looks like finished answer"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code Skills hits 353k stars",
+      "Gemini CLI stabilizes subagent orchestration",
+      "Gemini CLI deep dives into token-frugal parsing",
+      "Gemini CLI expands local skill discovery",
+      "Gemini CLI patches parser edge cases",
+      "Hermes Agent releases canary v1.0.7"
+    ],
+    "ai-agents": [
+      "Hermes Agent tackles state management edge cases",
+      "Hermes Agent expands plugin catalog",
+      "Hermes Agent desktop redesign regressions fixed",
+      "Hermes Agent high activity: 50 issues, 50 PRs",
+      "AI ecosystem shifts to specialized local tooling",
+      "Cybersecurity automates pentesting via agents"
+    ],
+    "ai-trending": [
+      "Physics-AI framework NVIDIA physicsnemo trending",
+      "AI ecosystem shifts to specialized local tooling",
+      "Agent Skills system skills hits 353k stars",
+      "Privacy-centric local-first notepad anarlog",
+      "AI agents automate pentesting",
+      "AI infrastructure GNM hits 2.8k stars"
+    ]
+  }
+}
