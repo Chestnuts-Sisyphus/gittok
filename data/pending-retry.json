@@ -29,7 +29,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T21:43:33Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "640-KB/GLaTICK",
@@ -61,7 +61,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T15:55:13Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "absswds/GameNest",
@@ -77,7 +77,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T17:52:49Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "ad-si/Coding-Flashcards",
@@ -93,7 +93,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T08:26:18Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "AienTech/dossier",
@@ -122,23 +122,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:46:25Z",
-    "retryCount": 5
-  },
-  {
-    "repo": "albert-kowalczyk/steinberg-wavelab-pro",
-    "desc": "Edits and masters stereo and multichannel audio with spectral repair, loudness metering and batch processing in Steinberg WaveLab Pro.",
-    "stars": 189,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T15:00:08Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T17:04:07Z",
-    "retryCount": 1
+    "retryCount": 6
   },
   {
     "repo": "alpha-miner/Finance-Python",
@@ -154,7 +138,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T11:05:39Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "anas-zafar/LLM-Survey",
@@ -170,20 +154,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T18:22:56Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Anil-matcha/open-skydive",
     "desc": "Open-source voice-and-screen agent. Say it, your Mac does it.",
-    "stars": 4309,
+    "stars": 4381,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 128,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 3
+    "ts": "2026-12-20T14:12:03.744Z",
+    "retryCount": 4
   },
   {
     "repo": "AnilCarter/tracktion-collective",
@@ -199,7 +183,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:44:29Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "ardia-browser/ardia",
@@ -215,19 +199,42 @@
     "retryCount": 6
   },
   {
-    "repo": "aureth-labs/dsh-aurabot",
-    "desc": "运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。",
-    "stars": 862,
-    "language": "TypeScript",
-    "topics": [
-      "chatbot"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-10-24T06:43:38Z",
+    "repo": "aston314/hongguo-tv-releases",
+    "desc": "红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.",
+    "stars": 2181,
+    "language": "JavaScript",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 23,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-18T04:29:35Z",
+    "ts": "2026-12-20T14:12:03.744Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Azure/AgentBaker",
+    "desc": "Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.",
+    "stars": 163,
+    "language": "Go",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 0,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T14:12:03.744Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Azure/azure-dev",
+    "desc": "A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor.",
+    "stars": 577,
+    "language": "Go",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 0,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T14:12:03.744Z",
     "retryCount": 1
   },
   {
@@ -244,23 +251,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T02:32:56Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "Bayusite284/8dio-lacrimosa-choirs",
-    "desc": "Loads syllable-based choir phrases with legato, poly-syllabic and ostinato articulations for ensemble scoring in the Windows plugin 8Dio Lacrimosa Choirs.",
-    "stars": 370,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-15T22:13:52Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:44:44Z",
-    "retryCount": 6
+    "retryCount": 3
   },
   {
     "repo": "Birdwolfopen/cinesamples-cinewinds-core",
@@ -276,7 +267,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:44:49Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "blackdesign58/presonus-studio-one-7-artist",
@@ -295,23 +286,6 @@
     "retryCount": 1
   },
   {
-    "repo": "cactus-compute/jacobi",
-    "desc": "ML framework for Rust via XLA/PJRT.",
-    "stars": 6212,
-    "language": "C++",
-    "topics": [
-      "rag",
-      "mobile"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-04-23T14:33:43Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-19T18:00:51Z",
-    "retryCount": 6
-  },
-  {
     "repo": "chu0119/Pojun",
     "desc": "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版",
     "stars": 918,
@@ -322,7 +296,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "clipy-recorder/clipy",
@@ -338,7 +312,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T23:04:33Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Correr-Zhou/code2image-master",
@@ -354,7 +328,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T20:24:50Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "cynicalight/NeoRead",
@@ -367,7 +341,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "deanthecoder/Disabuse",
@@ -383,7 +357,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T21:12:29Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "dedishah/mixvibes-remixlive",
@@ -415,7 +389,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:44:58Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Dhruvdesign93/eastwest-hollywood-solo-cello",
@@ -431,7 +405,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:45:02Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "eecavanna/open-code-review-container",
@@ -447,7 +421,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T20:59:06Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "eugenioenko/ttt",
@@ -460,6 +434,19 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "flowsint/flowsint",
+    "desc": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
+    "stars": 10409,
+    "language": "TypeScript",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 17,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T14:12:03.744Z",
     "retryCount": 1
   },
   {
@@ -476,7 +463,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:28:32Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "glincker/awesome-selfhosted-ai",
@@ -492,7 +479,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T18:49:46Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "gnovotny/nothing-to-watch",
@@ -508,7 +495,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T09:45:17Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "huseyinzaytsev/serato-studio-2",
@@ -524,7 +511,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:48:46Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "IanCadle/Gelatin",
@@ -540,7 +527,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T13:44:19Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Igorwu06/ujam-virtual-drummer-solid-2",
@@ -572,7 +559,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:48:55Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "joaquwe/fxpansion-strobe-2",
@@ -588,7 +575,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:48:59Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "joeseesun/sip",
@@ -604,6 +591,19 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T21:21:59Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "stars": 6274,
+    "language": "Python",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 256,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T14:12:03.744Z",
     "retryCount": 1
   },
   {
@@ -620,7 +620,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T14:18:24Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "kenneth-bhatt/audio-imperia-chorus",
@@ -636,7 +636,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:49:16Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "krishnassh/gophertube",
@@ -649,7 +649,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Labgr0up/presonus-studio-one-7-prime",
@@ -681,7 +681,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:49:50Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -710,7 +710,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T07:38:28Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "longbridge/nsh",
@@ -723,7 +723,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "manle09/spitfire-audio-bbc-symphony-orchestra-core",
@@ -739,7 +739,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:49:34Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "mbzuai-oryx/LoopedWSP",
@@ -771,7 +771,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:06:17Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "mishrarashid2000/sgo-mistika-boutique",
@@ -787,7 +787,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:49:56Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -803,7 +803,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "mrnote-ai/MRNote",
@@ -819,7 +819,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-12T22:49:07Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "muhammad-fiaz/GemGPT",
@@ -835,7 +835,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T12:18:12Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Nexvyn/rynix-studio",
@@ -851,6 +851,19 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-27T19:08:27Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "openhackai/OpenHack",
+    "desc": "The #1 Open Source Pentest Harness",
+    "stars": 2459,
+    "language": "TypeScript",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 512,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T14:12:03.744Z",
     "retryCount": 1
   },
   {
@@ -883,7 +896,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:50:21Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "rafael-media/cinesamples-abbey-road-orchestra",
@@ -899,7 +912,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:50:26Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "redsnow587/arturia-filter-mini",
@@ -915,23 +928,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:52:10Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "reylosql/kyber",
-    "desc": "An in-database reactivity engine & extension for live queries in Postgres",
-    "stars": 769,
-    "language": "TypeScript",
-    "topics": [
-      "backend"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-02T07:50:31Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-19T22:25:01Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "ridho-app2003/plogue-chipsounds",
@@ -947,7 +944,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:56:43Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Ryan-PG/Ry-SRT",
@@ -963,7 +960,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T14:55:35Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "saadkamal/opensky",
@@ -979,23 +976,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T17:57:21Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
-    "desc": "Spitfire Audio BBC Symphony Orchestra Pro; orchestral sample library for Windows music production; full symphonic sections, articulations and mic positions, multi-mic mixing presets. Composers and film scoring teams.",
-    "stars": 369,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-15T22:11:18Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:50:44Z",
-    "retryCount": 6
+    "retryCount": 4
   },
   {
     "repo": "sdkbranchteam/algoriddim-djay-pro-ai-windows",
@@ -1014,6 +995,19 @@
     "retryCount": 1
   },
   {
+    "repo": "shadijhade/glint",
+    "desc": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
+    "stars": 333,
+    "language": "Rust",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 73,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T14:12:03.744Z",
+    "retryCount": 1
+  },
+  {
     "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
     "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
     "stars": 1442,
@@ -1027,7 +1021,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-18T16:17:03Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Suryabarnes4245/vienna-symphonic-library-synchron-strings-pro",
@@ -1059,7 +1053,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-25T18:17:06Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "tendaikuznetsov/audio-imperia-talos-vol-1",
@@ -1075,7 +1069,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:51:01Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Xtardy/tinypawn",
@@ -1091,7 +1085,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T09:38:00Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Yhmx6/YHMX",
@@ -1107,7 +1101,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T16:51:23Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "zielinskidiane/eastwest-spaces-ii",
@@ -1123,7 +1117,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:51:31Z",
-    "retryCount": 3
+    "retryCount": 4
+  },
+  {
+    "repo": "ZigZagBoi1/V14.00-v14.23-Research",
+    "desc": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+    "stars": 855,
+    "language": "Assembly",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 42,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T14:12:03.744Z",
+    "retryCount": 1
   },
   {
     "repo": "zju3dv/PhysStudio",
@@ -1139,6 +1146,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-18T05:42:15Z",
-    "retryCount": 1
+    "retryCount": 2
   }
 ]
