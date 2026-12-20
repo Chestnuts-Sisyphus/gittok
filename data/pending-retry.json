@@ -16,6 +16,22 @@
     "retryCount": 1
   },
   {
+    "repo": "3merillon/mote",
+    "desc": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+    "stars": 261,
+    "language": "TypeScript",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-19T16:39:24Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T17:46:52Z",
+    "retryCount": 1
+  },
+  {
     "repo": "640-KB/GLaTICK",
     "desc": "A real-time clock PC BIOS ROM for XT systems supporting many popular RTC ICs",
     "stars": 41,
@@ -29,7 +45,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T16:31:44Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "981377660LMT/algorithm-study",
@@ -93,6 +109,22 @@
     "retryCount": 1
   },
   {
+    "repo": "Ajenkins471/soundiron-apocalypse-percussion-ensemble",
+    "desc": "Soundiron Apocalypse Percussion Ensemble is a cinematic percussion sample library for Windows. Includes ensemble drums, metallic hits, ethnic percussion loops and dynamic multi-mic mixing.",
+    "stars": 395,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:09:42Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:46:25Z",
+    "retryCount": 1
+  },
+  {
     "repo": "alpha-miner/Finance-Python",
     "desc": "Deprecated. Use calc-flow-python for new projects.",
     "stars": 927,
@@ -106,6 +138,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T11:05:39Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "anas-zafar/LLM-Survey",
+    "desc": "The official GitHub page for the survey paper \"A Survey on Large Language Models: Applications, Challenges, Limitations, and Practical Usage\"",
+    "stars": 42,
+    "language": "",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-06-11T11:07:41Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-19T18:22:56Z",
     "retryCount": 1
   },
   {
@@ -119,6 +167,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T18:02:02.268Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "AnilCarter/tracktion-collective",
+    "desc": "For music producers organizing sample libraries, Tracktion Collective is the Windows plugin that plays and manages multisampled instruments in one workspace.",
+    "stars": 388,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T23:07:04Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:44:29Z",
     "retryCount": 1
   },
   {
@@ -176,8 +240,8 @@
     "createdAt": "2017-08-22T16:48:22Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-20T17:29:27Z",
-    "retryCount": 2
+    "ts": "2026-12-20T20:08:16Z",
+    "retryCount": 1
   },
   {
     "repo": "Azure/AgentBaker",
@@ -235,7 +299,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T05:28:23Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "chu0119/Pojun",
@@ -248,7 +312,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "clipy-recorder/clipy",
@@ -264,7 +328,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T23:04:33Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "Correr-Zhou/code2image-master",
+    "desc": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-quality, editable artwork.",
+    "stars": 172,
+    "language": "TypeScript",
+    "topics": [
+      "creative-coding"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T03:19:59Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T16:42:22Z",
+    "retryCount": 1
   },
   {
     "repo": "cynicalight/NeoRead",
@@ -277,7 +357,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "deanthecoder/Disabuse",
@@ -292,24 +372,8 @@
     "createdAt": "2026-12-18T11:35:59Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-20T16:14:15Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "dedishah/mixvibes-remixlive",
-    "desc": "Triggers live loops and scenes from pads with tempo sync and effects in the Windows music app Remixlive by Mixvibes.",
-    "stars": 226,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-15T22:40:22Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:47:37Z",
-    "retryCount": 2
+    "ts": "2026-12-20T19:20:37Z",
+    "retryCount": 1
   },
   {
     "repo": "DerekYang2/CType",
@@ -328,22 +392,6 @@
     "retryCount": 1
   },
   {
-    "repo": "Dhruvdesign93/eastwest-hollywood-solo-cello",
-    "desc": "Eastwest Hollywood Solo Cello; sampled solo cello instrument for the Windows desktop; expressive legato, vibrato control and multiple mic positions. Film and game composers.",
-    "stars": 379,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-15T22:26:15Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:45:02Z",
-    "retryCount": 6
-  },
-  {
     "repo": "eecavanna/open-code-review-container",
     "desc": "Container image for Open Code Review",
     "stars": 1,
@@ -357,7 +405,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T20:59:06Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "eugenioenko/ttt",
@@ -370,7 +418,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "felix86-emu/felix86",
@@ -385,7 +433,7 @@
     "createdAt": "2024-06-26T16:22:34Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-20T13:49:37Z",
+    "ts": "2026-12-20T18:46:13Z",
     "retryCount": 1
   },
   {
@@ -450,22 +498,6 @@
     "retryCount": 1
   },
   {
-    "repo": "glincker/awesome-selfhosted-ai",
-    "desc": "Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects removed automatically.",
-    "stars": 334,
-    "language": "JavaScript",
-    "topics": [
-      "vector-db"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-10-31T05:50:40Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-16T18:49:46Z",
-    "retryCount": 6
-  },
-  {
     "repo": "gnovotny/nothing-to-watch",
     "desc": "Experimental webgpu/webgl gallery that can visualize hundreds of thousands of film posters as a voronoi diagram",
     "stars": 719,
@@ -495,7 +527,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T16:51:44Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "hawkhai/wordtap.cn",
@@ -511,7 +543,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-13T03:52:33Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "huseyinzaytsev/serato-studio-2",
+    "desc": "Serato Studio 2 is a beat making and music production app for Windows. Includes drum machine sequencing, audio and MIDI recording and stem separation.",
+    "stars": 389,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T23:06:06Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:48:46Z",
+    "retryCount": 1
   },
   {
     "repo": "IanCadle/Gelatin",
@@ -527,7 +575,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T03:08:47Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Igorwu06/ujam-virtual-drummer-solid-2",
@@ -546,6 +594,38 @@
     "retryCount": 1
   },
   {
+    "repo": "jagdish-solutions975/spitfire-audio-albion-neo",
+    "desc": "For film and TV composers, Spitfire Audio Albion Neo is the Windows sample library that layers cinematic strings, brass and woodwinds into modern scores.",
+    "stars": 389,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:33:28Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:48:55Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "joaquwe/fxpansion-strobe-2",
+    "desc": "FXpansion Strobe 2 is a virtual analog synthesizer plugin for Windows DAWs. Includes dual oscillator section, multimode filter and integrated step sequencer.",
+    "stars": 393,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:24:24Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:48:59Z",
+    "retryCount": 1
+  },
+  {
     "repo": "joeseesun/sip",
     "desc": "Sip 细品 · 在 Mac 上读 RSS 和电子书，逐句听播客，重温划线与生词。 | A native macOS reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance.",
     "stars": 189,
@@ -558,7 +638,7 @@
     "createdAt": "2026-12-11T08:50:51Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-20T15:44:39Z",
+    "ts": "2026-12-20T18:51:49Z",
     "retryCount": 1
   },
   {
@@ -575,7 +655,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-18T15:35:13Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "kalil0321/reverse-api-engineer",
@@ -604,23 +684,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T22:47:33Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "kenneth-bhatt/audio-imperia-chorus",
-    "desc": "Audio Imperia Chorus; vocal ensemble sample library for Windows desktop; multi-tracked choir recordings, syllable phrasing tools, and adjustable stereo spread. Composers and sound designers.",
-    "stars": 387,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-15T22:23:50Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:49:16Z",
-    "retryCount": 6
+    "retryCount": 4
   },
   {
     "repo": "krishnassh/gophertube",
@@ -633,23 +697,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "Labgr0up/presonus-studio-one-7-prime",
-    "desc": "For home studio musicians, PreSonus Studio One 7 Prime is the free Windows DAW that records, edits, and mixes multitrack audio and MIDI projects.",
-    "stars": 225,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-15T22:37:36Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:45:22Z",
-    "retryCount": 1
+    "retryCount": 5
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -691,7 +739,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "MangasMango/bound-to-rot-archived",
@@ -707,7 +755,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T16:08:59Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "manle09/spitfire-audio-bbc-symphony-orchestra-core",
@@ -739,6 +787,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-01T13:11:53Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "memexgarden/memex-legacy",
+    "desc": "Browser extension to curate, annotate, and discuss the most valuable content and ideas on the web. As individuals, teams and communities.",
+    "stars": 4727,
+    "language": "TypeScript",
+    "topics": [
+      "note-taking"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2017-04-01T20:33:06Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T19:36:05Z",
     "retryCount": 1
   },
   {
@@ -755,7 +819,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:06:17Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "mishrarashid2000/sgo-mistika-boutique",
@@ -790,22 +854,6 @@
     "retryCount": 1
   },
   {
-    "repo": "mrnote-ai/MRNote",
-    "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-    "stars": 2799,
-    "language": "TypeScript",
-    "topics": [
-      "editor"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-02T12:46:30Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-20T16:28:04Z",
-    "retryCount": 1
-  },
-  {
     "repo": "muhammad-fiaz/GemGPT",
     "desc": "Explore the power of Gemma model with GemGPT, a project leveraging AI for innovative solutions. Join us in shaping the future of AI!",
     "stars": 3,
@@ -819,7 +867,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T12:18:12Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Nexvyn/rynix-studio",
@@ -835,7 +883,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-27T19:08:27Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "openhackai/OpenHack",
@@ -848,22 +896,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T18:02:02.268Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "pygae/clifford",
-    "desc": "Geometric Algebra for Python",
-    "stars": 867,
-    "language": "Python",
-    "topics": [
-      "physics"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2014-11-13T13:28:48Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-19T11:48:26Z",
     "retryCount": 1
   },
   {
@@ -880,7 +912,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:52:10Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "reylosql/kyber",
@@ -896,7 +928,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T11:49:55Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Ryan-PG/Ry-SRT",
@@ -912,23 +944,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T14:55:35Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "saadkamal/opensky",
-    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-    "stars": 6164,
-    "language": "JavaScript",
-    "topics": [
-      "ai-agent"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-14T22:23:08Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-19T17:57:21Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "sdkbranchteam/algoriddim-djay-pro-ai-windows",
@@ -944,6 +960,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:50:46Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+    "stars": 1445,
+    "language": "",
+    "topics": [
+      "chatbot"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-18T16:12:00Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-18T16:17:03Z",
     "retryCount": 1
   },
   {
@@ -960,7 +992,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:46:04Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "tariqdaouda/pyGeno",
@@ -979,20 +1011,36 @@
     "retryCount": 1
   },
   {
-    "repo": "tendaikuznetsov/audio-imperia-talos-vol-1",
-    "desc": "Audio Imperia Talos Vol 1 is a cinematic brass sample library that layers ensemble recordings for trailer and film scoring sessions.",
-    "stars": 374,
-    "language": "Rust",
+    "repo": "TomasCerdeyra/LeadHunter",
+    "desc": "Find the businesses in your city that still don't have a website: sweep a city with Google Maps, check every site and get a scored lead list. Panel in English and Spanish. ES: encontrá negocios sin página web y armá una base de prospectos con puntaje.",
+    "stars": 24,
+    "language": "Python",
     "topics": [
-      "transformers"
+      "english"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-15T23:07:05Z",
+    "createdAt": "2026-12-08T23:27:35Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-17T16:51:01Z",
-    "retryCount": 6
+    "ts": "2026-12-17T19:27:40Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Xtardy/tinypawn",
+    "desc": "Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess",
+    "stars": 34,
+    "language": "Python",
+    "topics": [
+      "chess"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-12T10:15:31Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T09:38:00Z",
+    "retryCount": 1
   },
   {
     "repo": "Yhmx6/YHMX",
@@ -1008,7 +1056,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T16:51:23Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "ZigZagBoi1/V14.00-v14.23-Research",
@@ -1037,6 +1085,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T14:01:26Z",
-    "retryCount": 1
+    "retryCount": 2
   }
 ]
