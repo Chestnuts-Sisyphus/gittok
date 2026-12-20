@@ -28,8 +28,8 @@
     "createdAt": "2026-12-19T16:39:24Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-20T17:46:52Z",
-    "retryCount": 1
+    "ts": "2026-12-20T21:17:54Z",
+    "retryCount": 2
   },
   {
     "repo": "640-KB/GLaTICK",
@@ -77,7 +77,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T17:52:49Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "ad-si/Coding-Flashcards",
@@ -122,7 +122,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:46:25Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "alpha-miner/Finance-Python",
@@ -138,7 +138,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T11:05:39Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "anas-zafar/LLM-Survey",
@@ -154,7 +154,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T18:22:56Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Anil-matcha/open-skydive",
@@ -183,23 +183,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:44:29Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "antiferro/slope-rs",
-    "desc": "LLM inference engine built on tenferro • Supports TinyLlama and GPT-2",
-    "stars": 2,
-    "language": "Rust",
-    "topics": [
-      "llm-model"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-07-11T04:57:05Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-20T09:54:03Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "ardia-browser/ardia",
@@ -283,23 +267,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T08:53:10Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "cactus-compute/jacobi",
-    "desc": "ML framework for Rust via XLA/PJRT for all backends.",
-    "stars": 6214,
-    "language": "Rust",
-    "topics": [
-      "rag"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-04-23T14:33:43Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-20T05:28:23Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "chu0119/Pojun",
@@ -312,7 +280,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "clipy-recorder/clipy",
@@ -344,7 +312,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T16:42:22Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "cynicalight/NeoRead",
@@ -357,7 +325,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "deanthecoder/Disabuse",
@@ -389,22 +357,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T01:16:25Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
-    "repo": "eecavanna/open-code-review-container",
-    "desc": "Container image for Open Code Review",
-    "stars": 1,
-    "language": "Dockerfile",
+    "repo": "Dhruvdesign93/eastwest-hollywood-solo-cello",
+    "desc": "Eastwest Hollywood Solo Cello; sampled solo cello instrument for the Windows desktop; expressive legato, vibrato control and multiple mic positions. Film and game composers.",
+    "stars": 390,
+    "language": "Rust",
     "topics": [
-      "llm-model"
+      "music-production"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-16T07:11:19Z",
+    "createdAt": "2026-12-15T22:26:15Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-16T20:59:06Z",
+    "ts": "2026-12-17T16:45:02Z",
     "retryCount": 1
   },
   {
@@ -418,7 +386,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "felix86-emu/felix86",
@@ -463,7 +431,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:28:32Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "geoxuexi/geo-course",
@@ -498,6 +466,22 @@
     "retryCount": 1
   },
   {
+    "repo": "glincker/awesome-selfhosted-ai",
+    "desc": "Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects removed automatically.",
+    "stars": 337,
+    "language": "JavaScript",
+    "topics": [
+      "vector-db"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-31T05:50:40Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-16T18:49:46Z",
+    "retryCount": 1
+  },
+  {
     "repo": "gnovotny/nothing-to-watch",
     "desc": "Experimental webgpu/webgl gallery that can visualize hundreds of thousands of film posters as a voronoi diagram",
     "stars": 719,
@@ -511,7 +495,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T09:45:17Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "HarukiExplorer/TsubuNova",
@@ -527,7 +511,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T16:51:44Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "hawkhai/wordtap.cn",
@@ -559,23 +543,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:48:46Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "IanCadle/Gelatin",
-    "desc": "Zero-dependency WebGPU, WebGL 2, Software & WASM 3D engine for developers and AI agents.",
-    "stars": 52,
-    "language": "JavaScript",
-    "topics": [
-      "procedural-generation"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T01:49:35Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-20T03:08:47Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "Igorwu06/ujam-virtual-drummer-solid-2",
@@ -607,7 +575,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:48:55Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "joaquwe/fxpansion-strobe-2",
@@ -623,7 +591,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:48:59Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "joeseesun/sip",
@@ -655,7 +623,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-18T15:35:13Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "kalil0321/reverse-api-engineer",
@@ -683,8 +651,24 @@
     "createdAt": "2023-09-09T09:48:54Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-19T22:47:33Z",
-    "retryCount": 4
+    "ts": "2026-12-20T21:27:08Z",
+    "retryCount": 5
+  },
+  {
+    "repo": "kenneth-bhatt/audio-imperia-chorus",
+    "desc": "Audio Imperia Chorus; vocal ensemble sample library for Windows desktop; multi-tracked choir recordings, syllable phrasing tools, and adjustable stereo spread. Composers and sound designers.",
+    "stars": 398,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T22:23:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:49:16Z",
+    "retryCount": 1
   },
   {
     "repo": "krishnassh/gophertube",
@@ -697,7 +681,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -726,7 +710,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T07:38:28Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "longbridge/nsh",
@@ -739,7 +723,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T07:47:13.527Z",
-    "retryCount": 5
+    "retryCount": 6
+  },
+  {
+    "repo": "lucidrains/clinical-calculator-tooluse",
+    "desc": "Explorations into training LLMs to use clinical calculators from patient history, using open sourced models. Will start with Wells' Criteria",
+    "stars": 316,
+    "language": "Python",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2022-12-10T17:24:46Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T19:21:25Z",
+    "retryCount": 1
   },
   {
     "repo": "MangasMango/bound-to-rot-archived",
@@ -755,7 +755,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T16:08:59Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "manle09/spitfire-audio-bbc-symphony-orchestra-core",
@@ -771,7 +771,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:49:34Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mbzuai-oryx/LoopedWSP",
@@ -787,7 +787,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-01T13:11:53Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -803,7 +803,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "microwind/algorithms",
@@ -819,7 +819,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:06:17Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "mishrarashid2000/sgo-mistika-boutique",
@@ -867,7 +867,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T12:18:12Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Nexvyn/rynix-studio",
@@ -883,7 +883,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-27T19:08:27Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "openhackai/OpenHack",
@@ -896,22 +896,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T18:02:02.268Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "redsnow587/arturia-filter-mini",
-    "desc": "Arturia Filter Mini brings the company's compact filter plugin to Windows, with the same analog-modeled lowpass and highpass curves and a stripped-down control set for quick tonal shaping.",
-    "stars": 189,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-14T00:39:32Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:52:10Z",
     "retryCount": 1
   },
   {
@@ -928,7 +912,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T11:49:55Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "Ryan-PG/Ry-SRT",
@@ -944,7 +928,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-14T14:55:35Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "saadkamal/opensky",
+    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "stars": 6583,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agent"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-14T22:23:08Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-20T22:46:24Z",
+    "retryCount": 1
   },
   {
     "repo": "sdkbranchteam/algoriddim-djay-pro-ai-windows",
@@ -960,7 +960,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:50:46Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
@@ -976,7 +976,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-18T16:17:03Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Suryabarnes4245/vienna-symphonic-library-synchron-strings-pro",
@@ -992,7 +992,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:46:04Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "tariqdaouda/pyGeno",
@@ -1011,6 +1011,22 @@
     "retryCount": 1
   },
   {
+    "repo": "tendaikuznetsov/audio-imperia-talos-vol-1",
+    "desc": "Audio Imperia Talos Vol 1 is a cinematic brass sample library that layers ensemble recordings for trailer and film scoring sessions.",
+    "stars": 386,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T23:07:05Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T16:51:01Z",
+    "retryCount": 1
+  },
+  {
     "repo": "TomasCerdeyra/LeadHunter",
     "desc": "Find the businesses in your city that still don't have a website: sweep a city with Google Maps, check every site and get a scored lead list. Panel in English and Spanish. ES: encontrá negocios sin página web y armá una base de prospectos con puntaje.",
     "stars": 24,
@@ -1024,7 +1040,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T19:27:40Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Xtardy/tinypawn",
@@ -1040,7 +1056,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T09:38:00Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Yhmx6/YHMX",
@@ -1056,7 +1072,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T16:51:23Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "ZigZagBoi1/V14.00-v14.23-Research",
@@ -1085,6 +1101,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T14:01:26Z",
-    "retryCount": 2
+    "retryCount": 3
   }
 ]
