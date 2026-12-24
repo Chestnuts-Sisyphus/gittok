@@ -1,21 +1,5 @@
 [
   {
-    "repo": "0smanturgut/Dem-Bilge-9B-Instruct-TR",
-    "desc": "Dem: kendi bilgisayarınızda çalışan Türkçe sohbet asistanı · Bilge-9B-Base tabanlı · GGUF, Ollama, transformers · Built with Bilge",
-    "stars": 1,
-    "language": "Python",
-    "topics": [
-      "llm-model"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T08:24:48Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-14T23:41:42Z",
-    "retryCount": 3
-  },
-  {
     "repo": "3merillon/mote",
     "desc": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
     "stars": 339,
@@ -29,7 +13,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T11:14:25Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "alpha-miner/Finance-Python",
@@ -45,7 +29,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T11:05:39Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Andrea-ellis1991/llamaindex",
@@ -61,23 +45,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:09:07Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "antraverse/Antra",
-    "desc": "A desktop music library builder that turns Spotify, Youtube Music Apple Music, Amazon Music, Tidal, Qobuz, and Deezer links into fully tagged local library in FLAC, ALAC, Dolby Atmos, AAC, or MP3.",
-    "stars": 2659,
-    "language": "Go",
-    "topics": [
-      "music"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-04-03T21:33:10Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-23T19:39:34Z",
-    "retryCount": 1
+    "retryCount": 5
   },
   {
     "repo": "aoci-spec/aoci-code",
@@ -103,7 +71,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "arkanapatrick/AI-Waifu-Generator",
@@ -119,20 +87,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T18:15:09Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "armanlife/arman-vpn-client",
-    "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-    "stars": 1707,
-    "language": "Go",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 76,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 1
+    "retryCount": 5
   },
   {
     "repo": "averrin/mapgen-viewer",
@@ -177,7 +132,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T17:03:35Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Boom5426/Awesome-Virtual-Cell",
@@ -193,7 +148,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T02:36:10Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "brijr/gui",
@@ -206,7 +161,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Chris0Jeky/SwarmingLilMen",
@@ -254,7 +209,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T18:53:25Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "ControllerFluctuate/adobe-photoshop-latest-pro-version",
@@ -270,7 +225,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T15:33:01Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Correr-Zhou/code2image-master",
@@ -289,6 +244,19 @@
     "retryCount": 1
   },
   {
+    "repo": "daijro/honeydew",
+    "desc": "An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.",
+    "stars": 284,
+    "language": "Rust",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 7,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T13:32:15.618Z",
+    "retryCount": 1
+  },
+  {
     "repo": "davidakh/Nemotron-Labs-Diffusion-8B-MLX",
     "desc": "A rebuilt Metal kernel for diffusion models. Tested with a MLX version of Nvidia’s Nemotron Diffusion 8B. With the speculative decoder enabled the model becomes 2x faster as than its unoptimized PyTorch counterpart.",
     "stars": 1,
@@ -302,7 +270,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T00:38:48Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "DerekYang2/CType",
@@ -318,7 +286,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T01:16:25Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "DesarrolloAntonio/AdventureLog-Client",
@@ -334,7 +302,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T19:15:32Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "design-gurus/grokking-system-design",
@@ -350,22 +318,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T12:09:06Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "Dhruvdesign93/eastwest-hollywood-solo-cello",
-    "desc": "Eastwest Hollywood Solo Cello; sampled solo cello instrument for the Windows desktop; expressive legato, vibrato control and multiple mic positions. Film and game composers.",
-    "stars": 390,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-15T22:26:15Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T16:45:02Z",
     "retryCount": 1
   },
   {
@@ -382,7 +334,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T05:55:08Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "FHD81/media-enhancement",
@@ -398,7 +350,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T20:42:47Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "firede/limu-rs",
@@ -417,19 +369,6 @@
     "retryCount": 1
   },
   {
-    "repo": "flowsint/flowsint",
-    "desc": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
-    "stars": 10414,
-    "language": "TypeScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 17,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-20T18:02:02.268Z",
-    "retryCount": 1
-  },
-  {
     "repo": "fralonra/wgshadertoy",
     "desc": "A WGSL playground inspired by Shadertoy.",
     "stars": 124,
@@ -443,7 +382,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T14:01:54Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "FrancescoXX/rustcrab",
@@ -459,7 +398,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:28:32Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "fre5h/transliteration-php",
@@ -475,7 +414,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T13:06:49Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "geoxuexi/geo-course",
@@ -510,6 +449,19 @@
     "retryCount": 1
   },
   {
+    "repo": "google-gemini/demolab",
+    "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "stars": 9007,
+    "language": "JavaScript",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 550,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T13:32:15.618Z",
+    "retryCount": 1
+  },
+  {
     "repo": "grapedjuice/ytm-rs",
     "desc": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
     "stars": 6084,
@@ -520,7 +472,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "haggair/agentic-ai-course",
@@ -536,7 +488,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T06:38:24Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "hamzafarooq/awesome-engineering-course",
@@ -584,7 +536,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:06:47Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "InstantlyMoist/OpenMove",
@@ -600,7 +552,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T17:44:04Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "it-beard/multitrack-switcher",
@@ -616,7 +568,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T19:40:04Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "jazzenchen/agent-hud-open",
+    "desc": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+    "stars": 1834,
+    "language": "Rust",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 167,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T13:32:15.618Z",
+    "retryCount": 1
   },
   {
     "repo": "joeseesun/sip",
@@ -648,7 +613,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T21:00:48Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "kenneth-bhatt/audio-imperia-chorus",
@@ -664,7 +629,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T16:49:16Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
@@ -680,7 +645,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T16:44:05Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -693,7 +658,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "leaferjs/leafer",
@@ -709,7 +674,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T11:43:15Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "LeonDing319/nano-design",
@@ -754,7 +719,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T10:03:05Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Lomuss33/GermanCro",
@@ -770,7 +735,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T17:44:59Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "lucidrains/nGPT-pytorch",
@@ -786,7 +751,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T15:31:34Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "luontola/tdd-mooc",
@@ -802,7 +767,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T14:41:21Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "MaastrichtU-IDS/UM_KEN4256_KnowledgeGraphs",
@@ -834,23 +799,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:08:16Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "mbzuai-oryx/LoopedWSP",
-    "desc": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-    "stars": 156,
-    "language": "Python",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-23T06:25:04Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-01T13:11:53Z",
-    "retryCount": 2
+    "retryCount": 5
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -866,7 +815,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "microwind/algorithms",
@@ -882,7 +831,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:06:17Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -898,22 +847,6 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "Mohit-Bhole/fastfetch-atelier",
-    "desc": "Curated FastFetch stickers with a searchable Material 3 gallery, live preview, Fastfetch config generator, and collaborator upload support.",
-    "stars": 12,
-    "language": "JavaScript",
-    "topics": [
-      "ascii-art"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-16T19:44:48Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-23T21:46:59Z",
     "retryCount": 1
   },
   {
@@ -930,7 +863,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T18:35:02Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Nexvyn/rynix-studio",
@@ -946,7 +879,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-27T19:08:27Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "NVIDIA/hyperflare-inference",
@@ -959,7 +892,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "NVIDIA/NOCA",
@@ -975,20 +908,17 @@
     "retryCount": 1
   },
   {
-    "repo": "Omnium-Scientia/A-DS",
-    "desc": "Lecture notes on algorithms and data structures. Begun as written notes for A&DS from Pavel Marvin.",
-    "stars": 13,
-    "language": "Typst",
-    "topics": [
-      "course"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-02-22T10:04:38Z",
+    "repo": "opengeos/RustGIS",
+    "desc": "A fast, free and open-source GIS in pure Rust.",
+    "stars": 3611,
+    "language": "Rust",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 81,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-22T03:53:32Z",
-    "retryCount": 2
+    "ts": "2026-12-24T13:32:15.618Z",
+    "retryCount": 1
   },
   {
     "repo": "pcsx-redux/pcsx-redux",
@@ -1004,7 +934,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T23:28:18Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Plaer1/open-clank",
@@ -1020,7 +950,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T02:10:34Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "pontusab/hyper",
@@ -1036,7 +966,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T22:36:44Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "prcutler/awesome-macropad",
@@ -1052,7 +982,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T22:55:31Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Radianceunderspade/Converseen-Prism",
@@ -1068,7 +998,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T01:06:56Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "rajkumaar23/notify-abroad",
@@ -1084,7 +1014,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T19:42:50Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "RamazanKara/nightjar",
+    "desc": "Play your PC games, or work on your PC, from your phone, handheld, TV or computer. Free and open source, no accounts, no ads: low latency, HDR, any controller, one library for all your stores. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts.",
+    "stars": 449,
+    "language": "Rust",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 28,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T13:32:15.618Z",
+    "retryCount": 1
   },
   {
     "repo": "Refloow/Refloow-Photo-Studio",
@@ -1100,6 +1043,19 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T13:11:52Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "RxinnotRstar/Rxinns-video-museum",
+    "desc": "收录某些奇怪的视频。",
+    "stars": 3397,
+    "language": "JavaScript",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 1735,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T13:32:15.618Z",
     "retryCount": 1
   },
   {
@@ -1132,23 +1088,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-11-25T10:41:36Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "shadowmoonpig1/esolang-interpreter-tool",
-    "desc": "Esolang Interpreter Tool executes code written in esoteric programming languages—such as Brainfuck, Befunge, and Deadfish—through CLI runners, browser playgrounds, or step-by-step visualizers. Language enthusiasts, students, and compiler developers use it to test Turing-completeness concepts, inspect execution states, and run sample scripts.",
-    "stars": 13,
-    "language": "Go",
-    "topics": [
-      "ascii-art"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-23T19:43:00Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-23T19:44:42Z",
-    "retryCount": 1
+    "retryCount": 4
   },
   {
     "repo": "shaikashfaaqhamja/rewatch",
@@ -1164,22 +1104,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T06:53:46Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "Silva6c/chess-dike",
-    "desc": "象棋迪克 XQDK - Android 象棋 AI 连线辅助（YOLO 屏幕识别 + Pikafish 引擎建议），仅识别+建议，不含自动走子。GPL-3.0",
-    "stars": 32,
-    "language": "Kotlin",
-    "topics": [
-      "chess"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-09-07T08:05:36Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-13T05:00:28Z",
     "retryCount": 1
   },
   {
@@ -1196,7 +1120,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T17:39:24Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "SpatiaOS/Wudaokou",
@@ -1212,36 +1136,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T18:18:36Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "storytold/effectcraft",
     "desc": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
-    "stars": 10133,
+    "stars": 10145,
     "language": "Rust",
     "topics": [],
     "source": "trending",
-    "starGrowth": 51,
+    "starGrowth": 53,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-23T22:43:38.369Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "syydaniel/awesome-code-animation",
-    "desc": "用代码做动画、做 MV 的开源项目，按画风分好了，每周更新。Open-source tools for making animations and music videos with code, sorted by visual style.",
-    "stars": 328,
-    "language": "HTML",
-    "topics": [
-      "creative-coding"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-03T12:30:28Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-22T15:42:00Z",
-    "retryCount": 2
+    "ts": "2026-12-24T13:32:15.618Z",
+    "retryCount": 5
   },
   {
     "repo": "tetsuyakaito/glyphwall",
@@ -1257,23 +1165,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T17:48:06Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "theslwwt/ascii-knight",
-    "desc": "A winged knight simulated in 3D and drawn entirely in text characters. Runs in the browser, no build step.",
-    "stars": 9,
-    "language": "JavaScript",
-    "topics": [
-      "ascii-art"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-09T00:45:17Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-09T00:45:23Z",
-    "retryCount": 1
+    "retryCount": 5
   },
   {
     "repo": "Thingport/Thingport",
@@ -1289,23 +1181,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T12:56:03Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "TomasCerdeyra/LeadHunter",
-    "desc": "Find the businesses in your city that still don't have a website: sweep a city with Google Maps, check every site and get a scored lead list. Panel in English and Spanish. ES: encontrá negocios sin página web y armá una base de prospectos con puntaje.",
-    "stars": 25,
-    "language": "Python",
-    "topics": [
-      "english"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-08T23:27:35Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T19:27:40Z",
-    "retryCount": 2
+    "retryCount": 4
   },
   {
     "repo": "trapexit/portfolio_os",
@@ -1321,7 +1197,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T23:37:43Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "Water-Run/deepseek-harness-uncensored",
+    "desc": "更自由的探索未至之境.",
+    "stars": 942,
+    "language": "TypeScript",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 43,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T13:32:15.618Z",
+    "retryCount": 1
   },
   {
     "repo": "wheresryan22/anatomy",
@@ -1334,35 +1223,19 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T00:21:54.465Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
-    "repo": "xyzhangxin/sony-a6700-powerful",
-    "desc": "PowerBox 是 Sony α6700（固件 2.00）的开源插件平台，支持通过 Wi-Fi 管理插件、自定义 LUT 和快门声，以及 FL2/FL3、Cine EI 和 FTP 传输。 | PowerBox is an open-source plugin platform for the Sony α6700 (FW 2.00) with Wi-Fi plugin management, custom LUTs and shutter sounds, FL2/FL3, Cine EI and FTP.",
-    "stars": 231,
-    "language": "C",
-    "topics": [
-      "photography"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-10-19T05:45:54Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-23T07:14:41Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "ZigZagBoi1/V14.00-v14.23-Research",
-    "desc": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-    "stars": 896,
-    "language": "Assembly",
+    "repo": "x119/OpenIHU",
+    "desc": "Take control of your Volvo.",
+    "stars": 182,
+    "language": "Python",
     "topics": [],
     "source": "trending",
-    "starGrowth": 42,
+    "starGrowth": 37,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-20T18:02:02.268Z",
-    "retryCount": 3
+    "ts": "2026-12-24T13:32:15.618Z",
+    "retryCount": 1
   }
 ]
