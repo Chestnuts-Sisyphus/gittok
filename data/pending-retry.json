@@ -1,21 +1,5 @@
 [
   {
-    "repo": "3merillon/mote",
-    "desc": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
-    "stars": 339,
-    "language": "TypeScript",
-    "topics": [
-      "procedural-generation"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-19T16:39:24Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:57:54Z",
-    "retryCount": 1
-  },
-  {
     "repo": "AdamJSturrock/AstrobotanyJS",
     "desc": "Alien plants for three.js, grown from a seed: trees, corals, flowers, mushrooms and stranger things that breathe, glow and move",
     "stars": 58,
@@ -29,7 +13,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T10:28:14Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "alpha-miner/Finance-Python",
@@ -45,7 +29,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T11:05:39Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "anas-zafar/LLM-Survey",
@@ -64,6 +48,22 @@
     "retryCount": 1
   },
   {
+    "repo": "Andrea-ellis1991/llamaindex",
+    "desc": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
+    "stars": 206,
+    "language": "Rust",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:39:44Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:17:10Z",
+    "retryCount": 1
+  },
+  {
     "repo": "aoci-spec/aoci-code",
     "desc": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
     "stars": 3399,
@@ -74,7 +74,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "ardia-browser/ardia",
@@ -116,7 +116,39 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T18:02:02.268Z",
-    "retryCount": 3
+    "retryCount": 1
+  },
+  {
+    "repo": "Birdfreenorth1994/simplify3d",
+    "desc": "Slices, supports and prepares 3D print jobs with multi-extruder and variable settings control using the Windows build of Simplify3D.",
+    "stars": 360,
+    "language": "Rust",
+    "topics": [
+      "3d-printing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T01:21:36Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T15:33:04Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Boom5426/Awesome-Virtual-Cell",
+    "desc": "🧬 Awesome AI Virtual Cell (AIVC): 1,000+ curated papers, datasets, benchmarks, challenges and talks on virtual cells, single-cell foundation models, perturbation prediction, and multimodal & spatial omics. Bilingual (EN/中文), with a searchable catalog and an interactive research map.",
+    "stars": 349,
+    "language": "HTML",
+    "topics": [
+      "bioinformatics"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-04-12T12:11:05Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T02:36:10Z",
+    "retryCount": 1
   },
   {
     "repo": "Chris0Jeky/SwarmingLilMen",
@@ -163,7 +195,7 @@
     "createdAt": "2026-11-22T16:08:49Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T19:32:24Z",
+    "ts": "2026-12-24T20:05:50Z",
     "retryCount": 1
   },
   {
@@ -180,7 +212,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T15:33:01Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Correr-Zhou/code2image-master",
@@ -196,7 +228,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T20:57:01Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Cosmo/pectin",
@@ -211,7 +243,7 @@
     "createdAt": "2026-12-16T03:30:17Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T19:15:11Z",
+    "ts": "2026-12-24T22:04:27Z",
     "retryCount": 1
   },
   {
@@ -244,6 +276,19 @@
     "retryCount": 1
   },
   {
+    "repo": "elvisc06/antigravity-context-viewer",
+    "desc": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed &amp; 52-week token analytics for Google Antigravity Desktop &amp; CLI (21 UI languages).",
+    "stars": 3799,
+    "language": "JavaScript",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 239,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T00:10:57.898Z",
+    "retryCount": 1
+  },
+  {
     "repo": "fastschema/fastschema",
     "desc": "All-in-One Backend as a Service with Headless CMS Power",
     "stars": 575,
@@ -257,6 +302,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T18:02:45Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "FHD81/media-enhancement",
+    "desc": "Enhance video in MPC-HC on Windows with NVIDIA RTX. Upscale, reduce grain, sharpen details and generate frames. Player Setup can download the optional standalone converter from GitHub. Releases include the Mozilla-signed Firefox extension and a separate package for Chrome, Edge and Brave.",
+    "stars": 203,
+    "language": "",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-09T20:40:31Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T20:42:47Z",
     "retryCount": 1
   },
   {
@@ -276,6 +337,22 @@
     "retryCount": 1
   },
   {
+    "repo": "fre5h/transliteration-php",
+    "desc": "🇺🇦 🇬🇧 🔡 🐘 PHP library for transliteration.",
+    "stars": 52,
+    "language": "PHP",
+    "topics": [
+      "english"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2013-12-15T14:53:53Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T13:06:49Z",
+    "retryCount": 1
+  },
+  {
     "repo": "geoxuexi/geo-course",
     "desc": "7 天 GEO 免费课程的大纲、每日要点和模板",
     "stars": 23,
@@ -289,7 +366,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T05:48:40Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "google-gemini/demolab",
@@ -305,6 +382,70 @@
     "retryCount": 2
   },
   {
+    "repo": "GreenCoreFast/gpt-researcher",
+    "desc": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+    "stars": 210,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:58:16Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:56Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "haggair/agentic-ai-course",
+    "desc": "Lecture slides for the course 'Agentic AI: From First Principles to Production', based on The Hitchhiker's Guide to Agentic AI (arXiv:2606.24937). CC BY-SA 4.0.",
+    "stars": 39,
+    "language": "HTML",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-23T06:22:57Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T06:38:24Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "hoodini/logan-view",
+    "desc": "A macaw flies from Waikiki to Manhattan in one unbroken 30-second take. Procedural film in Python + Blender Cycles: no downloaded assets, no AI video.",
+    "stars": 53,
+    "language": "Python",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-23T05:18:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T05:19:20Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "it-beard/multitrack-switcher",
+    "desc": "Free, open-source AutoPod alternative for Adobe Premiere Pro: automatic multicam podcast editing that cuts to whoever is talking.",
+    "stars": 26,
+    "language": "TypeScript",
+    "topics": [
+      "podcast"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-04-12T23:38:33Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-21T19:40:04Z",
+    "retryCount": 1
+  },
+  {
     "repo": "jassuwu/mojify",
     "desc": "turn media into text. videos in, colored ascii/emoji out",
     "stars": 13,
@@ -318,7 +459,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:59:46Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "jazzenchen/agent-hud-open",
@@ -363,7 +504,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T06:56:34Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "kelseyde/calvin-chess-engine",
@@ -379,7 +520,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T21:00:48Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -392,6 +533,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "leaferjs/leafer",
+    "desc": "好用的 Canvas 引擎，轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎。leafer 是核心代码库，leafer-ui 是入口仓库(stars 4.5k)。",
+    "stars": 348,
+    "language": "TypeScript",
+    "topics": [
+      "creative-coding"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-03-05T14:42:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T03:08:12Z",
     "retryCount": 1
   },
   {
@@ -408,7 +565,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:30:43Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -421,7 +578,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Lomuss33/GermanCro",
@@ -437,7 +594,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T17:44:59Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "lucidrains/nGPT-pytorch",
@@ -453,6 +610,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T15:31:34Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "luontola/tdd-mooc",
+    "desc": "Massive open online course for learning Test-Driven Development",
+    "stars": 20,
+    "language": "Clojure",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2021-05-27T20:14:48Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T14:41:21Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "malhotrawesley/smolagents",
+    "desc": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
+    "stars": 202,
+    "language": "Rust",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:27:20Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:28Z",
     "retryCount": 1
   },
   {
@@ -469,7 +658,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "MessyGear/Cute-Farm",
@@ -485,7 +674,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:44:08Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "microwind/algorithms",
@@ -501,7 +690,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:06:17Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -517,7 +706,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "NVIDIA/hyperflare-inference",
@@ -530,7 +719,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "NVIDIA/NOCA",
@@ -543,22 +732,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T00:21:54.465Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "okdalto/CNN-Visualizer",
-    "desc": "Draw a digit and watch a convolutional neural network process it in 3D, all layers at once. A single Processing sketch.",
-    "stars": 174,
-    "language": "Processing",
-    "topics": [
-      "creative-coding"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2023-05-16T07:59:55Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T04:47:46Z",
     "retryCount": 1
   },
   {
@@ -575,7 +748,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T04:47:49Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "okdalto/VisualizeMNIST",
@@ -591,7 +764,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T04:47:39Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "opengeos/RustGIS",
@@ -619,7 +792,23 @@
     "createdAt": "2026-10-03T03:01:56Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T01:15:13Z",
+    "ts": "2026-12-24T20:51:34Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "pcsx-redux/pcsx-redux",
+    "desc": "PlayStation 1 emulator and development tools: debugger, GDB server, Lua scripting, OpenBIOS and the PSYQo C++ SDK, for homebrew and reverse engineering.",
+    "stars": 1065,
+    "language": "C++",
+    "topics": [
+      "emulator"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2018-12-12T06:46:11Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T22:37:01Z",
     "retryCount": 1
   },
   {
@@ -652,7 +841,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:53:30Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "prcutler/awesome-macropad",
@@ -671,6 +860,22 @@
     "retryCount": 1
   },
   {
+    "repo": "rajkumaar23/notify-abroad",
+    "desc": "a simple app that lets you forward your text messages and/or call logs to your telegram chat.",
+    "stars": 64,
+    "language": "Java",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2022-09-21T08:14:46Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T19:42:50Z",
+    "retryCount": 1
+  },
+  {
     "repo": "RamazanKara/nightjar",
     "desc": "Play your PC games, or work on your PC, from your phone, handheld, TV or computer. Free and open source, no accounts, no ads: low latency, HDR, any controller, one library for all your stores. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts.",
     "stars": 468,
@@ -682,6 +887,38 @@
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
     "retryCount": 2
+  },
+  {
+    "repo": "ramonw18/llama-stack",
+    "desc": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
+    "stars": 206,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:33:52Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:51Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "ramosrajiv9/deepspeed",
+    "desc": "DeepSpeed is a deep learning optimization library that enables training very large models across distributed GPU clusters at scale.",
+    "stars": 206,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:52:49Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:34Z",
+    "retryCount": 1
   },
   {
     "repo": "RxinnotRstar/Rxinns-video-museum",
@@ -710,7 +947,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T18:35:39Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "sam28403/CRTicket-Android",
@@ -726,7 +963,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:33:18Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "seatedro/glyph",
@@ -742,7 +979,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:04:02Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "skiphansen/pano_z80",
@@ -774,7 +1011,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T18:18:36Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "storytold/effectcraft",
@@ -800,7 +1037,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:32:15.618Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "x119/OpenIHU",
@@ -814,5 +1051,21 @@
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
     "retryCount": 2
+  },
+  {
+    "repo": "xiaozealer/kakapo",
+    "desc": "Kakapo — an AI-native audio studio with swappable models and plugins",
+    "stars": 32,
+    "language": "Python",
+    "topics": [
+      "podcast"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-23T22:47:56Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T23:49:48Z",
+    "retryCount": 1
   }
 ]
