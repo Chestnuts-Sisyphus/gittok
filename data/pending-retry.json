@@ -1,21 +1,5 @@
 [
   {
-    "repo": "alphadl/mesh-repair-mcp",
-    "desc": "A verification and repair layer for AI-generated 3D geometry. Check CAD exports against drawing tolerances, repair mesh defects on a copy, and verify the saved file locally via MCP, CLI, or Python.",
-    "stars": 204,
-    "language": "Python",
-    "topics": [
-      "3d-printing"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-28T12:56:37Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T18:55:46Z",
-    "retryCount": 1
-  },
-  {
     "repo": "Andrea-ellis1991/llamaindex",
     "desc": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
     "stars": 206,
@@ -29,23 +13,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:17:10Z",
-    "retryCount": 5
-  },
-  {
-    "repo": "Anonym0usWork1221/JaraConverse-TransformersBased",
-    "desc": "This JaraConverse model is a cutting-edge Transformer-based supervised Language Model (LLM) specifically designed for generating Python code snippets.",
-    "stars": 3,
-    "language": "Python",
-    "topics": [
-      "llm-model"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2024-08-02T18:43:49Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T16:49:46Z",
-    "retryCount": 1
+    "retryCount": 6
   },
   {
     "repo": "aoci-spec/aoci-code",
@@ -74,22 +42,6 @@
     "retryCount": 1
   },
   {
-    "repo": "arkanapatrick/AI-Waifu-Generator",
-    "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-    "stars": 948,
-    "language": "Python",
-    "topics": [
-      "chatbot"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-17T18:14:39Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-17T18:15:09Z",
-    "retryCount": 1
-  },
-  {
     "repo": "averrin/mapgen-viewer",
     "desc": "Map generator based on Voronoi Diagram and Perlin noise",
     "stars": 218,
@@ -103,7 +55,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T16:29:26Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Azure/AgentBaker",
@@ -116,7 +68,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T18:02:02.268Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Birdfreenorth1994/simplify3d",
@@ -132,7 +84,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T15:33:04Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "BlizzHacker/romarr",
@@ -164,7 +116,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T02:36:10Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "churichard/notabase",
@@ -196,7 +148,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T20:05:50Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "ControllerFluctuate/adobe-photoshop-latest-pro-version",
@@ -228,7 +180,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T20:57:01Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Cosmo/pectin",
@@ -244,7 +196,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T16:48:13Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "daijro/honeydew",
@@ -273,7 +225,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T00:38:48Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "denji/awesome-perf-testing",
@@ -289,7 +241,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T14:23:52Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "DerekYang2/CType",
@@ -308,22 +260,6 @@
     "retryCount": 1
   },
   {
-    "repo": "Dsadd4/AgentFigureGallery",
-    "desc": "Self-evolving visual taste memory and scientific plotting reference gallery (16k+ Nature-style figures) for Claude Code, Codex, Cursor, Antigravity, and other coding agents.",
-    "stars": 431,
-    "language": "Python",
-    "topics": [
-      "bioinformatics"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-05-01T02:38:19Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T17:03:31Z",
-    "retryCount": 1
-  },
-  {
     "repo": "elvisc06/antigravity-context-viewer",
     "desc": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed &amp; 52-week token analytics for Google Antigravity Desktop &amp; CLI (21 UI languages).",
     "stars": 3988,
@@ -333,8 +269,8 @@
     "starGrowth": 209,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T19:31:10.679Z",
-    "retryCount": 5
+    "ts": "2026-12-25T19:51:38.005Z",
+    "retryCount": 6
   },
   {
     "repo": "fastschema/fastschema",
@@ -350,7 +286,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T18:02:25Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "FHD81/media-enhancement",
@@ -366,23 +302,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T20:42:47Z",
-    "retryCount": 5
-  },
-  {
-    "repo": "fiit-ba/PKS_B-course",
-    "desc": "Computer and Communication Networks (PKS_B) @ FIIT STU in Bratislava",
-    "stars": 38,
-    "language": "Vue",
-    "topics": [
-      "course"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-09-18T09:17:35Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-04T19:48:24Z",
-    "retryCount": 1
+    "retryCount": 6
   },
   {
     "repo": "foxsolutions479/isadora",
@@ -414,7 +334,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T14:01:54Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "fre5h/transliteration-php",
@@ -430,20 +350,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T13:06:49Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Gamer92000/echo-dot-assist",
     "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "stars": 3673,
+    "stars": 3679,
     "language": "C",
     "topics": [],
     "source": "trending",
     "starGrowth": 293,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T19:31:10.679Z",
-    "retryCount": 2
+    "ts": "2026-12-25T19:51:38.005Z",
+    "retryCount": 3
   },
   {
     "repo": "geoxuexi/geo-course",
@@ -459,7 +379,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T05:48:40Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "google-gemini/demolab",
@@ -488,7 +408,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:56Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "haggair/agentic-ai-course",
@@ -504,7 +424,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T06:38:24Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "hoodini/logan-view",
@@ -520,7 +440,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T05:19:20Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "it-beard/multitrack-switcher",
@@ -536,7 +456,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:28:10Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "jassuwu/mojify",
@@ -552,7 +472,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:59:46Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "jazzenchen/agent-hud-open",
@@ -581,7 +501,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T08:43:58Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "kadaliao/dsh-plugins",
@@ -629,7 +549,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T16:44:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -642,7 +562,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "leaferjs/leafer",
@@ -658,7 +578,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T03:08:12Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "LeonDing319/nano-design",
@@ -674,7 +594,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:30:43Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -687,7 +607,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Levye-Studio/LevyeKit",
@@ -703,7 +623,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T01:18:12Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Li-Jinsong/DAEDAL",
@@ -735,7 +655,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T17:44:59Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "lucidrains/nGPT-pytorch",
@@ -751,7 +671,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T15:31:34Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "luontola/tdd-mooc",
@@ -767,7 +687,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T14:41:21Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "malhotrawesley/smolagents",
@@ -783,7 +703,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:28Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -799,7 +719,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "MessyGear/Cute-Farm",
@@ -831,7 +751,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:06:17Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -876,7 +796,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T04:47:49Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "opengeos/RustGIS",
@@ -905,7 +825,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T20:51:34Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "pcsx-redux/pcsx-redux",
@@ -921,7 +841,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:00:03Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Plaer1/open-clank",
@@ -953,22 +873,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T22:55:31Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "priyank-purohit/PostGUI",
-    "desc": "A React web application to query and share any PostgreSQL database.",
-    "stars": 475,
-    "language": "TypeScript",
-    "topics": [
-      "bioinformatics"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2018-09-15T13:43:57Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T04:54:29Z",
     "retryCount": 1
   },
   {
@@ -985,7 +889,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T19:42:50Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "RamazanKara/nightjar",
@@ -998,7 +902,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "ramonw18/llama-stack",
@@ -1014,7 +918,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:51Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "ramosrajiv9/deepspeed",
@@ -1030,7 +934,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:34Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "RxinnotRstar/Rxinns-video-museum",
@@ -1059,7 +963,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T15:23:52Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "seatedro/glyph",
@@ -1075,7 +979,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T06:00:28Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "skiphansen/pano_z80",
@@ -1091,7 +995,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T02:19:58Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "SpatiaOS/Wudaokou",
@@ -1123,7 +1027,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T22:05:33Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "thisnick/agent-wechat",
@@ -1135,8 +1039,8 @@
     "starGrowth": 62,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T19:31:10.679Z",
-    "retryCount": 2
+    "ts": "2026-12-25T19:51:38.005Z",
+    "retryCount": 3
   },
   {
     "repo": "x119/OpenIHU",
@@ -1149,7 +1053,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "xiaozealer/kakapo",
@@ -1165,7 +1069,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T15:24:08Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "zerodha/kite-cli",
