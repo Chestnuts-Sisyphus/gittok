@@ -1,5 +1,21 @@
 [
   {
+    "repo": "alphadl/mesh-repair-mcp",
+    "desc": "A verification and repair layer for AI-generated 3D geometry. Check CAD exports against drawing tolerances, repair mesh defects on a copy, and verify the saved file locally via MCP, CLI, or Python.",
+    "stars": 204,
+    "language": "Python",
+    "topics": [
+      "3d-printing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-28T12:56:37Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T18:55:46Z",
+    "retryCount": 1
+  },
+  {
     "repo": "Andrea-ellis1991/llamaindex",
     "desc": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
     "stars": 206,
@@ -13,7 +29,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:17:10Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "Anonym0usWork1221/JaraConverse-TransformersBased",
+    "desc": "This JaraConverse model is a cutting-edge Transformer-based supervised Language Model (LLM) specifically designed for generating Python code snippets.",
+    "stars": 3,
+    "language": "Python",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2024-08-02T18:43:49Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T16:49:46Z",
+    "retryCount": 1
   },
   {
     "repo": "aoci-spec/aoci-code",
@@ -42,6 +74,22 @@
     "retryCount": 1
   },
   {
+    "repo": "arkanapatrick/AI-Waifu-Generator",
+    "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+    "stars": 948,
+    "language": "Python",
+    "topics": [
+      "chatbot"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-17T18:14:39Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-17T18:15:09Z",
+    "retryCount": 1
+  },
+  {
     "repo": "averrin/mapgen-viewer",
     "desc": "Map generator based on Voronoi Diagram and Perlin noise",
     "stars": 218,
@@ -55,7 +103,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T16:29:26Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Azure/AgentBaker",
@@ -68,7 +116,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T18:02:02.268Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Birdfreenorth1994/simplify3d",
@@ -84,7 +132,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T15:33:04Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "BlizzHacker/romarr",
+    "desc": "Find, verify and organize your game library. Native Windows and Docker, DAT checks, ROM Hub plugins, and optional RomM/Cartridge integration.",
+    "stars": 653,
+    "language": "Python",
+    "topics": [
+      "emulator"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-07-28T10:45:19Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T18:56:18Z",
+    "retryCount": 1
   },
   {
     "repo": "Boom5426/Awesome-Virtual-Cell",
@@ -100,23 +164,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T02:36:10Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "Chris0Jeky/SwarmingLilMen",
-    "desc": "Experimental C# simulation/game: swarming agents, emergent behavior, evolution sandbox.",
-    "stars": 3,
-    "language": "C#",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-11-08T18:57:58Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-23T19:02:19Z",
-    "retryCount": 1
+    "retryCount": 5
   },
   {
     "repo": "churichard/notabase",
@@ -195,8 +243,8 @@
     "createdAt": "2026-12-16T03:30:17Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T22:04:27Z",
-    "retryCount": 3
+    "ts": "2026-12-25T16:48:13Z",
+    "retryCount": 4
   },
   {
     "repo": "daijro/honeydew",
@@ -209,6 +257,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "davidakh/Nemotron-Labs-Diffusion-8B-MLX",
+    "desc": "A rebuilt Metal kernel for diffusion models. Tested with a MLX version of Nvidia’s Nemotron Diffusion 8B. With the speculative decoder enabled the model becomes 2x faster as than its unoptimized PyTorch counterpart.",
+    "stars": 1,
+    "language": "Python",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-18T18:56:00Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-21T00:38:48Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "denji/awesome-perf-testing",
+    "desc": "Web services, RESTful APIs, network protocols, message brokers, databases, storage and clusters benchmark/testing/debugging tools",
+    "stars": 3797,
+    "language": "",
+    "topics": [
+      "testing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2017-02-24T04:31:42Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T14:23:52Z",
     "retryCount": 1
   },
   {
@@ -225,20 +305,36 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T01:16:25Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "Dsadd4/AgentFigureGallery",
+    "desc": "Self-evolving visual taste memory and scientific plotting reference gallery (16k+ Nature-style figures) for Claude Code, Codex, Cursor, Antigravity, and other coding agents.",
+    "stars": 431,
+    "language": "Python",
+    "topics": [
+      "bioinformatics"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-05-01T02:38:19Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T17:03:31Z",
+    "retryCount": 1
   },
   {
     "repo": "elvisc06/antigravity-context-viewer",
     "desc": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed &amp; 52-week token analytics for Google Antigravity Desktop &amp; CLI (21 UI languages).",
-    "stars": 3879,
+    "stars": 3988,
     "language": "JavaScript",
     "topics": [],
     "source": "trending",
-    "starGrowth": 232,
+    "starGrowth": 209,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T05:45:26.456Z",
-    "retryCount": 4
+    "ts": "2026-12-25T19:31:10.679Z",
+    "retryCount": 5
   },
   {
     "repo": "fastschema/fastschema",
@@ -253,8 +349,8 @@
     "createdAt": "2024-04-02T04:58:55Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T18:02:45Z",
-    "retryCount": 2
+    "ts": "2026-12-25T18:02:25Z",
+    "retryCount": 3
   },
   {
     "repo": "FHD81/media-enhancement",
@@ -270,7 +366,39 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T20:42:47Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "fiit-ba/PKS_B-course",
+    "desc": "Computer and Communication Networks (PKS_B) @ FIIT STU in Bratislava",
+    "stars": 38,
+    "language": "Vue",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-09-18T09:17:35Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-04T19:48:24Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "foxsolutions479/isadora",
+    "desc": "Isadora; modular visual programming environment for Windows desktop; realtime media processing, interactive stage control, sensor and MIDI input mapping. Live performance and installation artists.",
+    "stars": 400,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T05:09:39Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T15:32:46Z",
+    "retryCount": 1
   },
   {
     "repo": "fralonra/wgshadertoy",
@@ -286,7 +414,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T14:01:54Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "fre5h/transliteration-php",
@@ -302,20 +430,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T13:06:49Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "Gamer92000/echo-dot-assist",
     "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "stars": 3540,
+    "stars": 3673,
     "language": "C",
     "topics": [],
     "source": "trending",
-    "starGrowth": 308,
+    "starGrowth": 293,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T13:22:19.422Z",
-    "retryCount": 1
+    "ts": "2026-12-25T19:31:10.679Z",
+    "retryCount": 2
   },
   {
     "repo": "geoxuexi/geo-course",
@@ -331,7 +459,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T05:48:40Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "google-gemini/demolab",
@@ -360,7 +488,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:56Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "haggair/agentic-ai-course",
@@ -376,7 +504,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T06:38:24Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "hoodini/logan-view",
@@ -392,7 +520,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T05:19:20Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "it-beard/multitrack-switcher",
@@ -407,8 +535,8 @@
     "createdAt": "2023-04-12T23:38:33Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-21T19:40:04Z",
-    "retryCount": 4
+    "ts": "2026-12-25T19:28:10Z",
+    "retryCount": 5
   },
   {
     "repo": "jassuwu/mojify",
@@ -424,7 +552,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:59:46Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "jazzenchen/agent-hud-open",
@@ -452,8 +580,8 @@
     "createdAt": "2026-12-11T08:50:51Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T19:29:42Z",
-    "retryCount": 3
+    "ts": "2026-12-25T08:43:58Z",
+    "retryCount": 4
   },
   {
     "repo": "kadaliao/dsh-plugins",
@@ -468,7 +596,7 @@
     "createdAt": "2026-10-24T15:23:32Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-23T06:56:34Z",
+    "ts": "2026-12-25T08:33:44Z",
     "retryCount": 1
   },
   {
@@ -485,7 +613,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T21:00:48Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+    "desc": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+    "stars": 2372,
+    "language": "",
+    "topics": [
+      "chatbot"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T16:38:48Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T16:44:05Z",
+    "retryCount": 1
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -498,7 +642,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "leaferjs/leafer",
@@ -514,7 +658,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T03:08:12Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "LeonDing319/nano-design",
@@ -530,7 +674,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:30:43Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -543,6 +687,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Levye-Studio/LevyeKit",
+    "desc": "An open-source, cross-platform C++20 game framework built on raylib, featuring hot reload, modular systems and unified build and export workflows.",
+    "stars": 3,
+    "language": "C++",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-09-17T03:46:43Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-16T01:18:12Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Li-Jinsong/DAEDAL",
+    "desc": "[ICLR 2026] Official repository of \"Beyond Fixed: Training-Free Variable-Length Denoising for Diffusion Large Language Models\"",
+    "stars": 175,
+    "language": "Python",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-08-03T07:58:10Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T10:03:05Z",
     "retryCount": 1
   },
   {
@@ -559,7 +735,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T17:44:59Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "lucidrains/nGPT-pytorch",
@@ -575,7 +751,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T15:31:34Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "luontola/tdd-mooc",
@@ -591,7 +767,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T14:41:21Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "malhotrawesley/smolagents",
@@ -607,7 +783,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:28Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -623,7 +799,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "MessyGear/Cute-Farm",
@@ -639,7 +815,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:44:08Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "microwind/algorithms",
@@ -655,7 +831,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:06:17Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -687,19 +863,6 @@
     "retryCount": 1
   },
   {
-    "repo": "NVIDIA/NOCA",
-    "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "stars": 11128,
-    "language": "Python",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 2976,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T00:21:54.465Z",
-    "retryCount": 1
-  },
-  {
     "repo": "okdalto/Conv-Visualizer",
     "desc": "Step-by-step 3D animation of a CNN classifying a digit you draw: convolution, reshape and fully connected layers. Processing + OpenGL.",
     "stars": 493,
@@ -713,23 +876,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T04:47:49Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "okdalto/VisualizeMNIST",
-    "desc": "Draw a digit and watch a small neural network recognize it in real time, in 3D. Processing, with inference written from scratch.",
-    "stars": 599,
-    "language": "Processing",
-    "topics": [
-      "creative-coding"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2019-12-19T05:40:25Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T04:47:39Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "opengeos/RustGIS",
@@ -742,7 +889,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "PatchSenator/capri-ai-desktop",
@@ -758,7 +905,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T20:51:34Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "pcsx-redux/pcsx-redux",
@@ -773,8 +920,8 @@
     "createdAt": "2018-12-12T06:46:11Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T22:37:01Z",
-    "retryCount": 4
+    "ts": "2026-12-25T19:00:03Z",
+    "retryCount": 5
   },
   {
     "repo": "Plaer1/open-clank",
@@ -806,6 +953,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T22:55:31Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "priyank-purohit/PostGUI",
+    "desc": "A React web application to query and share any PostgreSQL database.",
+    "stars": 475,
+    "language": "TypeScript",
+    "topics": [
+      "bioinformatics"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2018-09-15T13:43:57Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T04:54:29Z",
     "retryCount": 1
   },
   {
@@ -822,7 +985,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T19:42:50Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "RamazanKara/nightjar",
@@ -835,7 +998,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "ramonw18/llama-stack",
@@ -851,7 +1014,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:51Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "ramosrajiv9/deepspeed",
@@ -867,7 +1030,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:34Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "RxinnotRstar/Rxinns-video-museum",
@@ -883,22 +1046,6 @@
     "retryCount": 2
   },
   {
-    "repo": "salil-naik/css-art-gallery",
-    "desc": "A collection of CSS Arts. ",
-    "stars": 135,
-    "language": "JavaScript",
-    "topics": [
-      "creative-coding"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2021-03-27T02:55:27Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-21T18:35:39Z",
-    "retryCount": 1
-  },
-  {
     "repo": "sam28403/CRTicket-Android",
     "desc": "Android版本的中国铁路车票制作工具和铁路旅行伴侣。",
     "stars": 15,
@@ -911,8 +1058,8 @@
     "createdAt": "2026-10-20T02:28:37Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:33:18Z",
-    "retryCount": 2
+    "ts": "2026-12-25T15:23:52Z",
+    "retryCount": 3
   },
   {
     "repo": "seatedro/glyph",
@@ -927,21 +1074,8 @@
     "createdAt": "2024-08-25T04:22:03Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:04:02Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "SenseiIssei/Caruspex",
-    "desc": "Free, open source car diagnostics for every brand: OBD-II, every control unit over UDS, BMW ENET, DoIP, KKL, EV battery health. Works with ELM327 (USB, Bluetooth, Wi-Fi), OBDLink, J2534 and SocketCAN. 18 languages. Windows, Linux, macOS, Android; iPhone in beta.",
-    "stars": 359,
-    "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 46,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T13:22:19.422Z",
-    "retryCount": 1
+    "ts": "2026-12-25T06:00:28Z",
+    "retryCount": 3
   },
   {
     "repo": "skiphansen/pano_z80",
@@ -957,7 +1091,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T02:19:58Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "SpatiaOS/Wudaokou",
@@ -973,46 +1107,36 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T18:18:36Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "storytold/craft-libs",
-    "desc": "Rust libraries for the Craft Apps",
-    "stars": 688,
-    "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 5,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T13:22:19.422Z",
     "retryCount": 1
   },
   {
-    "repo": "storytold/effectcraft",
-    "desc": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
-    "stars": 10155,
-    "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 29,
+    "repo": "tanle-mtr/ChinaStudyFree",
+    "desc": "聪聪学堂 ChinaStudyFree · 四端（Web / Windows 桌面 / 安卓 / iOS）+ 四学段（小学/初中/高中/大学）完全免费的公益 AI 学习平台。纯原生 Android 内核（零 WebView、零权限可选）、148 本教材 / 3412 节小课 / 13450 道题全内置，离线可用；支持免费 AI 讲解（Kilo / OpenCode 网关）与离线语音包。",
+    "stars": 253,
+    "language": "TypeScript",
+    "topics": [
+      "learning"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-16T13:26:49Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T19:44:04.819Z",
+    "ts": "2026-12-20T22:05:33Z",
     "retryCount": 1
   },
   {
     "repo": "thisnick/agent-wechat",
     "desc": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
-    "stars": 696,
+    "stars": 699,
     "language": "Rust",
     "topics": [],
     "source": "trending",
     "starGrowth": 62,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T13:22:19.422Z",
-    "retryCount": 1
+    "ts": "2026-12-25T19:31:10.679Z",
+    "retryCount": 2
   },
   {
     "repo": "x119/OpenIHU",
@@ -1025,7 +1149,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "xiaozealer/kakapo",
@@ -1040,33 +1164,20 @@
     "createdAt": "2026-12-23T22:47:56Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T23:49:48Z",
-    "retryCount": 4
-  },
-  {
-    "repo": "zalify/offdesk",
-    "desc": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
-    "stars": 246,
-    "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 101,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T13:22:19.422Z",
-    "retryCount": 1
+    "ts": "2026-12-25T15:24:08Z",
+    "retryCount": 5
   },
   {
     "repo": "zerodha/kite-cli",
     "desc": "The official command-line interface and terminal UI (TUI) for Zerodha Kite.",
-    "stars": 200,
+    "stars": 215,
     "language": "Rust",
     "topics": [],
     "source": "trending",
     "starGrowth": 68,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T13:22:19.422Z",
+    "ts": "2026-12-25T19:31:10.679Z",
     "retryCount": 1
   }
 ]
