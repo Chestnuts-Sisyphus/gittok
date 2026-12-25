@@ -1,0 +1,75 @@
+{
+  "zh": {
+    "ai-cli": [
+      "GitHub Copilot CLI 发布 v1.0.130-11，优化 Windows 会话恢复性能",
+      "GitHub Copilot CLI 新增 COPILOT_GITHUB_MCP_TOKEN 独立鉴权机制",
+      "社区热议会话持久化失败和网络代理配置问题"
+    ],
+    "ai-agents": [
+      "PicoClaw 合并 PR #423，引入全新的多代理协作框架",
+      "PicoClaw 社区围绕 Hook 与媒体存储细节展开活跃讨论"
+    ],
+    "ai-trending": [
+      "多智能体平台爆发，Orca 单日新增近 3k stars 领跑生态",
+      "开源平台 future-agi 提供端到端 LLM 评估与仿真能力",
+      "Dart 本地 Agent 套件 dsh-Go 单日新增超 2.3k stars"
+    ],
+    "ai-hn": [
+      "Claude Opus 5.6 成功为复古硬件 C64 编写 synthwave 演示程序",
+      "Anthropic 员工证实 Opus 5.6 对规则执行表现出过度偏执",
+      "Jev 1.16 版本更新发布，引发社区对类型安全工具链的热议"
+    ],
+    "ai-arxiv": [
+      "CDLM-Solver 仅需 16 步即可并行生成 1000 个高质量 Token",
+      "RSIBench 首创评估智能体通过改进自身 Harness 实现自我进化",
+      "Reversing the Matthew Split 提出反向留存算法优化长文本 KV Cache"
+    ],
+    "ai-hf": [
+      "NVIDIA 推出 Nemotron-Labs-Cascade-3-30B-A3B 模型，仅激活 3B 参数",
+      "LoyalAI 推出yal-6gb 三元量化超轻量模型，显存仅占 6GB",
+      "Meta 发布 Muse-Glimmer-1.5-30B 旗舰级视觉语言大模型"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex releases v0.181.0-α22-20",
+      "GitHub Copilot CLI v1.0.130-11 update",
+      "Gemini CLI leads in sub-agent orchestration",
+      "Stable model routing focus for OpenAI Codex",
+      "Copilot CLI improves Windows integration",
+      "Early data stage for Claude and Kimi CLI"
+    ],
+    "ai-trending": [
+      "Litellm reaches 66,038 GitHub stars",
+      "OmniRoute aggregates 541 AI providers",
+      "Pydantic releases Monty for safe code execution",
+      "ECC agent harness trends with 328,909 stars",
+      "Shift toward universal AI agent gateways",
+      "Growth in privacy-first, self-hosted RAG"
+    ],
+    "ai-hn": [
+      "Anthropic Opus 5.6 faces guardrail criticism",
+      "Community debates Anthropic data usage for RL",
+      "Users report Opus 5.6 is overly paranoid",
+      "METR control report sparks safety debate",
+      "Developer frustration with LLM model autonomy",
+      "Scrutiny on frontier lab transparency"
+    ],
+    "ai-arxiv": [
+      "CDLM-Solver achieves 1,000 tokens in 16 steps",
+      "New fix for long-context KV-cache eviction",
+      "Study finds bias in LLM-as-a-judge reviews",
+      "World Action Models beat VLA in robotics",
+      "New RSIBench targets agent self-improvement",
+      "Continuous diffusion speeds up text generation"
+    ],
+    "ai-community": [
+      "Readme-common-sense 1.4.0 adds Claude web support",
+      "Tool call verification is vital for agents",
+      "Developers warn against trusting reasoning logs",
+      "Agent governance issues dominate discussions",
+      "Bridging LLM outputs with formal verification",
+      "Universal installer for OpenCode launched"
+    ]
+  }
+}
