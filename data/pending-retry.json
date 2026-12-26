@@ -13,7 +13,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T16:29:26Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Azure/AgentBaker",
@@ -26,7 +26,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T18:02:02.268Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "BlizzHacker/romarr",
@@ -58,7 +58,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:01Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "chaochavez6098/llama-factory",
@@ -74,7 +74,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:06Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "chukwudir63/huggingface-trl",
@@ -90,7 +90,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:00Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "churichard/notabase",
@@ -106,7 +106,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T22:04:12Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "clipy-recorder/clipy",
@@ -122,7 +122,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T20:05:50Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "ControllerFluctuate/adobe-photoshop-latest-pro-version",
@@ -138,22 +138,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T15:33:01Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "Correr-Zhou/code2image-master",
-    "desc": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-quality, editable artwork.",
-    "stars": 226,
-    "language": "TypeScript",
-    "topics": [
-      "creative-coding"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-14T03:19:59Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-22T20:57:01Z",
     "retryCount": 1
   },
   {
@@ -183,7 +167,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "davidakh/Nemotron-Labs-Diffusion-8B-MLX",
@@ -199,7 +183,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T00:38:48Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "douglasiyer32/unsloth",
@@ -215,7 +199,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:14:57Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "elvisc06/antigravity-context-viewer",
@@ -228,7 +212,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T00:12:39.366Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "foxsolutions479/isadora",
@@ -263,19 +247,6 @@
     "retryCount": 1
   },
   {
-    "repo": "Gamer92000/echo-dot-assist",
-    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "stars": 3828,
-    "language": "C",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 281,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-26T05:13:20.669Z",
-    "retryCount": 6
-  },
-  {
     "repo": "Giuuumax/on1-raw-max",
     "desc": "Organize RAW, PSD, and JPEG files while masking subjects and backgrounds in On1 Raw Max.",
     "stars": 132,
@@ -289,7 +260,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T21:44:47Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "google-gemini/demolab",
@@ -305,6 +276,19 @@
     "retryCount": 2
   },
   {
+    "repo": "googlecolab/colab-mcp",
+    "desc": "An MCP server for interacting with Google Colab",
+    "stars": 2153,
+    "language": "Python",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 37,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T12:41:56.792Z",
+    "retryCount": 1
+  },
+  {
     "repo": "Harish-harrison06/huggingface-tgi",
     "desc": "Text Generation Inference is an LLM serving toolkit for deploying models at scale. Supports continuous batching, token streaming and tensor parallelism on Windows.",
     "stars": 260,
@@ -318,7 +302,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:58Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "HilthonTT/spaceinvaders.c",
@@ -334,7 +318,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:57:41Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "jazzenchen/agent-hud-open",
@@ -379,7 +363,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T08:33:44Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "kelseyde/calvin-chess-engine",
@@ -411,7 +395,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T16:44:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -424,7 +408,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "LeonDing319/nano-design",
@@ -440,7 +424,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:30:43Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -469,7 +453,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T01:18:12Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Li-Jinsong/DAEDAL",
@@ -485,7 +469,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T10:03:05Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "lucidrains/nGPT-pytorch",
@@ -517,7 +501,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T22:07:37Z",
-    "retryCount": 3
+    "retryCount": 4
+  },
+  {
+    "repo": "margbug01/OpenBar",
+    "desc": "OpenBar — The best open-source native TradingView alternative for Windows &amp; macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex &amp; stocks, Pine Script v5/v6, 41 layouts, price alerts &amp; bar replay.",
+    "stars": 938,
+    "language": "Go",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 80,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T12:41:56.792Z",
+    "retryCount": 1
   },
   {
     "repo": "Martha-dev-2745/griptape",
@@ -533,7 +530,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:57Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -549,7 +546,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "MessyGear/Cute-Farm",
@@ -584,6 +581,19 @@
     "retryCount": 1
   },
   {
+    "repo": "MyLuxy/overdrive",
+    "desc": "Overdrive, a PS5 homebrew game store with 3,000+ games.",
+    "stars": 1734,
+    "language": "JavaScript",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 70,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T12:41:56.792Z",
+    "retryCount": 1
+  },
+  {
     "repo": "NVIDIA/hyperflare-inference",
     "desc": "",
     "stars": 1072,
@@ -594,7 +604,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "okdalto/Conv-Visualizer",
@@ -639,7 +649,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T02:10:34Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Popovricardo2005/audio-ease-360-pan-suite",
@@ -655,7 +665,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:21Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "RamazanKara/nightjar",
@@ -668,7 +678,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "RxinnotRstar/Rxinns-video-museum",
@@ -697,7 +707,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T15:23:52Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "seatedro/glyph",
@@ -729,7 +739,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T18:18:36Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "tanle-mtr/ChinaStudyFree",
@@ -745,20 +755,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T22:05:33Z",
-    "retryCount": 5
-  },
-  {
-    "repo": "thisnick/agent-wechat",
-    "desc": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
-    "stars": 712,
-    "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 44,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-26T05:13:20.669Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "x119/OpenIHU",
@@ -771,6 +768,19 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "yushui2022/Moltskin-Browser",
+    "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+    "stars": 667,
+    "language": "Python",
+    "topics": [],
+    "source": "trending",
+    "starGrowth": 275,
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T12:41:56.792Z",
     "retryCount": 1
   },
   {
