@@ -1,5 +1,69 @@
 [
   {
+    "repo": "aamirmanisa/onenomad",
+    "desc": "One Nomad is a curated directory of the internet's best websites, tools, apps, and brands—organized into 93 categories spanning AI, software, finance, travel, tech, and everyday life.",
+    "stars": 5,
+    "language": "Python",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-02-15T21:36:06Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T16:27:28Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "AliMusavi8/All-Rounder-GB",
+    "desc": "A pixel-art RPG across Gilgit-Baltistan, Pakistan. Ride at Shandur, row on Attabad Lake and collect 19 stamps with Pip the ibex.",
+    "stars": 4,
+    "language": "C++",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-26T08:33:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T08:48:16Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Andrea-ellis1991/llamaindex",
+    "desc": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
+    "stars": 375,
+    "language": "Rust",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:39:44Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:17:10Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "atharva557/teach-me-everything",
+    "desc": "A Claude skill that turns any topic or study material into an interactive, textbook-style study book: one HTML file for phone and PC.",
+    "stars": 260,
+    "language": "HTML",
+    "topics": [
+      "learning"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T06:22:23Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T18:25:36Z",
+    "retryCount": 1
+  },
+  {
     "repo": "averrin/mapgen-viewer",
     "desc": "Map generator based on Voronoi Diagram and Perlin noise",
     "stars": 218,
@@ -13,7 +77,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T16:29:26Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "Azure/AgentBaker",
@@ -29,6 +93,38 @@
     "retryCount": 1
   },
   {
+    "repo": "beacon-ai-labs/dsh-explore",
+    "desc": "DSH Explore is a DeepSeek Harness plugin to discover, preview, and remix interactive AI projects.",
+    "stars": 75,
+    "language": "",
+    "topics": [
+      "creative-coding"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-15T09:41:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T06:49:03Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Birdfreenorth1994/simplify3d",
+    "desc": "Slices, supports and prepares 3D print jobs with multi-extruder and variable settings control using the Windows build of Simplify3D.",
+    "stars": 493,
+    "language": "Rust",
+    "topics": [
+      "3d-printing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T01:21:36Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T15:33:04Z",
+    "retryCount": 1
+  },
+  {
     "repo": "BlizzHacker/romarr",
     "desc": "Find, verify and organize your game library. Native Windows and Docker, DAT checks, ROM Hub plugins, and optional RomM/Cartridge integration.",
     "stars": 653,
@@ -41,7 +137,23 @@
     "createdAt": "2026-07-28T10:45:19Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T21:16:09Z",
+    "ts": "2026-12-26T13:02:20Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Bozkurt2002/hedge",
+    "desc": "Hedge; file integrity and backup tool for Windows desktop; scheduled snapshot verification, hash-based corruption detection, restore points.",
+    "stars": 492,
+    "language": "Rust",
+    "topics": [
+      "finance"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-13T02:25:01Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T15:32:22Z",
     "retryCount": 1
   },
   {
@@ -58,7 +170,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:01Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "chaochavez6098/llama-factory",
@@ -74,7 +186,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:06Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "chukwudir63/huggingface-trl",
@@ -90,7 +202,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:00Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "churichard/notabase",
@@ -106,7 +218,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T22:04:12Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "clipy-recorder/clipy",
@@ -138,7 +250,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-10T15:33:01Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Cosmo/pectin",
@@ -153,8 +265,8 @@
     "createdAt": "2026-12-16T03:30:17Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T16:48:13Z",
-    "retryCount": 1
+    "ts": "2026-12-26T16:01:21Z",
+    "retryCount": 2
   },
   {
     "repo": "daijro/honeydew",
@@ -167,7 +279,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "davidakh/Nemotron-Labs-Diffusion-8B-MLX",
@@ -183,7 +295,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T00:38:48Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "douglasiyer32/unsloth",
@@ -199,7 +311,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:14:57Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "elvisc06/antigravity-context-viewer",
@@ -212,7 +324,39 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T00:12:39.366Z",
-    "retryCount": 3
+    "retryCount": 4
+  },
+  {
+    "repo": "Euroysx/asciiwm",
+    "desc": "AsciiWm: your Linux desktop on an infinite canvas, drawn in characters. A Wayland compositor that runs in a window of the desktop you already use, with living ASCII scenes, bar, signs and title bars",
+    "stars": 14,
+    "language": "Rust",
+    "topics": [
+      "ascii-art"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T04:01:27Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T18:22:05Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Farama-Foundation/Procgen2",
+    "desc": "Fast and procedurally generated side-scroller-game-like graphical environments (formerly Procgen)",
+    "stars": 613,
+    "language": "C++",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2022-09-05T16:41:10Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T11:14:46Z",
+    "retryCount": 1
   },
   {
     "repo": "foxsolutions479/isadora",
@@ -228,7 +372,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T15:32:46Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "fralonra/wgshadertoy",
@@ -259,8 +403,8 @@
     "createdAt": "2026-12-25T16:12:21Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T21:44:47Z",
-    "retryCount": 4
+    "ts": "2026-12-26T14:35:07Z",
+    "retryCount": 5
   },
   {
     "repo": "google-gemini/demolab",
@@ -278,14 +422,30 @@
   {
     "repo": "googlecolab/colab-mcp",
     "desc": "An MCP server for interacting with Google Colab",
-    "stars": 2153,
+    "stars": 2163,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 37,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T12:41:56.792Z",
+    "ts": "2026-12-26T18:32:12.740Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "haggair/agentic-ai-course",
+    "desc": "Lecture slides for the course 'Agentic AI: From First Principles to Production', based on The Hitchhiker's Guide to Agentic AI (arXiv:2606.24937). CC BY-SA 4.0.",
+    "stars": 42,
+    "language": "HTML",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-23T06:22:57Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T16:22:54Z",
     "retryCount": 1
   },
   {
@@ -302,7 +462,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:58Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "HilthonTT/spaceinvaders.c",
@@ -318,7 +478,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:57:41Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "it-beard/multitrack-switcher",
+    "desc": "Free, open-source AutoPod alternative for Adobe Premiere Pro: automatic multicam podcast editing that cuts to whoever is talking.",
+    "stars": 27,
+    "language": "TypeScript",
+    "topics": [
+      "podcast"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-04-12T23:38:33Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T19:28:10Z",
+    "retryCount": 1
   },
   {
     "repo": "jazzenchen/agent-hud-open",
@@ -346,7 +522,23 @@
     "createdAt": "2026-12-11T08:50:51Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T08:43:58Z",
+    "ts": "2026-12-26T16:32:26Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "jossephus/talon",
+    "desc": "Write raylib games in Wren",
+    "stars": 27,
+    "language": "Zig",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-05-19T11:55:59Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T18:00:41Z",
     "retryCount": 1
   },
   {
@@ -363,7 +555,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T08:33:44Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "kelseyde/calvin-chess-engine",
@@ -378,8 +570,8 @@
     "createdAt": "2023-09-09T09:48:54Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-23T21:00:48Z",
-    "retryCount": 1
+    "ts": "2026-12-26T11:28:31Z",
+    "retryCount": 2
   },
   {
     "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
@@ -395,7 +587,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T16:44:05Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -408,7 +600,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "leaferjs/leafer",
+    "desc": "好用的 Canvas 引擎，轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎。leafer 是核心代码库，leafer-ui 是入口仓库(stars 4.5k)。",
+    "stars": 348,
+    "language": "TypeScript",
+    "topics": [
+      "creative-coding"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-03-05T14:42:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T03:08:12Z",
+    "retryCount": 1
   },
   {
     "repo": "LeonDing319/nano-design",
@@ -416,7 +624,8 @@
     "stars": 70,
     "language": "TypeScript",
     "topics": [
-      "ascii-art"
+      "ascii-art",
+      "creative-coding"
     ],
     "source": "search",
     "starGrowth": 0,
@@ -437,7 +646,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Levye-Studio/LevyeKit",
@@ -453,7 +662,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T01:18:12Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "Li-Jinsong/DAEDAL",
@@ -485,6 +694,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T15:31:34Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "luontola/tdd-mooc",
+    "desc": "Massive open online course for learning Test-Driven Development",
+    "stars": 20,
+    "language": "Clojure",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2021-05-27T20:14:48Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T14:41:21Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "malhotrawesley/smolagents",
+    "desc": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
+    "stars": 369,
+    "language": "Rust",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:27:20Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:28Z",
     "retryCount": 1
   },
   {
@@ -501,7 +742,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T22:07:37Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "margbug01/OpenBar",
@@ -514,7 +755,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T12:41:56.792Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Martha-dev-2745/griptape",
@@ -530,7 +771,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:57Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "Mayank0255/Stackoverflow-Clone-Frontend",
+    "desc": "Clone project of a famous Q/A website for developers built using MySQL, Express, React, Node, Sequelize :globe_with_meridians:",
+    "stars": 561,
+    "language": "JavaScript",
+    "topics": [
+      "backend"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2020-03-29T10:41:07Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T12:39:59Z",
+    "retryCount": 1
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -546,7 +803,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "MessyGear/Cute-Farm",
@@ -562,6 +819,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:44:08Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "mib2h/mib2h-cluster-map",
+    "desc": "Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2.5: FREE! Android Auto and Car Play (testing) maps, or turn-arrow, SD-card installer. Pulling as many other projects fixes and ideas as we can find to build support for the widest supporting range of cars. Credits below.",
+    "stars": 498,
+    "language": "C",
+    "topics": [
+      "maps"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-09T06:08:07Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T10:17:31Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "moble/quaternion",
+    "desc": "Add built-in support for quaternions to numpy",
+    "stars": 659,
+    "language": "Python",
+    "topics": [
+      "physics"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2014-12-11T22:59:41Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T11:22:55Z",
     "retryCount": 1
   },
   {
@@ -578,20 +867,20 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "MyLuxy/overdrive",
     "desc": "Overdrive, a PS5 homebrew game store with 3,000+ games.",
-    "stars": 1734,
+    "stars": 1755,
     "language": "JavaScript",
     "topics": [],
     "source": "trending",
     "starGrowth": 70,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T12:41:56.792Z",
-    "retryCount": 1
+    "ts": "2026-12-26T18:32:12.740Z",
+    "retryCount": 2
   },
   {
     "repo": "NVIDIA/hyperflare-inference",
@@ -620,7 +909,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T04:47:49Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "opengeos/RustGIS",
@@ -633,6 +922,54 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "pcsx-redux/pcsx-redux",
+    "desc": "PlayStation 1 emulator and development tools: debugger, GDB server, Lua scripting, OpenBIOS and the PSYQo C++ SDK, for homebrew and reverse engineering.",
+    "stars": 1065,
+    "language": "C++",
+    "topics": [
+      "emulator"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2018-12-12T06:46:11Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T16:02:43Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "pepelsbey/f-word",
+    "desc": "Frontend podcast by Bruce Lawson and Vadim Makeev",
+    "stars": 28,
+    "language": "Nunjucks",
+    "topics": [
+      "podcast"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2020-04-02T07:59:40Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T13:34:04Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Picsou-Finance/picsou-finance",
+    "desc": "Self-hosted personal finance dashboard  Track bank accounts, brokerage, crypto, and net worth — all in one place.",
+    "stars": 991,
+    "language": "Rust",
+    "topics": [
+      "finance"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-03-26T19:24:59Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T16:12:05Z",
     "retryCount": 1
   },
   {
@@ -665,7 +1002,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:21Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "rajkumaar23/notify-abroad",
+    "desc": "a simple app that lets you forward your text messages and/or call logs to your telegram chat.",
+    "stars": 64,
+    "language": "Java",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2022-09-21T08:14:46Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T19:42:50Z",
+    "retryCount": 1
   },
   {
     "repo": "RamazanKara/nightjar",
@@ -678,7 +1031,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "RxinnotRstar/Rxinns-video-museum",
@@ -706,8 +1059,8 @@
     "createdAt": "2026-10-20T02:28:37Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T15:23:52Z",
-    "retryCount": 2
+    "ts": "2026-12-26T16:03:23Z",
+    "retryCount": 3
   },
   {
     "repo": "seatedro/glyph",
@@ -723,7 +1076,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T06:00:28Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "SpatiaOS/Wudaokou",
@@ -754,34 +1107,69 @@
     "createdAt": "2026-10-16T13:26:49Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-20T22:05:33Z",
+    "ts": "2026-12-26T01:57:54Z",
     "retryCount": 1
   },
   {
-    "repo": "x119/OpenIHU",
-    "desc": "Take control of your Volvo.",
-    "stars": 212,
-    "language": "Python",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 37,
+    "repo": "tseemann/snippy",
+    "desc": ":scissors: :zap: Rapid haploid variant calling and core genome alignment",
+    "stars": 608,
+    "language": "Perl",
+    "topics": [
+      "bioinformatics"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2014-05-15T01:56:12Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T19:44:04.819Z",
+    "ts": "2026-12-26T05:56:45Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "waisiwei17/sony-a7c-open-plugin",
+    "desc": "Open-source SD-boot plugin suite for Sony α7C (ILCE-7C FW 2.00) — Creative Looks, Menu Touch, Focus Bracketing, LCD Calib, Aspect Crop, Shutter Sound & 60fps LCD. Zero firmware writes.",
+    "stars": 117,
+    "language": "Python",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-03T05:20:01Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T17:03:35Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "xiaozealer/kakapo",
+    "desc": "Kakapo — an AI-native audio studio with swappable models and plugins",
+    "stars": 62,
+    "language": "Python",
+    "topics": [
+      "podcast"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-23T22:47:56Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T15:40:45Z",
     "retryCount": 1
   },
   {
     "repo": "yushui2022/Moltskin-Browser",
     "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
-    "stars": 667,
+    "stars": 788,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 275,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T12:41:56.792Z",
-    "retryCount": 1
+    "ts": "2026-12-26T18:32:12.740Z",
+    "retryCount": 2
   },
   {
     "repo": "zerodha/kite-cli",
@@ -794,6 +1182,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:31:10.679Z",
-    "retryCount": 1
+    "retryCount": 2
   }
 ]
