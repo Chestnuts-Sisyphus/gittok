@@ -1,21 +1,5 @@
 [
   {
-    "repo": "Andrea-ellis1991/llamaindex",
-    "desc": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
-    "stars": 206,
-    "language": "Rust",
-    "topics": [
-      "course"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T23:39:44Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:17:10Z",
-    "retryCount": 6
-  },
-  {
     "repo": "aoci-spec/aoci-code",
     "desc": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
     "stars": 3399,
@@ -55,7 +39,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T16:29:26Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "Azure/AgentBaker",
@@ -71,22 +55,6 @@
     "retryCount": 1
   },
   {
-    "repo": "Birdfreenorth1994/simplify3d",
-    "desc": "Slices, supports and prepares 3D print jobs with multi-extruder and variable settings control using the Windows build of Simplify3D.",
-    "stars": 360,
-    "language": "Rust",
-    "topics": [
-      "3d-printing"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-13T01:21:36Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T15:33:04Z",
-    "retryCount": 6
-  },
-  {
     "repo": "BlizzHacker/romarr",
     "desc": "Find, verify and organize your game library. Native Windows and Docker, DAT checks, ROM Hub plugins, and optional RomM/Cartridge integration.",
     "stars": 653,
@@ -99,24 +67,56 @@
     "createdAt": "2026-07-28T10:45:19Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T18:56:18Z",
+    "ts": "2026-12-25T21:16:09Z",
     "retryCount": 1
   },
   {
-    "repo": "Boom5426/Awesome-Virtual-Cell",
-    "desc": "🧬 Awesome AI Virtual Cell (AIVC): 1,000+ curated papers, datasets, benchmarks, challenges and talks on virtual cells, single-cell foundation models, perturbation prediction, and multimodal & spatial omics. Bilingual (EN/中文), with a searchable catalog and an interactive research map.",
-    "stars": 349,
-    "language": "HTML",
+    "repo": "Catherineparker9921/huggingface-autotrain",
+    "desc": "Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperparameter presets and Hub push, LoRA fine-tuning and task auto-selection. ML practitioners and developers.",
+    "stars": 264,
+    "language": "Rust",
     "topics": [
-      "bioinformatics"
+      "transformers"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2025-04-12T12:11:05Z",
+    "createdAt": "2026-12-22T22:59:08Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-23T02:36:10Z",
-    "retryCount": 6
+    "ts": "2026-12-24T14:16:01Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "chaochavez6098/llama-factory",
+    "desc": "For ML engineers fine-tuning and aligning large language models, Llama Factory is the open-source toolkit that runs multi-GPU SFT, DPO, and RLHF training from a single config.",
+    "stars": 263,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:21:01Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:06Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "chukwudir63/huggingface-trl",
+    "desc": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
+    "stars": 270,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:59:19Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:00Z",
+    "retryCount": 1
   },
   {
     "repo": "churichard/notabase",
@@ -148,7 +148,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T20:05:50Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "ControllerFluctuate/adobe-photoshop-latest-pro-version",
@@ -180,7 +180,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T20:57:01Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Cosmo/pectin",
@@ -196,7 +196,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T16:48:13Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "daijro/honeydew",
@@ -209,7 +209,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "davidakh/Nemotron-Labs-Diffusion-8B-MLX",
@@ -225,7 +225,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-21T00:38:48Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "denji/awesome-perf-testing",
@@ -241,7 +241,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T14:23:52Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "DerekYang2/CType",
@@ -260,17 +260,20 @@
     "retryCount": 1
   },
   {
-    "repo": "elvisc06/antigravity-context-viewer",
-    "desc": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed &amp; 52-week token analytics for Google Antigravity Desktop &amp; CLI (21 UI languages).",
-    "stars": 3988,
-    "language": "JavaScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 209,
+    "repo": "douglasiyer32/unsloth",
+    "desc": "Unsloth is a fine-tuning library that trains and runs large language models with about half the memory of standard setups.",
+    "stars": 258,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:16:41Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T19:51:38.005Z",
-    "retryCount": 6
+    "ts": "2026-12-24T14:14:57Z",
+    "retryCount": 1
   },
   {
     "repo": "fastschema/fastschema",
@@ -287,22 +290,6 @@
     "bigbros": [],
     "ts": "2026-12-25T18:02:25Z",
     "retryCount": 1
-  },
-  {
-    "repo": "FHD81/media-enhancement",
-    "desc": "Enhance video in MPC-HC on Windows with NVIDIA RTX. Upscale, reduce grain, sharpen details and generate frames. Player Setup can download the optional standalone converter from GitHub. Releases include the Mozilla-signed Firefox extension and a separate package for Chrome, Edge and Brave.",
-    "stars": 203,
-    "language": "",
-    "topics": [
-      "anime"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-09T20:40:31Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-23T20:42:47Z",
-    "retryCount": 6
   },
   {
     "repo": "foxsolutions479/isadora",
@@ -334,36 +321,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T14:01:54Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "fre5h/transliteration-php",
-    "desc": "🇺🇦 🇬🇧 🔡 🐘 PHP library for transliteration.",
-    "stars": 52,
-    "language": "PHP",
-    "topics": [
-      "english"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2013-12-15T14:53:53Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-23T13:06:49Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "Gamer92000/echo-dot-assist",
     "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "stars": 3679,
+    "stars": 3745,
     "language": "C",
     "topics": [],
     "source": "trending",
     "starGrowth": 293,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T19:51:38.005Z",
-    "retryCount": 3
+    "ts": "2026-12-25T23:51:51.254Z",
+    "retryCount": 4
   },
   {
     "repo": "geoxuexi/geo-course",
@@ -379,7 +350,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T05:48:40Z",
-    "retryCount": 3
+    "retryCount": 1
+  },
+  {
+    "repo": "Giuuumax/on1-raw-max",
+    "desc": "Organize RAW, PSD, and JPEG files while masking subjects and backgrounds in On1 Raw Max.",
+    "stars": 132,
+    "language": "HTML",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-25T16:12:21Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T21:44:47Z",
+    "retryCount": 1
   },
   {
     "repo": "google-gemini/demolab",
@@ -395,68 +382,36 @@
     "retryCount": 2
   },
   {
-    "repo": "GreenCoreFast/gpt-researcher",
-    "desc": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
-    "stars": 210,
+    "repo": "Harish-harrison06/huggingface-tgi",
+    "desc": "Text Generation Inference is an LLM serving toolkit for deploying models at scale. Supports continuous batching, token streaming and tensor parallelism on Windows.",
+    "stars": 260,
     "language": "Rust",
     "topics": [
       "transformers"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T22:58:16Z",
+    "createdAt": "2026-12-22T22:59:06Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:15:56Z",
-    "retryCount": 6
+    "ts": "2026-12-24T14:15:58Z",
+    "retryCount": 1
   },
   {
-    "repo": "haggair/agentic-ai-course",
-    "desc": "Lecture slides for the course 'Agentic AI: From First Principles to Production', based on The Hitchhiker's Guide to Agentic AI (arXiv:2606.24937). CC BY-SA 4.0.",
-    "stars": 39,
-    "language": "HTML",
+    "repo": "HilthonTT/spaceinvaders.c",
+    "desc": "Void Invaders: a fixed-screen arcade shooter in C11 and raylib, with a marching alien formation, a mothership, the Hive Queen boss every fifth wave, eroding bunkers, power-ups and high scores.",
+    "stars": 3,
+    "language": "C",
     "topics": [
-      "course"
+      "raylib"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-23T06:22:57Z",
+    "createdAt": "2026-12-01T15:05:02Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-23T06:38:24Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "hoodini/logan-view",
-    "desc": "A macaw flies from Waikiki to Manhattan in one unbroken 30-second take. Procedural film in Python + Blender Cycles: no downloaded assets, no AI video.",
-    "stars": 53,
-    "language": "Python",
-    "topics": [
-      "procedural-generation"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-23T05:18:50Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-23T05:19:20Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "it-beard/multitrack-switcher",
-    "desc": "Free, open-source AutoPod alternative for Adobe Premiere Pro: automatic multicam podcast editing that cuts to whoever is talking.",
-    "stars": 26,
-    "language": "TypeScript",
-    "topics": [
-      "podcast"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2023-04-12T23:38:33Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T19:28:10Z",
-    "retryCount": 6
+    "ts": "2026-12-25T19:57:41Z",
+    "retryCount": 1
   },
   {
     "repo": "jassuwu/mojify",
@@ -472,7 +427,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:59:46Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "jazzenchen/agent-hud-open",
@@ -501,7 +456,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T08:43:58Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "kadaliao/dsh-plugins",
@@ -549,7 +504,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T16:44:05Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -562,23 +517,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "leaferjs/leafer",
-    "desc": "好用的 Canvas 引擎，轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎。leafer 是核心代码库，leafer-ui 是入口仓库(stars 4.5k)。",
-    "stars": 348,
-    "language": "TypeScript",
-    "topics": [
-      "creative-coding"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2023-03-05T14:42:47Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T03:08:12Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "LeonDing319/nano-design",
@@ -594,7 +533,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:30:43Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -607,7 +546,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Levye-Studio/LevyeKit",
@@ -623,7 +562,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-16T01:18:12Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Li-Jinsong/DAEDAL",
@@ -639,7 +578,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T10:03:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Lomuss33/GermanCro",
@@ -655,7 +594,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T17:44:59Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "lucidrains/nGPT-pytorch",
@@ -674,36 +613,36 @@
     "retryCount": 1
   },
   {
-    "repo": "luontola/tdd-mooc",
-    "desc": "Massive open online course for learning Test-Driven Development",
-    "stars": 20,
-    "language": "Clojure",
+    "repo": "maravillalabs/mazat",
+    "desc": "Anime-style 3D character editor for games. Edit VRM 1.0 avatars in a browser, on desktop, or with an AI agent.",
+    "stars": 198,
+    "language": "JavaScript",
     "topics": [
-      "course"
+      "anime"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2021-05-27T20:14:48Z",
+    "createdAt": "2026-12-17T19:47:13Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-23T14:41:21Z",
-    "retryCount": 6
+    "ts": "2026-12-24T22:07:37Z",
+    "retryCount": 1
   },
   {
-    "repo": "malhotrawesley/smolagents",
-    "desc": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
-    "stars": 202,
+    "repo": "Martha-dev-2745/griptape",
+    "desc": "Griptape gives developers a Python framework for building AI agents and workflows, with a modular architecture and support for running local models on Windows.",
+    "stars": 265,
     "language": "Rust",
     "topics": [
-      "course"
+      "transformers"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T23:27:20Z",
+    "createdAt": "2026-12-22T22:58:18Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:16:28Z",
-    "retryCount": 6
+    "ts": "2026-12-24T14:15:57Z",
+    "retryCount": 1
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -719,7 +658,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "MessyGear/Cute-Farm",
@@ -751,7 +690,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T06:06:17Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -809,7 +748,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "PatchSenator/capri-ai-desktop",
@@ -828,22 +767,6 @@
     "retryCount": 1
   },
   {
-    "repo": "pcsx-redux/pcsx-redux",
-    "desc": "PlayStation 1 emulator and development tools: debugger, GDB server, Lua scripting, OpenBIOS and the PSYQo C++ SDK, for homebrew and reverse engineering.",
-    "stars": 1065,
-    "language": "C++",
-    "topics": [
-      "emulator"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2018-12-12T06:46:11Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T19:00:03Z",
-    "retryCount": 6
-  },
-  {
     "repo": "Plaer1/open-clank",
     "desc": "open source clanker.",
     "stars": 265,
@@ -857,6 +780,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T02:10:34Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Popovricardo2005/audio-ease-360-pan-suite",
+    "desc": "Positions and automates multichannel surround mixes across speaker layouts in the Windows audio post tool Audio Ease 360 Pan Suite.",
+    "stars": 259,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:48:53Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:21Z",
     "retryCount": 1
   },
   {
@@ -876,22 +815,6 @@
     "retryCount": 1
   },
   {
-    "repo": "rajkumaar23/notify-abroad",
-    "desc": "a simple app that lets you forward your text messages and/or call logs to your telegram chat.",
-    "stars": 64,
-    "language": "Java",
-    "topics": [
-      "travel"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2022-09-21T08:14:46Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-23T19:42:50Z",
-    "retryCount": 6
-  },
-  {
     "repo": "RamazanKara/nightjar",
     "desc": "Play your PC games, or work on your PC, from your phone, handheld, TV or computer. Free and open source, no accounts, no ads: low latency, HDR, any controller, one library for all your stores. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts.",
     "stars": 468,
@@ -902,39 +825,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "ramonw18/llama-stack",
-    "desc": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
-    "stars": 206,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T23:33:52Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:16:51Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "ramosrajiv9/deepspeed",
-    "desc": "DeepSpeed is a deep learning optimization library that enables training very large models across distributed GPU clusters at scale.",
-    "stars": 206,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:52:49Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:15:34Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "RxinnotRstar/Rxinns-video-museum",
@@ -995,7 +886,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T02:19:58Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "SpatiaOS/Wudaokou",
@@ -1027,20 +918,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T22:05:33Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "thisnick/agent-wechat",
     "desc": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
-    "stars": 699,
+    "stars": 700,
     "language": "Rust",
     "topics": [],
     "source": "trending",
     "starGrowth": 62,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T19:51:38.005Z",
-    "retryCount": 3
+    "ts": "2026-12-25T23:51:51.254Z",
+    "retryCount": 4
   },
   {
     "repo": "x119/OpenIHU",
@@ -1053,23 +944,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "xiaozealer/kakapo",
-    "desc": "Kakapo — an AI-native audio studio with swappable models and plugins",
-    "stars": 32,
-    "language": "Python",
-    "topics": [
-      "podcast"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-23T22:47:56Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T15:24:08Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "zerodha/kite-cli",
