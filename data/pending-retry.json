@@ -13,6 +13,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T16:27:28Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Abdullah-cooper/izotope-ozone-11-elements",
+    "desc": "iZotope Ozone 11 Elements is a mastering effects plugin for Windows DAWs. Includes a 10-band EQ, dynamic compressor and master assistant for tonal balance.",
+    "stars": 403,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:02:09Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:17:00Z",
     "retryCount": 1
   },
   {
@@ -29,7 +45,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:17:10Z",
-    "retryCount": 3
+    "retryCount": 4
+  },
+  {
+    "repo": "Anjaliwoods1998/izotope-ozone-11-standard",
+    "desc": "iZotope Ozone 11 Standard; mastering suite for Windows desktop; AI-assisted mastering, dynamic EQ, and stem-focused processing. Music producers and mastering engineers.",
+    "stars": 401,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:34:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:52Z",
+    "retryCount": 1
   },
   {
     "repo": "atharva557/teach-me-everything",
@@ -61,7 +93,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T13:02:20Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Bozkurt2002/hedge",
@@ -77,6 +109,54 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T15:32:22Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Catherineparker9921/huggingface-autotrain",
+    "desc": "Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperparameter presets and Hub push, LoRA fine-tuning and task auto-selection. ML practitioners and developers.",
+    "stars": 400,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:59:08Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:01Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "chaochavez6098/llama-factory",
+    "desc": "For ML engineers fine-tuning and aligning large language models, Llama Factory is the open-source toolkit that runs multi-GPU SFT, DPO, and RLHF training from a single config.",
+    "stars": 404,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:21:01Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:06Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "chukwudir63/huggingface-trl",
+    "desc": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
+    "stars": 398,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:59:19Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:00Z",
     "retryCount": 1
   },
   {
@@ -141,20 +221,55 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:17:02Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "dmitrybrooks/fabfilter-pro-c-3",
+    "desc": "Compresses and shapes dynamic range with sidechain control and oversampling in the Windows audio plugin FabFilter Pro C 3.",
+    "stars": 400,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:55:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:48Z",
     "retryCount": 1
   },
   {
-    "repo": "elvisc06/antigravity-context-viewer",
-    "desc": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed &amp; 52-week token analytics for Google Antigravity Desktop &amp; CLI (21 UI languages).",
-    "stars": 3992,
-    "language": "JavaScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 213,
+    "repo": "douglasiyer32/unsloth",
+    "desc": "Unsloth is a fine-tuning library that trains and runs large language models with about half the memory of standard setups.",
+    "stars": 393,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:16:41Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T00:12:39.366Z",
-    "retryCount": 6
+    "ts": "2026-12-24T14:14:57Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "El-12stu/RelaMind",
+    "desc": "基于 AI 的个人成长轨迹分析系统，通过记录生活、回顾历史、分析模式帮助用户更好地理解自己，实现持续成长。包含智能路由、RAG 检索、自主任务智能体等功能。",
+    "stars": 214,
+    "language": "Java",
+    "topics": [
+      "vector-db"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-11-29T10:21:27Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T08:20:26Z",
+    "retryCount": 1
   },
   {
     "repo": "Euroysx/asciiwm",
@@ -186,7 +301,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T11:14:46Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "foxsolutions479/isadora",
@@ -202,7 +317,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T15:32:46Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Foxsunnew963/xfer-serum",
@@ -218,7 +333,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:12Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "gilnett/learned_index_lab",
@@ -234,6 +349,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T19:37:58Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Giuuumax/on1-raw-max",
+    "desc": "Organize RAW, PSD, and JPEG files while masking subjects and backgrounds in On1 Raw Max.",
+    "stars": 132,
+    "language": "HTML",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-25T16:12:21Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T23:13:15Z",
     "retryCount": 1
   },
   {
@@ -259,8 +390,24 @@
     "starGrowth": 37,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T22:32:38.466Z",
-    "retryCount": 4
+    "ts": "2026-12-26T23:26:46.749Z",
+    "retryCount": 5
+  },
+  {
+    "repo": "GreenCoreFast/gpt-researcher",
+    "desc": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+    "stars": 407,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:58:16Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:56Z",
+    "retryCount": 1
   },
   {
     "repo": "Greensystems4/tone2-ultraspace",
@@ -276,7 +423,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:30Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "haggair/agentic-ai-course",
@@ -295,6 +442,38 @@
     "retryCount": 1
   },
   {
+    "repo": "Harish-harrison06/huggingface-tgi",
+    "desc": "Text Generation Inference is an LLM serving toolkit for deploying models at scale. Supports continuous batching, token streaming and tensor parallelism on Windows.",
+    "stars": 408,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:59:06Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:58Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "HilthonTT/spaceinvaders.c",
+    "desc": "Void Invaders: a fixed-screen arcade shooter in C11 and raylib, with a marching alien formation, a mothership, the Hive Queen boss every fifth wave, eroding bunkers, power-ups and high scores.",
+    "stars": 3,
+    "language": "C",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-01T15:05:02Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T19:57:41Z",
+    "retryCount": 1
+  },
+  {
     "repo": "ikenna-yuan930/fabfilter-pro-l-3",
     "desc": "For mixing and mastering engineers, FabFilter Pro L 3 is the Windows limiter that controls peaks and loudness while preserving transient detail.",
     "stars": 399,
@@ -308,7 +487,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:47Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "jazzenchen/agent-hud-open",
@@ -352,8 +531,8 @@
     "createdAt": "2026-03-22T16:02:32Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T22:26:57Z",
-    "retryCount": 1
+    "ts": "2026-12-26T22:44:02Z",
+    "retryCount": 2
   },
   {
     "repo": "Kim2091/patina-toolset",
@@ -369,7 +548,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T11:14:49Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -398,7 +577,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T03:08:12Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "LeonDing319/nano-design",
@@ -415,7 +594,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:30:43Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -428,7 +607,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Levye-Studio/LevyeKit",
@@ -460,7 +639,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T10:03:05Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "lucidrains/nGPT-pytorch",
@@ -492,7 +671,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T14:41:21Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "malhotrawesley/smolagents",
@@ -508,7 +687,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:28Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Mamorgan1997/tone2-nemesis-2",
@@ -524,7 +703,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:44Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "margbug01/OpenBar",
@@ -537,7 +716,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T12:41:56.792Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "Martha-dev-2745/griptape",
+    "desc": "Griptape gives developers a Python framework for building AI agents and workflows, with a modular architecture and support for running local models on Windows.",
+    "stars": 395,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:58:18Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:57Z",
+    "retryCount": 1
   },
   {
     "repo": "martinvitaly/fabfilter-micro",
@@ -553,7 +748,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:45Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Mayank0255/Stackoverflow-Clone-Frontend",
@@ -569,7 +764,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T12:39:59Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -585,7 +780,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "mergeshellmoon/fabfilter-simplon",
@@ -601,7 +796,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:49Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "MessyGear/Cute-Farm",
@@ -617,7 +812,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:44:08Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "mib2h/mib2h-cluster-map",
@@ -633,7 +828,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T10:17:31Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "moble/quaternion",
@@ -649,7 +844,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T11:22:55Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -670,15 +865,31 @@
   {
     "repo": "MyLuxy/overdrive",
     "desc": "Overdrive, a PS5 homebrew game store with 3,000+ games.",
-    "stars": 1766,
+    "stars": 1770,
     "language": "JavaScript",
     "topics": [],
     "source": "trending",
     "starGrowth": 70,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T22:32:38.466Z",
-    "retryCount": 4
+    "ts": "2026-12-26T23:26:46.749Z",
+    "retryCount": 5
+  },
+  {
+    "repo": "nodeloud87/marqo",
+    "desc": "Marqo; open-source tensor search engine for vector and multimodal retrieval; hybrid keyword and embedding search, image-text indexing and cloud or local deployment. ML engineers building search over text and images.",
+    "stars": 397,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:16:39Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:14:51Z",
+    "retryCount": 1
   },
   {
     "repo": "NVIDIA/hyperflare-inference",
@@ -707,7 +918,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T04:47:49Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "opengeos/RustGIS",
@@ -736,7 +947,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T16:02:43Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "pepelsbey/f-word",
@@ -767,8 +978,8 @@
     "createdAt": "2026-03-26T19:24:59Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T22:31:11Z",
-    "retryCount": 3
+    "ts": "2026-12-26T22:49:12Z",
+    "retryCount": 4
   },
   {
     "repo": "Plaer1/open-clank",
@@ -784,6 +995,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T02:10:34Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Popovricardo2005/audio-ease-360-pan-suite",
+    "desc": "Positions and automates multichannel surround mixes across speaker layouts in the Windows audio post tool Audio Ease 360 Pan Suite.",
+    "stars": 399,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:48:53Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:21Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "rainworks1989/llama-cpp",
+    "desc": "Llama.cpp is a C/C++ inference engine for running LLMs locally on CPUs and GPUs. Supports quantized GGUF models, Windows builds, and a llama-server HTTP API for chat and completions.",
+    "stars": 400,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:16:41Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:14:51Z",
     "retryCount": 1
   },
   {
@@ -800,7 +1043,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T19:42:50Z",
-    "retryCount": 3
+    "retryCount": 4
+  },
+  {
+    "repo": "ralphnaidu02/ik-multimedia-sampletank-4",
+    "desc": "IK Multimedia Sampletank 4 is a sample-based virtual instrument workstation for Windows. Includes 8GB sample library, 16-part multitimbral playback and onboard effects like reverb and EQ.",
+    "stars": 403,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:59:58Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:02Z",
+    "retryCount": 1
   },
   {
     "repo": "RamazanKara/nightjar",
@@ -813,7 +1072,39 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "ramonw18/llama-stack",
+    "desc": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
+    "stars": 394,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:33:52Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:51Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "ramosrajiv9/deepspeed",
+    "desc": "DeepSpeed is a deep learning optimization library that enables training very large models across distributed GPU clusters at scale.",
+    "stars": 398,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:52:49Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:34Z",
+    "retryCount": 1
   },
   {
     "repo": "RxinnotRstar/Rxinns-video-museum",
@@ -842,7 +1133,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T16:03:23Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "seatedro/glyph",
@@ -858,7 +1149,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T06:00:28Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "tanle-mtr/ChinaStudyFree",
@@ -874,7 +1165,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T01:57:54Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "waisiwei17/sony-a7c-open-plugin",
@@ -890,7 +1181,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T17:03:35Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "xiaozealer/kakapo",
@@ -906,20 +1197,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T21:25:44Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "yushui2022/Moltskin-Browser",
     "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
-    "stars": 816,
+    "stars": 819,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 275,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T22:32:38.466Z",
-    "retryCount": 4
+    "ts": "2026-12-26T23:26:46.749Z",
+    "retryCount": 5
   },
   {
     "repo": "zerodha/kite-cli",
@@ -932,6 +1223,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:31:10.679Z",
-    "retryCount": 4
+    "retryCount": 5
   }
 ]
