@@ -1,21 +1,5 @@
 [
   {
-    "repo": "Abdullah-cooper/izotope-ozone-11-elements",
-    "desc": "iZotope Ozone 11 Elements is a mastering effects plugin for Windows DAWs. Includes a 10-band EQ, dynamic compressor and master assistant for tonal balance.",
-    "stars": 403,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T23:02:09Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:17:00Z",
-    "retryCount": 6
-  },
-  {
     "repo": "Adelcarvalho/u-he-zebra-2",
     "desc": "u-he Zebra 2 is the German company's modular synthesiser for sound designers, pairing wired comb-based oscillators with user-definable modulation routing in a Windows plugin.",
     "stars": 439,
@@ -29,6 +13,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:33Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "afterlight-engineering/open-maker",
+    "desc": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
+    "stars": 211,
+    "language": "Python",
+    "topics": [
+      "3d-printing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-23T23:59:52Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-27T16:20:36Z",
     "retryCount": 1
   },
   {
@@ -64,22 +64,6 @@
     "retryCount": 1
   },
   {
-    "repo": "Anjaliwoods1998/izotope-ozone-11-standard",
-    "desc": "iZotope Ozone 11 Standard; mastering suite for Windows desktop; AI-assisted mastering, dynamic EQ, and stem-focused processing. Music producers and mastering engineers.",
-    "stars": 401,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T23:34:47Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:16:52Z",
-    "retryCount": 6
-  },
-  {
     "repo": "atharva557/teach-me-everything",
     "desc": "A Claude skill that turns any topic or study material into an interactive, textbook-style study book: one HTML file for phone and PC.",
     "stars": 260,
@@ -108,7 +92,7 @@
     "createdAt": "2026-07-28T10:45:19Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T17:20:06Z",
+    "ts": "2026-12-27T21:12:44Z",
     "retryCount": 1
   },
   {
@@ -128,36 +112,20 @@
     "retryCount": 1
   },
   {
-    "repo": "Catherineparker9921/huggingface-autotrain",
-    "desc": "Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperparameter presets and Hub push, LoRA fine-tuning and task auto-selection. ML practitioners and developers.",
-    "stars": 400,
-    "language": "Rust",
+    "repo": "Cam396/ProjectMalum",
+    "desc": "Run macOS 27 on a Raspberry Pi 5. No virtual machine. Real GPU graphics with Metal, Wi-Fi, Safari and even Xcode.",
+    "stars": 1097,
+    "language": "C++",
     "topics": [
-      "transformers"
+      "raspberry-pi"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T22:59:08Z",
+    "createdAt": "2026-11-16T06:43:54Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:16:01Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "chaochavez6098/llama-factory",
-    "desc": "For ML engineers fine-tuning and aligning large language models, Llama Factory is the open-source toolkit that runs multi-GPU SFT, DPO, and RLHF training from a single config.",
-    "stars": 404,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T23:21:01Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:16:06Z",
-    "retryCount": 6
+    "ts": "2026-12-25T12:59:20Z",
+    "retryCount": 1
   },
   {
     "repo": "ChetasLua/super-mario-realism",
@@ -172,7 +140,7 @@
     "createdAt": "2026-12-26T13:20:40Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T17:58:24Z",
+    "ts": "2026-12-27T21:48:13Z",
     "retryCount": 1
   },
   {
@@ -192,28 +160,13 @@
     "retryCount": 1
   },
   {
-    "repo": "chukwudir63/huggingface-trl",
-    "desc": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
-    "stars": 398,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:59:19Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:16:00Z",
-    "retryCount": 6
-  },
-  {
     "repo": "codesiddhant/3d-animator-lite",
     "desc": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo inside.",
     "stars": 76,
     "language": "JavaScript",
     "topics": [
-      "procedural-generation"
+      "procedural-generation",
+      "creative-coding"
     ],
     "source": "search",
     "starGrowth": 0,
@@ -236,7 +189,23 @@
     "createdAt": "2026-12-16T03:30:17Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T17:44:14Z",
+    "ts": "2026-12-27T19:44:05Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Danse21/maintenance-fault-triage",
+    "desc": "AI-supported fault triage on public NHTSA vehicle complaint data, using ML text classification, RAG and human review.",
+    "stars": 0,
+    "language": "",
+    "topics": [
+      "llm-model"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-27T22:03:12Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-27T22:10:07Z",
     "retryCount": 1
   },
   {
@@ -282,36 +251,20 @@
     "retryCount": 1
   },
   {
-    "repo": "dmitrybrooks/fabfilter-pro-c-3",
-    "desc": "Compresses and shapes dynamic range with sidechain control and oversampling in the Windows audio plugin FabFilter Pro C 3.",
-    "stars": 400,
+    "repo": "Dhruv-alvarez/tone2-electra-x3",
+    "desc": "Tone2 Electra X3; hybrid wavetable and FM synth for the Windows desktop; multi-layer oscillators, analog-modelled filters and arpeggiator with modulation matrix.",
+    "stars": 439,
     "language": "Rust",
     "topics": [
       "music-production"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T22:55:50Z",
+    "createdAt": "2026-12-22T23:37:18Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:15:48Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "douglasiyer32/unsloth",
-    "desc": "Unsloth is a fine-tuning library that trains and runs large language models with about half the memory of standard setups.",
-    "stars": 393,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:16:41Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:14:57Z",
-    "retryCount": 6
+    "ts": "2026-12-24T14:17:02Z",
+    "retryCount": 1
   },
   {
     "repo": "dungyuan7013/tone2-gladiator-3",
@@ -330,22 +283,6 @@
     "retryCount": 1
   },
   {
-    "repo": "El-12stu/RelaMind",
-    "desc": "基于 AI 的个人成长轨迹分析系统，通过记录生活、回顾历史、分析模式帮助用户更好地理解自己，实现持续成长。包含智能路由、RAG 检索、自主任务智能体等功能。",
-    "stars": 214,
-    "language": "Java",
-    "topics": [
-      "vector-db"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-11-29T10:21:27Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-26T08:20:26Z",
-    "retryCount": 6
-  },
-  {
     "repo": "Farama-Foundation/Procgen2",
     "desc": "Fast and procedurally generated side-scroller-game-like graphical environments (formerly Procgen)",
     "stars": 613,
@@ -358,24 +295,24 @@
     "createdAt": "2022-09-05T16:41:10Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T18:34:30Z",
-    "retryCount": 1
+    "ts": "2026-12-27T22:21:43Z",
+    "retryCount": 2
   },
   {
-    "repo": "Giuuumax/on1-raw-max",
-    "desc": "Organize RAW, PSD, and JPEG files while masking subjects and backgrounds in On1 Raw Max.",
-    "stars": 132,
-    "language": "HTML",
+    "repo": "Foxsunnew963/xfer-serum",
+    "desc": "Xfer Serum is Xfer Records' wavetable synth for Windows sound designers, built around a dual-oscillator wavetable engine and a flexible modulation matrix for crafting evolving tones.",
+    "stars": 438,
+    "language": "Rust",
     "topics": [
-      "photography"
+      "music-production"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-25T16:12:21Z",
+    "createdAt": "2026-12-22T23:21:02Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T17:10:51Z",
-    "retryCount": 6
+    "ts": "2026-12-24T14:16:12Z",
+    "retryCount": 1
   },
   {
     "repo": "google-gemini/demolab",
@@ -391,20 +328,20 @@
     "retryCount": 2
   },
   {
-    "repo": "GreenCoreFast/gpt-researcher",
-    "desc": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
-    "stars": 407,
+    "repo": "Greensystems4/tone2-ultraspace",
+    "desc": "Tone2 Ultraspace is a reverb and modulation effects plugin for Windows DAWs. Includes 100+ reverb and delay algorithms, multi-tap modulation engine, and per-band EQ with filter control.",
+    "stars": 437,
     "language": "Rust",
     "topics": [
-      "transformers"
+      "music-production"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T22:58:16Z",
+    "createdAt": "2026-12-22T23:26:47Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:15:56Z",
-    "retryCount": 6
+    "ts": "2026-12-24T14:16:30Z",
+    "retryCount": 1
   },
   {
     "repo": "haggair/agentic-ai-course",
@@ -420,39 +357,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T16:22:54Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
-    "repo": "Harish-harrison06/huggingface-tgi",
-    "desc": "Text Generation Inference is an LLM serving toolkit for deploying models at scale. Supports continuous batching, token streaming and tensor parallelism on Windows.",
-    "stars": 408,
+    "repo": "ikenna-yuan930/fabfilter-pro-l-3",
+    "desc": "For mixing and mastering engineers, FabFilter Pro L 3 is the Windows limiter that controls peaks and loudness while preserving transient detail.",
+    "stars": 439,
     "language": "Rust",
     "topics": [
-      "transformers"
+      "music-production"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T22:59:06Z",
+    "createdAt": "2026-12-22T22:56:09Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:15:58Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "HilthonTT/spaceinvaders.c",
-    "desc": "Void Invaders: a fixed-screen arcade shooter in C11 and raylib, with a marching alien formation, a mothership, the Hive Queen boss every fifth wave, eroding bunkers, power-ups and high scores.",
-    "stars": 3,
-    "language": "C",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-01T15:05:02Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T19:57:41Z",
-    "retryCount": 6
+    "ts": "2026-12-24T14:15:47Z",
+    "retryCount": 1
   },
   {
     "repo": "islakapoor/xfer-serum-3",
@@ -468,7 +389,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:17:11Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "jazzenchen/agent-hud-open",
@@ -496,7 +417,7 @@
     "createdAt": "2026-09-24T17:16:58Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T16:35:39Z",
+    "ts": "2026-12-27T22:39:35Z",
     "retryCount": 1
   },
   {
@@ -516,6 +437,22 @@
     "retryCount": 1
   },
   {
+    "repo": "ketansingrole/KChess",
+    "desc": "Free, open-source chess app for macOS, Windows and Linux: play Stockfish and Lichess, review games, solve puzzles and train. Written in Rust.",
+    "stars": 31,
+    "language": "Rust",
+    "topics": [
+      "chess"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-03-22T16:02:32Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-27T22:22:01Z",
+    "retryCount": 1
+  },
+  {
     "repo": "Kim2091/patina-toolset",
     "desc": "Makes game textures and detailed meshes from short text recipes: PBR maps, RTX Remix mods, Substance files and glTF",
     "stars": 68,
@@ -529,7 +466,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T06:11:54Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -542,7 +479,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "leaferjs/leafer",
@@ -587,7 +524,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T07:16:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "LucasLuchetta/GeoMeshy",
@@ -653,15 +590,15 @@
   {
     "repo": "margbug01/OpenBar",
     "desc": "OpenBar — The best open-source native TradingView alternative for Windows &amp; macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex &amp; stocks, Pine Script v5/v6, 41 layouts, price alerts &amp; bar replay.",
-    "stars": 1085,
+    "stars": 1095,
     "language": "Go",
     "topics": [],
     "source": "trending",
     "starGrowth": 108,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T18:57:55.890Z",
-    "retryCount": 2
+    "ts": "2026-12-27T22:43:39.191Z",
+    "retryCount": 3
   },
   {
     "repo": "martinvitaly/fabfilter-micro",
@@ -677,7 +614,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:45Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "maxliebscher/GeoloJS",
@@ -693,7 +630,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T16:31:20Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -725,7 +662,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:49Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "MessyGear/Cute-Farm",
@@ -757,7 +694,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "MyLuxy/overdrive",
@@ -786,7 +723,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:14:51Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "nuthx/bangumi-next",
@@ -802,7 +739,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T07:45:21Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "NVIDIA/hyperflare-inference",
@@ -830,7 +767,7 @@
     "createdAt": "2026-10-15T16:34:15Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T18:00:58Z",
+    "ts": "2026-12-27T22:05:19Z",
     "retryCount": 1
   },
   {
@@ -846,8 +783,8 @@
     "createdAt": "2018-12-12T06:46:11Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T04:43:56Z",
-    "retryCount": 1
+    "ts": "2026-12-27T20:33:17Z",
+    "retryCount": 2
   },
   {
     "repo": "Picsou-Finance/picsou-finance",
@@ -862,8 +799,8 @@
     "createdAt": "2026-03-26T19:24:59Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T17:54:10Z",
-    "retryCount": 1
+    "ts": "2026-12-27T22:29:32Z",
+    "retryCount": 2
   },
   {
     "repo": "Plaer1/open-clank",
@@ -882,70 +819,6 @@
     "retryCount": 1
   },
   {
-    "repo": "rainworks1989/llama-cpp",
-    "desc": "Llama.cpp is a C/C++ inference engine for running LLMs locally on CPUs and GPUs. Supports quantized GGUF models, Windows builds, and a llama-server HTTP API for chat and completions.",
-    "stars": 400,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:16:41Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:14:51Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "ralphnaidu02/ik-multimedia-sampletank-4",
-    "desc": "IK Multimedia Sampletank 4 is a sample-based virtual instrument workstation for Windows. Includes 8GB sample library, 16-part multitimbral playback and onboard effects like reverb and EQ.",
-    "stars": 403,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:59:58Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:16:02Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "ramosrajiv9/deepspeed",
-    "desc": "DeepSpeed is a deep learning optimization library that enables training very large models across distributed GPU clusters at scale.",
-    "stars": 398,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:52:49Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:15:34Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "scolapvsta/WallpaperLab",
-    "desc": "Animated wallpapers for Hyprland on Arch Linux. Import local media, browse Steam Workshop and switch favorites across displays. Open beta.",
-    "stars": 3,
-    "language": "Python",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-10-26T14:25:48Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-27T18:37:49Z",
-    "retryCount": 1
-  },
-  {
     "repo": "tanle-mtr/ChinaStudyFree",
     "desc": "聪聪学堂 ChinaStudyFree · 四端（Web / Windows 桌面 / 安卓 / iOS）+ 四学段（小学/初中/高中/大学）完全免费的公益 AI 学习平台。纯原生 Android 内核（零 WebView、零权限可选）、148 本教材 / 3412 节小课 / 13450 道题全内置，离线可用；支持免费 AI 讲解（Kilo / OpenCode 网关）与离线语音包。",
     "stars": 253,
@@ -958,8 +831,8 @@
     "createdAt": "2026-10-16T13:26:49Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T01:57:54Z",
-    "retryCount": 1
+    "ts": "2026-12-27T22:05:50Z",
+    "retryCount": 2
   },
   {
     "repo": "thirteenthseat/Atrium",
@@ -1004,7 +877,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:04:30Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "you-win/spout-gd",
@@ -1020,20 +893,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T05:44:54Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "yushui2022/Moltskin-Browser",
     "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
-    "stars": 1033,
+    "stars": 1113,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 227,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T18:57:55.890Z",
-    "retryCount": 2
+    "ts": "2026-12-27T22:43:39.191Z",
+    "retryCount": 3
   },
   {
     "repo": "zerodha/kite-cli",
@@ -1046,6 +919,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:31:10.679Z",
-    "retryCount": 2
+    "retryCount": 1
   }
 ]
