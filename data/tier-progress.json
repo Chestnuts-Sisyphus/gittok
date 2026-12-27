@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T05:39:57.741Z",
+  "updatedAt": "2026-12-27T13:37:47.045Z",
   "tiers": {
     "t1": {
       "total": 5553,
-      "done": 1233,
+      "done": 1235,
       "coverage": 0.222,
-      "lastRunDelta": 0
+      "lastRunDelta": 2
     },
     "t2": {
       "total": 6988,
@@ -15,9 +15,9 @@
     },
     "t3": {
       "total": 52284,
-      "done": 1412,
+      "done": 1413,
       "coverage": 0.027,
-      "lastRunDelta": 0
+      "lastRunDelta": 1
     }
   },
   "activeTier": "t1"
