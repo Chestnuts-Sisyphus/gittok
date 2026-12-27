@@ -1,7 +1,7 @@
 [
   {
-    "repo": "Adelcarvalho/u-he-zebra-2",
-    "desc": "u-he Zebra 2 is the German company's modular synthesiser for sound designers, pairing wired comb-based oscillators with user-definable modulation routing in a Windows plugin.",
+    "repo": "Abdullah-cooper/izotope-ozone-11-elements",
+    "desc": "iZotope Ozone 11 Elements is a mastering effects plugin for Windows DAWs. Includes a 10-band EQ, dynamic compressor and master assistant for tonal balance.",
     "stars": 439,
     "language": "Rust",
     "topics": [
@@ -9,10 +9,10 @@
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T23:28:02Z",
+    "createdAt": "2026-12-22T23:02:09Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:16:33Z",
+    "ts": "2026-12-24T14:17:00Z",
     "retryCount": 1
   },
   {
@@ -29,7 +29,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T16:20:36Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "agkaminski/Pocket265",
@@ -45,7 +45,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T01:15:28Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Andrea-ellis1991/llamaindex",
@@ -61,6 +61,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:17:10Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Anjaliwoods1998/izotope-ozone-11-standard",
+    "desc": "iZotope Ozone 11 Standard; mastering suite for Windows desktop; AI-assisted mastering, dynamic EQ, and stem-focused processing. Music producers and mastering engineers.",
+    "stars": 437,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:34:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:52Z",
     "retryCount": 1
   },
   {
@@ -125,22 +141,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T12:59:20Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
-    "repo": "ChetasLua/super-mario-realism",
-    "desc": "Super Dario: The Crown Conduit • Dario came to fix a leak. Nobody mentioned the dragon. Three worksites, one boss and a whole 3D platformer in one HTML file. Unofficial fan game.",
-    "stars": 109,
-    "language": "HTML",
+    "repo": "Catherineparker9921/huggingface-autotrain",
+    "desc": "Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperparameter presets and Hub push, LoRA fine-tuning and task auto-selection. ML practitioners and developers.",
+    "stars": 433,
+    "language": "Rust",
     "topics": [
-      "procedural-generation"
+      "transformers"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-26T13:20:40Z",
+    "createdAt": "2026-12-22T22:59:08Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T21:48:13Z",
+    "ts": "2026-12-24T14:16:01Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "chaochavez6098/llama-factory",
+    "desc": "For ML engineers fine-tuning and aligning large language models, Llama Factory is the open-source toolkit that runs multi-GPU SFT, DPO, and RLHF training from a single config.",
+    "stars": 440,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:21:01Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:16:06Z",
     "retryCount": 1
   },
   {
@@ -160,20 +192,19 @@
     "retryCount": 1
   },
   {
-    "repo": "codesiddhant/3d-animator-lite",
-    "desc": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo inside.",
-    "stars": 76,
-    "language": "JavaScript",
+    "repo": "chukwudir63/huggingface-trl",
+    "desc": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
+    "stars": 436,
+    "language": "Rust",
     "topics": [
-      "procedural-generation",
-      "creative-coding"
+      "transformers"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-25T07:47:05Z",
+    "createdAt": "2026-12-22T22:59:19Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T21:24:21Z",
+    "ts": "2026-12-24T14:16:00Z",
     "retryCount": 1
   },
   {
@@ -190,7 +221,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T19:44:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Danse21/maintenance-fault-triage",
@@ -206,7 +237,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T22:10:07Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "deepsingh132/aionair",
@@ -222,7 +253,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T16:38:54Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "DenisSergeevitch/ex-ussr-kinship-research",
@@ -264,6 +295,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:17:02Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "douglasiyer32/unsloth",
+    "desc": "Unsloth is a fine-tuning library that trains and runs large language models with about half the memory of standard setups.",
+    "stars": 433,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:16:41Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:14:57Z",
     "retryCount": 1
   },
   {
@@ -283,6 +330,22 @@
     "retryCount": 1
   },
   {
+    "repo": "El-12stu/RelaMind",
+    "desc": "基于 AI 的个人成长轨迹分析系统，通过记录生活、回顾历史、分析模式帮助用户更好地理解自己，实现持续成长。包含智能路由、RAG 检索、自主任务智能体等功能。",
+    "stars": 214,
+    "language": "Java",
+    "topics": [
+      "vector-db"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-11-29T10:21:27Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T08:20:26Z",
+    "retryCount": 1
+  },
+  {
     "repo": "Farama-Foundation/Procgen2",
     "desc": "Fast and procedurally generated side-scroller-game-like graphical environments (formerly Procgen)",
     "stars": 613,
@@ -296,7 +359,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T22:21:43Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Foxsunnew963/xfer-serum",
@@ -312,6 +375,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:12Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "Giuuumax/on1-raw-max",
+    "desc": "Organize RAW, PSD, and JPEG files while masking subjects and backgrounds in On1 Raw Max.",
+    "stars": 132,
+    "language": "HTML",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-25T16:12:21Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-27T21:39:47Z",
     "retryCount": 1
   },
   {
@@ -328,6 +407,22 @@
     "retryCount": 2
   },
   {
+    "repo": "GreenCoreFast/gpt-researcher",
+    "desc": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+    "stars": 441,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:58:16Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:56Z",
+    "retryCount": 1
+  },
+  {
     "repo": "Greensystems4/tone2-ultraspace",
     "desc": "Tone2 Ultraspace is a reverb and modulation effects plugin for Windows DAWs. Includes 100+ reverb and delay algorithms, multi-tap modulation engine, and per-band EQ with filter control.",
     "stars": 437,
@@ -341,7 +436,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:30Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "haggair/agentic-ai-course",
@@ -357,7 +452,39 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T16:22:54Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "Harish-harrison06/huggingface-tgi",
+    "desc": "Text Generation Inference is an LLM serving toolkit for deploying models at scale. Supports continuous batching, token streaming and tensor parallelism on Windows.",
+    "stars": 440,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:59:06Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-24T14:15:58Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "HilthonTT/spaceinvaders.c",
+    "desc": "Void Invaders: a fixed-screen arcade shooter in C11 and raylib, with a marching alien formation, a mothership, the Hive Queen boss every fifth wave, eroding bunkers, power-ups and high scores.",
+    "stars": 3,
+    "language": "C",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-01T15:05:02Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T19:57:41Z",
+    "retryCount": 1
   },
   {
     "repo": "ikenna-yuan930/fabfilter-pro-l-3",
@@ -373,7 +500,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:47Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "islakapoor/xfer-serum-3",
@@ -389,20 +516,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:17:11Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "jazzenchen/agent-hud-open",
-    "desc": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
-    "stars": 1864,
-    "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 167,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T19:44:04.819Z",
-    "retryCount": 1
+    "retryCount": 3
   },
   {
     "repo": "jonathanperis/fletch",
@@ -417,8 +531,8 @@
     "createdAt": "2026-09-24T17:16:58Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T22:39:35Z",
-    "retryCount": 1
+    "ts": "2026-12-27T23:23:18Z",
+    "retryCount": 2
   },
   {
     "repo": "Kanggratis/hyperist",
@@ -449,8 +563,8 @@
     "createdAt": "2026-03-22T16:02:32Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T22:22:01Z",
-    "retryCount": 1
+    "ts": "2026-12-27T23:16:56Z",
+    "retryCount": 2
   },
   {
     "repo": "Kim2091/patina-toolset",
@@ -466,7 +580,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T06:11:54Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -479,7 +593,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "leaferjs/leafer",
@@ -495,7 +609,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T03:08:12Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -524,7 +638,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T07:16:05Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "LucasLuchetta/GeoMeshy",
@@ -585,20 +699,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:16:44Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "margbug01/OpenBar",
     "desc": "OpenBar — The best open-source native TradingView alternative for Windows &amp; macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex &amp; stocks, Pine Script v5/v6, 41 layouts, price alerts &amp; bar replay.",
-    "stars": 1095,
+    "stars": 1097,
     "language": "Go",
     "topics": [],
     "source": "trending",
     "starGrowth": 108,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T22:43:39.191Z",
-    "retryCount": 3
+    "ts": "2026-12-27T23:39:15.807Z",
+    "retryCount": 4
   },
   {
     "repo": "martinvitaly/fabfilter-micro",
@@ -614,7 +728,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:45Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "maxliebscher/GeoloJS",
@@ -630,7 +744,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T16:31:20Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -646,7 +760,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mergeshellmoon/fabfilter-simplon",
@@ -662,7 +776,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:49Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "MessyGear/Cute-Farm",
@@ -678,7 +792,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:44:08Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -694,7 +808,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "MyLuxy/overdrive",
@@ -723,7 +837,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:14:51Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "nuthx/bangumi-next",
@@ -739,7 +853,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T07:45:21Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "NVIDIA/hyperflare-inference",
@@ -768,7 +882,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T22:05:19Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "pcsx-redux/pcsx-redux",
@@ -784,7 +898,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T20:33:17Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Picsou-Finance/picsou-finance",
@@ -799,8 +913,8 @@
     "createdAt": "2026-03-26T19:24:59Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T22:29:32Z",
-    "retryCount": 2
+    "ts": "2026-12-27T23:19:33Z",
+    "retryCount": 1
   },
   {
     "repo": "Plaer1/open-clank",
@@ -816,7 +930,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T02:10:34Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "tanle-mtr/ChinaStudyFree",
@@ -832,7 +946,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T22:05:50Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "thirteenthseat/Atrium",
@@ -848,7 +962,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:41:38Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "thisnick/agent-wechat",
@@ -877,7 +991,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:04:30Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "you-win/spout-gd",
@@ -893,20 +1007,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T05:44:54Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "yushui2022/Moltskin-Browser",
     "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
-    "stars": 1113,
+    "stars": 1122,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 227,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T22:43:39.191Z",
-    "retryCount": 3
+    "ts": "2026-12-27T23:39:15.807Z",
+    "retryCount": 4
   },
   {
     "repo": "zerodha/kite-cli",
