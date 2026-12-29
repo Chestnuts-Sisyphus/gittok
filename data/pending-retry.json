@@ -26,23 +26,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T11:17:59Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
-    "repo": "Abdullah-cooper/izotope-ozone-11-elements",
-    "desc": "iZotope Ozone 11 Elements is a mastering effects plugin for Windows DAWs. Includes a 10-band EQ, dynamic compressor and master assistant for tonal balance.",
-    "stars": 439,
-    "language": "Rust",
+    "repo": "afterlight-engineering/open-maker",
+    "desc": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
+    "stars": 237,
+    "language": "Python",
     "topics": [
-      "music-production"
+      "3d-printing"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T23:02:09Z",
+    "createdAt": "2026-12-23T23:59:52Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T12:07:23Z",
-    "retryCount": 6
+    "ts": "2026-12-28T12:40:54Z",
+    "retryCount": 1
   },
   {
     "repo": "agkaminski/Pocket265",
@@ -58,23 +58,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T01:15:28Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "Anjaliwoods1998/izotope-ozone-11-standard",
-    "desc": "iZotope Ozone 11 Standard; mastering suite for Windows desktop; AI-assisted mastering, dynamic EQ, and stem-focused processing. Music producers and mastering engineers.",
-    "stars": 437,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T23:34:47Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-28T12:07:22Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "atharva557/teach-me-everything",
@@ -90,7 +74,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T06:36:58Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "bonaysoft/airtrove",
+    "desc": "Build your treasure trove in the air. The media server that needs no server: one app does the work of nine, from request to playback, running on Cloudflare Workers with your library in your cloud drive.",
+    "stars": 215,
+    "language": "TypeScript",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-06-03T18:45:49Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T02:42:12Z",
+    "retryCount": 1
   },
   {
     "repo": "bynikomurphy/podcast-shorts-factory",
@@ -106,24 +106,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T15:36:32Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
-    "repo": "Catherineparker9921/huggingface-autotrain",
-    "desc": "Huggingface Autotrain; no-code model training CLI for the Windows desktop; dataset upload, hyperparameter presets and Hub push, LoRA fine-tuning and task auto-selection. ML practitioners and developers.",
-    "stars": 433,
-    "language": "Rust",
+    "repo": "Cam396/ProjectMalum",
+    "desc": "Run macOS 27 on a Raspberry Pi 5. No virtual machine. Real GPU graphics with Metal, Wi-Fi, Safari and even Xcode.",
+    "stars": 1166,
+    "language": "C++",
     "topics": [
-      "transformers",
-      "finance"
+      "raspberry-pi"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T22:59:08Z",
+    "createdAt": "2026-11-16T06:43:54Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T12:07:49Z",
-    "retryCount": 6
+    "ts": "2026-12-29T02:16:18Z",
+    "retryCount": 1
   },
   {
     "repo": "Celiknaledi1987/phidata",
@@ -142,22 +141,6 @@
     "retryCount": 1
   },
   {
-    "repo": "chaochavez6098/llama-factory",
-    "desc": "For ML engineers fine-tuning and aligning large language models, Llama Factory is the open-source toolkit that runs multi-GPU SFT, DPO, and RLHF training from a single config.",
-    "stars": 440,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T23:21:01Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:16:06Z",
-    "retryCount": 6
-  },
-  {
     "repo": "chukwudi-pan2000/fabfilter-pro-q-4",
     "desc": "Shapes and matches EQ bands with dynamic processing across the audio spectrum in the Windows plugin FabFilter Pro Q 4.",
     "stars": 437,
@@ -171,23 +154,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T14:15:49Z",
-    "retryCount": 3
-  },
-  {
-    "repo": "chukwudir63/huggingface-trl",
-    "desc": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
-    "stars": 436,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:59:19Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:16:00Z",
-    "retryCount": 6
+    "retryCount": 1
   },
   {
     "repo": "DaxPerera/after-effects-mcp",
@@ -245,20 +212,20 @@
     "retryCount": 1
   },
   {
-    "repo": "douglasiyer32/unsloth",
-    "desc": "Unsloth is a fine-tuning library that trains and runs large language models with about half the memory of standard setups.",
-    "stars": 433,
+    "repo": "Dhruv-alvarez/tone2-electra-x3",
+    "desc": "Tone2 Electra X3; hybrid wavetable and FM synth for the Windows desktop; multi-layer oscillators, analog-modelled filters and arpeggiator with modulation matrix.",
+    "stars": 481,
     "language": "Rust",
     "topics": [
-      "transformers"
+      "music-production"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T22:16:41Z",
+    "createdAt": "2026-12-22T23:37:18Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:14:57Z",
-    "retryCount": 6
+    "ts": "2026-12-28T12:07:43Z",
+    "retryCount": 1
   },
   {
     "repo": "dungyuan7013/tone2-gladiator-3",
@@ -290,23 +257,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T08:20:02Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "El-12stu/RelaMind",
-    "desc": "基于 AI 的个人成长轨迹分析系统，通过记录生活、回顾历史、分析模式帮助用户更好地理解自己，实现持续成长。包含智能路由、RAG 检索、自主任务智能体等功能。",
-    "stars": 214,
-    "language": "Java",
-    "topics": [
-      "vector-db"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2025-11-29T10:21:27Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-26T08:20:26Z",
-    "retryCount": 6
+    "retryCount": 3
   },
   {
     "repo": "Farama-Foundation/Procgen2",
@@ -322,7 +273,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T22:23:00Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "farilyaz/Stardust",
@@ -338,6 +289,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T20:30:30Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "fastsnowproxy10/tone2-bifilter-2",
+    "desc": "Sculpts dual filter curves and resonant sweeps in real time with Tone2 Bifilter 2.",
+    "stars": 479,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:48:16Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T12:09:58Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "FHD81/media-enhancement",
+    "desc": "Enhance video in MPC-HC on Windows with NVIDIA RTX. Upscale, reduce grain, sharpen details and generate frames. Player Setup can download the optional standalone converter from GitHub. Releases include the Mozilla-signed Firefox extension and a separate package for Chrome, Edge and Brave.",
+    "stars": 215,
+    "language": "",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-09T20:40:31Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T13:24:28Z",
     "retryCount": 1
   },
   {
@@ -353,24 +336,40 @@
     "createdAt": "2026-12-11T07:48:09Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T20:13:36Z",
+    "ts": "2026-12-29T02:31:57Z",
     "retryCount": 1
   },
   {
-    "repo": "Giuuumax/on1-raw-max",
-    "desc": "Organize RAW, PSD, and JPEG files while masking subjects and backgrounds in On1 Raw Max.",
-    "stars": 132,
-    "language": "HTML",
+    "repo": "Foxsunnew963/xfer-serum",
+    "desc": "Xfer Serum is Xfer Records' wavetable synth for Windows sound designers, built around a dual-oscillator wavetable engine and a flexible modulation matrix for crafting evolving tones.",
+    "stars": 483,
+    "language": "Rust",
     "topics": [
-      "photography"
+      "music-production"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-25T16:12:21Z",
+    "createdAt": "2026-12-22T23:21:02Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T19:51:29Z",
-    "retryCount": 6
+    "ts": "2026-12-28T12:07:52Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "gilnett/learned_index_lab",
+    "desc": "Zero-dependency Rust learned index crate and benchmark suite: PGM-Index, multilevel hierarchy, SIMD search, mmap SOSD loader, SSTable codec, and concurrent MVCC.",
+    "stars": 166,
+    "language": "Rust",
+    "topics": [
+      "algorithms"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-15T23:37:49Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T19:37:58Z",
+    "retryCount": 1
   },
   {
     "repo": "GoekeLab/awesome-nanopore",
@@ -386,7 +385,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T06:37:49Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "google-gemini/demolab",
@@ -402,22 +401,6 @@
     "retryCount": 2
   },
   {
-    "repo": "GreenCoreFast/gpt-researcher",
-    "desc": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
-    "stars": 441,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:58:16Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:15:56Z",
-    "retryCount": 6
-  },
-  {
     "repo": "Hacker-Valley-Media/Interceptor",
     "desc": "Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.",
     "stars": 876,
@@ -429,22 +412,6 @@
     "bigbros": [],
     "ts": "2026-12-28T23:35:21.440Z",
     "retryCount": 2
-  },
-  {
-    "repo": "Harish-harrison06/huggingface-tgi",
-    "desc": "Text Generation Inference is an LLM serving toolkit for deploying models at scale. Supports continuous batching, token streaming and tensor parallelism on Windows.",
-    "stars": 440,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:59:06Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T14:15:58Z",
-    "retryCount": 6
   },
   {
     "repo": "haxfn/fourier-series",
@@ -460,23 +427,39 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T11:34:17Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
-    "repo": "HilthonTT/spaceinvaders.c",
-    "desc": "Void Invaders: a fixed-screen arcade shooter in C11 and raylib, with a marching alien formation, a mothership, the Hive Queen boss every fifth wave, eroding bunkers, power-ups and high scores.",
-    "stars": 3,
-    "language": "C",
+    "repo": "hongbo-miao/lab",
+    "desc": "research & development",
+    "stars": 303,
+    "language": "Python",
     "topics": [
-      "raylib"
+      "transformers"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-01T15:05:02Z",
+    "createdAt": "2019-02-27T01:47:30Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-25T19:57:41Z",
-    "retryCount": 6
+    "ts": "2026-12-29T02:42:07Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "ikenna-yuan930/fabfilter-pro-l-3",
+    "desc": "For mixing and mastering engineers, FabFilter Pro L 3 is the Windows limiter that controls peaks and loudness while preserving transient detail.",
+    "stars": 482,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:56:09Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T12:10:10Z",
+    "retryCount": 1
   },
   {
     "repo": "islakapoor/xfer-serum-3",
@@ -495,6 +478,22 @@
     "retryCount": 1
   },
   {
+    "repo": "james2doyle/gbarecompx",
+    "desc": "A gbarecomp with swappable backend. Enables shaders, post-processing, CPU rendering, haptics/rumble, native Android, and better testing.",
+    "stars": 3,
+    "language": "C++",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-15T00:14:51Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T19:55:11Z",
+    "retryCount": 1
+  },
+  {
     "repo": "jonathanperis/fletch",
     "desc": "Fletch — Native 2D/3D game and graphics engine written in Blood (zero-FFI core, 7 targets, loop-proved kernels).",
     "stars": 8,
@@ -507,8 +506,8 @@
     "createdAt": "2026-09-24T17:16:58Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T23:33:42Z",
-    "retryCount": 1
+    "ts": "2026-12-29T02:28:47Z",
+    "retryCount": 2
   },
   {
     "repo": "Kanggratis/hyperist",
@@ -524,6 +523,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T10:24:34Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "ketansingrole/KChess",
+    "desc": "Free, open-source chess app for macOS, Windows and Linux: play Stockfish and Lichess, review games, solve puzzles and train. Written in Rust.",
+    "stars": 32,
+    "language": "Rust",
+    "topics": [
+      "chess"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-03-22T16:02:32Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T22:41:17Z",
     "retryCount": 1
   },
   {
@@ -543,8 +558,8 @@
     "retryCount": 1
   },
   {
-    "repo": "labpixelstar/fabfilter-pro-l-2",
-    "desc": "FabFilter Pro L 2 is a mastering limiter plugin for Windows DAWs. Includes true peak limiting, adjustable lookahead and loudness metering.",
+    "repo": "kirillturan2002/spectrasonics-keyscape",
+    "desc": "Spectrasonics Keyscape is a virtual instrument plugin that recreates a collection of rare keyboard instruments for use in music production.",
     "stars": 480,
     "language": "Rust",
     "topics": [
@@ -552,11 +567,11 @@
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T22:56:07Z",
+    "createdAt": "2026-12-22T23:43:22Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T12:10:34Z",
-    "retryCount": 2
+    "ts": "2026-12-28T12:10:30Z",
+    "retryCount": 1
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -585,7 +600,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T03:08:12Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Leonxlnx/cinetic",
@@ -598,7 +613,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-17T12:41:31.742Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Levye-Studio/LevyeKit",
@@ -614,7 +629,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T07:16:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "LootJunkieAzza/NVForever",
@@ -643,7 +658,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:44:29Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "lucidrains/nGPT-pytorch",
@@ -659,7 +674,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-22T15:31:34Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "LuckyHead11/ViceLauncher",
@@ -704,7 +719,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T12:08:23Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "maravillalabs/mazat",
@@ -749,7 +764,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T16:31:20Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "memexgarden/memex",
+    "desc": "Save, annotate and search web pages, PDFs, videos and social posts. Pre-release snapshot. History may change before launch.",
+    "stars": 4725,
+    "language": "TypeScript",
+    "topics": [
+      "note-taking"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2017-04-01T20:33:06Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T00:46:53Z",
+    "retryCount": 1
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -765,7 +796,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "MessyGear/Cute-Farm",
@@ -781,7 +812,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-24T13:44:08Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "mohamedatef90/exercise-library",
@@ -797,7 +828,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "MyLuxy/overdrive",
@@ -810,7 +841,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T12:54:01.650Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Naveen-studio11/tone2-rayblaster-3",
@@ -826,7 +857,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T12:08:24Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "nilres/OpenECraft",
@@ -854,8 +885,8 @@
     "createdAt": "2026-12-22T22:16:39Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-24T14:14:51Z",
-    "retryCount": 4
+    "ts": "2026-12-28T12:10:57Z",
+    "retryCount": 5
   },
   {
     "repo": "nuthx/bangumi-next",
@@ -871,7 +902,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T07:45:21Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "NVIDIA/hyperflare-inference",
@@ -884,7 +915,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "Picsou-Finance/picsou-finance",
@@ -900,7 +931,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T23:18:37Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Plaer1/open-clank",
@@ -916,7 +947,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T19:55:34Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "podverse/podverse-fdroid",
@@ -932,7 +963,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-19T07:17:29Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "qikapoor2000/xfer-ott",
@@ -948,7 +979,39 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T12:11:15Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "qq1060656096/drugox",
+    "desc": "A framework and scaffolding tool for modular Go backend services: pick the database, cache, queue and per-tenant databases when generating a project.",
+    "stars": 229,
+    "language": "Go",
+    "topics": [
+      "backend"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-09-20T09:54:28Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T23:13:31Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "qwq-qwq/Pinpast",
+    "desc": "Personal travel map for macOS from the geotags of your Photos library: trips, countries, heat map, photo-by-photo replay. Everything stays on your Mac. Free, open source.",
+    "stars": 5,
+    "language": "Swift",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-09-11T20:34:43Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-27T10:56:37Z",
+    "retryCount": 1
   },
   {
     "repo": "rahilp/second-brain-cloudflare",
@@ -976,8 +1039,8 @@
     "createdAt": "2026-12-25T02:58:40Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T15:30:40Z",
-    "retryCount": 1
+    "ts": "2026-12-29T01:51:21Z",
+    "retryCount": 2
   },
   {
     "repo": "sugarlabs/musicblocks",
@@ -1006,7 +1069,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T14:35:18Z",
-    "retryCount": 4
+    "retryCount": 5
+  },
+  {
+    "repo": "TarsCloud/TarsDocs_en",
+    "desc": "The documentation of TARS in English",
+    "stars": 22,
+    "language": "Shell",
+    "topics": [
+      "english"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2019-12-10T07:16:59Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T01:54:36Z",
+    "retryCount": 1
   },
   {
     "repo": "tehtbl/awesome-note-taking",
@@ -1022,6 +1101,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T20:45:47Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "therealdreg/rfsnitch",
+    "desc": "Side-channel analysis (SCA) from scratch: SPA and CPA power attacks with RF transformers that snitch on chips. No electronics background needed.",
+    "stars": 17,
+    "language": "Python",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-18T18:19:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-27T04:45:42Z",
     "retryCount": 1
   },
   {
@@ -1064,7 +1159,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:04:30Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "wfjm/w11",
@@ -1080,7 +1175,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T19:20:35Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "xandie985/gradient-ascent",
+    "desc": "Here lies the resources and topics necessary for the role of Data Scientist and Machine Learning",
+    "stars": 353,
+    "language": "Jupyter Notebook",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2024-04-18T18:05:59Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T21:25:36Z",
+    "retryCount": 1
   },
   {
     "repo": "you-win/spout-gd",
@@ -1096,20 +1207,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T05:44:54Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "yushui2022/Moltskin-Browser",
     "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
-    "stars": 1687,
+    "stars": 1753,
     "language": "Python",
     "topics": [],
     "source": "trending",
     "starGrowth": 532,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T00:34:47.125Z",
-    "retryCount": 2
+    "ts": "2026-12-29T02:56:34.505Z",
+    "retryCount": 3
   },
   {
     "repo": "zerodha/kite-cli",
@@ -1122,7 +1233,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:31:10.679Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "zhinea/tinydroid",
+    "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "stars": 725,
+    "language": "C",
+    "topics": [
+      "emulator"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-28T04:20:34Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T02:42:13Z",
+    "retryCount": 1
   },
   {
     "repo": "ZIDAN44/mailcraft",
