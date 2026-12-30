@@ -10,7 +10,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T23:35:21.440Z",
-    "retryCount": 5
+    "retryCount": 1
   },
   {
     "repo": "a740g/raylib-64",
@@ -26,7 +26,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T11:17:59Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "afterlight-engineering/open-maker",
@@ -41,8 +41,8 @@
     "createdAt": "2026-12-23T23:59:52Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T20:33:39Z",
-    "retryCount": 5
+    "ts": "2026-12-30T00:10:11Z",
+    "retryCount": 6
   },
   {
     "repo": "agkaminski/Pocket265",
@@ -73,8 +73,8 @@
     "createdAt": "2026-12-22T23:34:47Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T12:46:21Z",
-    "retryCount": 2
+    "ts": "2026-12-29T22:11:18Z",
+    "retryCount": 1
   },
   {
     "repo": "bonaysoft/airtrove",
@@ -90,7 +90,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T07:10:33Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Cam396/ProjectMalum",
@@ -105,8 +105,8 @@
     "createdAt": "2026-11-16T06:43:54Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T19:49:57Z",
-    "retryCount": 5
+    "ts": "2026-12-30T00:13:32Z",
+    "retryCount": 6
   },
   {
     "repo": "Catherineparker9921/huggingface-autotrain",
@@ -114,14 +114,15 @@
     "stars": 506,
     "language": "Rust",
     "topics": [
-      "finance"
+      "finance",
+      "transformers"
     ],
     "source": "search",
     "starGrowth": 0,
     "createdAt": "2026-12-22T22:59:08Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T12:46:59Z",
+    "ts": "2026-12-29T22:11:25Z",
     "retryCount": 1
   },
   {
@@ -137,7 +138,7 @@
     "createdAt": "2026-12-22T23:31:33Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T12:46:48Z",
+    "ts": "2026-12-29T22:11:51Z",
     "retryCount": 1
   },
   {
@@ -166,7 +167,55 @@
     "createdAt": "2026-12-22T22:56:20Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T18:22:06Z",
+    "ts": "2026-12-29T22:13:31Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "chukwudir63/huggingface-trl",
+    "desc": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
+    "stars": 502,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:59:19Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T22:13:30Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "coder/hnsw",
+    "desc": "In-memory vector index for Go",
+    "stars": 242,
+    "language": "Go",
+    "topics": [
+      "vector-db"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2024-05-06T15:00:21Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T18:56:15Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "darbyluv2code/fullstack-angular-and-springboot",
+    "desc": "Source code for the popular course - Full Stack: Angular and Spring Boot",
+    "stars": 414,
+    "language": "TypeScript",
+    "topics": [
+      "backend"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2019-10-06T06:33:22Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T22:17:20Z",
     "retryCount": 1
   },
   {
@@ -206,7 +255,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T12:54:01.650Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Dhruv-alvarez/tone2-electra-x3",
@@ -222,7 +271,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T12:07:43Z",
-    "retryCount": 5
+    "retryCount": 6
+  },
+  {
+    "repo": "douglasiyer32/unsloth",
+    "desc": "Unsloth is a fine-tuning library that trains and runs large language models with about half the memory of standard setups.",
+    "stars": 504,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:16:41Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T22:13:54Z",
+    "retryCount": 1
   },
   {
     "repo": "EddizEge/nobody",
@@ -238,7 +303,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T08:20:02Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "farilyaz/Stardust",
@@ -254,7 +319,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T20:15:52Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "fastsnowproxy10/tone2-bifilter-2",
@@ -269,8 +334,8 @@
     "createdAt": "2026-12-22T23:48:16Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T18:22:58Z",
-    "retryCount": 5
+    "ts": "2026-12-29T22:13:57Z",
+    "retryCount": 6
   },
   {
     "repo": "FHD81/media-enhancement",
@@ -286,7 +351,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T13:24:28Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "fournarin/claymation",
@@ -301,8 +366,8 @@
     "createdAt": "2026-12-11T07:48:09Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T20:19:37Z",
-    "retryCount": 1
+    "ts": "2026-12-30T00:58:46Z",
+    "retryCount": 2
   },
   {
     "repo": "Foxsunnew963/xfer-serum",
@@ -318,7 +383,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T12:07:52Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "gilnett/learned_index_lab",
@@ -334,7 +399,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T19:37:58Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Hacker-Valley-Media/Interceptor",
@@ -350,20 +415,36 @@
     "retryCount": 1
   },
   {
-    "repo": "haxfn/fourier-series",
-    "desc": "Fourier series of drawings",
-    "stars": 36,
+    "repo": "HariSekhon/Knowledge-Base",
+    "desc": "Extensive Tip & Ticks from 20 years in Tech: AI, Cloud, DevOps, Linux, Big Data, Security, AWS, GCP, International Consulting & Global Travel Guide. My favourite repo right now and the one I'm working on the most, big update pending... 5000+ commits will be pushed shortly",
+    "stars": 420,
+    "language": "Shell",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-11-22T18:24:24Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-11T08:16:42Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "HilthonTT/spaceinvaders.c",
+    "desc": "Void Invaders: a fixed-screen arcade shooter in C11 and raylib, with a marching alien formation, a mothership, the Hive Queen boss every fifth wave, eroding bunkers, power-ups and high scores.",
+    "stars": 3,
     "language": "C",
     "topics": [
       "raylib"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2024-04-03T15:40:13Z",
+    "createdAt": "2026-12-01T15:05:02Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T11:34:17Z",
-    "retryCount": 3
+    "ts": "2026-12-25T19:57:41Z",
+    "retryCount": 1
   },
   {
     "repo": "hongbo-miao/lab",
@@ -378,8 +459,8 @@
     "createdAt": "2019-02-27T01:47:30Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T02:42:07Z",
-    "retryCount": 5
+    "ts": "2026-12-29T23:02:51Z",
+    "retryCount": 6
   },
   {
     "repo": "ikenna-yuan930/fabfilter-pro-l-3",
@@ -395,23 +476,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T12:10:10Z",
-    "retryCount": 5
-  },
-  {
-    "repo": "islakapoor/xfer-serum-3",
-    "desc": "Xfer Serum 3 gives Xfer Records' wavetable synth a Windows release, with the familiar spectral editing and a reworked modulation matrix for sound designers.",
-    "stars": 438,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T23:40:30Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-29T12:50:59Z",
-    "retryCount": 1
+    "retryCount": 6
   },
   {
     "repo": "james2doyle/gbarecompx",
@@ -427,7 +492,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-15T19:55:11Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "jonathanperis/fletch",
@@ -442,7 +507,7 @@
     "createdAt": "2026-09-24T17:16:58Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T20:56:03Z",
+    "ts": "2026-12-30T00:50:38Z",
     "retryCount": 1
   },
   {
@@ -475,7 +540,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T22:41:17Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Kim2091/patina-toolset",
@@ -491,7 +556,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T06:11:54Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "kirillturan2002/spectrasonics-keyscape",
@@ -507,7 +572,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T12:10:30Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "lcy362/agnes-video-generator",
@@ -552,7 +617,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T07:16:05Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "LootJunkieAzza/NVForever",
@@ -581,7 +646,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:44:29Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "lucidrains/nGPT-pytorch",
@@ -641,7 +706,7 @@
     "createdAt": "2026-12-17T19:47:13Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-26T01:47:43Z",
+    "ts": "2026-12-30T00:44:34Z",
     "retryCount": 1
   },
   {
@@ -686,7 +751,7 @@
     "createdAt": "2026-12-17T00:31:29Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T16:31:20Z",
+    "ts": "2026-12-30T00:57:18Z",
     "retryCount": 1
   },
   {
@@ -702,7 +767,7 @@
     "createdAt": "2026-12-28T18:57:30Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T22:57:21Z",
+    "ts": "2026-12-29T21:54:36Z",
     "retryCount": 1
   },
   {
@@ -719,7 +784,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T12:19:10Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -779,8 +844,8 @@
     "createdAt": "2026-12-22T23:30:11Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T12:47:58Z",
-    "retryCount": 1
+    "ts": "2026-12-29T22:12:14Z",
+    "retryCount": 2
   },
   {
     "repo": "nodeloud87/marqo",
@@ -795,8 +860,24 @@
     "createdAt": "2026-12-22T22:16:39Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T12:10:57Z",
-    "retryCount": 3
+    "ts": "2026-12-29T22:15:35Z",
+    "retryCount": 4
+  },
+  {
+    "repo": "noel-mugisha/Identity-Provider",
+    "desc": "A comprehensive security repo for modern Java backend applications. The only identity provider you’ll ever need.",
+    "stars": 226,
+    "language": "Java",
+    "topics": [
+      "backend"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2025-11-30T12:06:12Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T06:27:14Z",
+    "retryCount": 1
   },
   {
     "repo": "nuthx/bangumi-next",
@@ -812,7 +893,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T07:45:21Z",
-    "retryCount": 4
+    "retryCount": 1
   },
   {
     "repo": "Plaer1/open-clank",
@@ -828,7 +909,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T08:17:54Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "qq1060656096/drugox",
@@ -844,7 +925,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T15:26:56Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "qwq-qwq/Pinpast",
@@ -860,7 +941,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T10:56:37Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "rahilp/second-brain-cloudflare",
@@ -873,7 +954,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T23:35:21.440Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "samet04/AsciiLive",
@@ -888,8 +969,8 @@
     "createdAt": "2026-12-21T00:22:44Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T23:27:08Z",
-    "retryCount": 1
+    "ts": "2026-12-30T00:19:17Z",
+    "retryCount": 2
   },
   {
     "repo": "shinyobjectz/raea",
@@ -931,7 +1012,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T23:35:21.440Z",
-    "retryCount": 3
+    "retryCount": 1
+  },
+  {
+    "repo": "swiftyspiffy/flighty-mcp",
+    "desc": "Unofficial Flighty MCP server with protobuf API support, granular write permissions, optional read-only mode, and Docker-ready stdio/HTTP transports. Runs on Windows, macOS and Linux.",
+    "stars": 10,
+    "language": "Python",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-17T19:30:36Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T00:48:49Z",
+    "retryCount": 1
   },
   {
     "repo": "t8y2/motty",
@@ -960,7 +1057,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T14:35:18Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "TarsCloud/TarsDocs_en",
@@ -976,7 +1073,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T01:54:36Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "tehtbl/awesome-note-taking",
@@ -992,7 +1089,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T07:03:36Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "therealdreg/rfsnitch",
@@ -1008,7 +1105,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T04:45:42Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "thisnick/agent-wechat",
@@ -1050,7 +1147,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:04:30Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "wfjm/w11",
@@ -1066,7 +1163,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T19:20:35Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "xandie985/gradient-ascent",
@@ -1081,8 +1178,8 @@
     "createdAt": "2024-04-18T18:05:59Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T21:25:36Z",
-    "retryCount": 5
+    "ts": "2026-12-29T20:07:44Z",
+    "retryCount": 6
   },
   {
     "repo": "you-win/spout-gd",
@@ -1098,7 +1195,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T05:44:54Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "zerodha/kite-cli",
@@ -1111,7 +1208,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:31:10.679Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "zhinea/tinydroid",
@@ -1126,7 +1223,23 @@
     "createdAt": "2026-12-28T04:20:34Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T16:33:35Z",
-    "retryCount": 5
+    "ts": "2026-12-30T00:58:10Z",
+    "retryCount": 6
+  },
+  {
+    "repo": "zijinz456/OpenTutor",
+    "desc": "The first block-based adaptive learning workspace that runs locally. Upload any material → get AI-generated notes, quizzes, flashcards, and an adaptive tutor. Open source, self-hosted, 10+ LLM providers.",
+    "stars": 218,
+    "language": "Python",
+    "topics": [
+      "learning"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-02-26T14:51:15Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T23:11:02Z",
+    "retryCount": 1
   }
 ]
