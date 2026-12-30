@@ -29,6 +29,22 @@
     "retryCount": 1
   },
   {
+    "repo": "afterlight-engineering/open-maker",
+    "desc": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
+    "stars": 317,
+    "language": "Python",
+    "topics": [
+      "3d-printing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-23T23:59:52Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T20:22:56Z",
+    "retryCount": 1
+  },
+  {
     "repo": "agkaminski/Pocket265",
     "desc": "Second version of Pocket65 - 6502 based handheld computer",
     "stars": 50,
@@ -58,6 +74,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T22:11:18Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "bonaysoft/airtrove",
+    "desc": "Build your treasure trove in the air. The media server that needs no server: one app does the work of nine, from request to playback, running on Cloudflare Workers with your library in your cloud drive.",
+    "stars": 238,
+    "language": "TypeScript",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-06-03T18:45:49Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T07:10:33Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Cam396/ProjectMalum",
+    "desc": "Run macOS 27 on a Raspberry Pi 5. No virtual machine. Real GPU graphics with Metal, Wi-Fi, Safari and even Xcode.",
+    "stars": 1241,
+    "language": "C++",
+    "topics": [
+      "raspberry-pi"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-16T06:43:54Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T20:11:40Z",
     "retryCount": 1
   },
   {
@@ -107,22 +155,6 @@
     "retryCount": 1
   },
   {
-    "repo": "chukwudi-pan2000/fabfilter-pro-q-4",
-    "desc": "Shapes and matches EQ bands with dynamic processing across the audio spectrum in the Windows plugin FabFilter Pro Q 4.",
-    "stars": 437,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:56:20Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-29T22:13:31Z",
-    "retryCount": 1
-  },
-  {
     "repo": "chukwudir63/huggingface-trl",
     "desc": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
     "stars": 502,
@@ -136,7 +168,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T22:13:30Z",
-    "retryCount": 3
+    "retryCount": 4
+  },
+  {
+    "repo": "clayeagleatone/serato-dj-pro",
+    "desc": "Serato Dj Pro 2026 pre-configured environment for seamless local workstation deployment, ensuring optimal performance and compatibility in...",
+    "stars": 248,
+    "language": "HTML",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-06-10T15:54:53Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T14:27:59Z",
+    "retryCount": 1
   },
   {
     "repo": "coder/hnsw",
@@ -152,7 +200,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T18:56:15Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "darbyluv2code/fullstack-angular-and-springboot",
@@ -168,7 +216,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T22:17:20Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "DaxPerera/after-effects-mcp",
@@ -197,19 +245,6 @@
     "retryCount": 1
   },
   {
-    "repo": "DerpcatMusic/KONTRA",
-    "desc": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
-    "stars": 233,
-    "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 65,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-27T12:54:01.650Z",
-    "retryCount": 1
-  },
-  {
     "repo": "douglasiyer32/unsloth",
     "desc": "Unsloth is a fine-tuning library that trains and runs large language models with about half the memory of standard setups.",
     "stars": 504,
@@ -223,7 +258,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T22:13:54Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "EddizEge/nobody",
@@ -242,6 +277,70 @@
     "retryCount": 1
   },
   {
+    "repo": "EnglandLobster/sony-lut-camera",
+    "desc": "In-camera full-resolution 3D LUT (.cube) photo app for 24 classic Sony PMCA cameras (A6000–A6500, A7/A7 II series, RX100 III–V). Pre-JPEG pipeline, zero re-compression, GPL-3.0.",
+    "stars": 74,
+    "language": "Java",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-31T11:18:39Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T16:29:34Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Eric-Mendes/unexpected-isaves",
+    "desc": "A Python library that paints an image on a spreadsheet, builds its pixel art in Minecraft, makes its ascii art, or makes a rubik's cube art out of it.",
+    "stars": 46,
+    "language": "Python",
+    "topics": [
+      "ascii-art"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2022-01-15T16:59:03Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T18:20:52Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Erraticer/errasynth",
+    "desc": "Open-source wavetable synth built on Vital, with a built-in AI assistant and local control for external agents via MCP.",
+    "stars": 461,
+    "language": "C++",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-18T07:27:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T16:24:27Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "ethanplusai/tempu",
+    "desc": "Open-source DAW for macOS. Hum a melody, play MIDI, and build editable multitrack songs with Codex, Claude Code, or local AI via Ollama.",
+    "stars": 209,
+    "language": "JavaScript",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-16T00:09:17Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T08:32:51Z",
+    "retryCount": 1
+  },
+  {
     "repo": "farilyaz/Stardust",
     "desc": "Trying to make the best chess engine on earth. Eating Stockfish for dinner. Current blitz rating: about 3640 Elo (v5, our own estimate). Also known as Starbreaker.",
     "stars": 49,
@@ -254,7 +353,39 @@
     "createdAt": "2026-10-08T16:52:32Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T20:15:52Z",
+    "ts": "2026-12-30T19:54:01Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "fastsnowproxy10/tone2-bifilter-2",
+    "desc": "Sculpts dual filter curves and resonant sweeps in real time with Tone2 Bifilter 2.",
+    "stars": 571,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:48:16Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T22:13:57Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "FLASKOR/cubase-pro",
+    "desc": "Edit MIDI notes and pitch-correct vocal takes while aligning audio to tempo in Cubase Pro.",
+    "stars": 132,
+    "language": "HTML",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-25T00:41:46Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T11:38:53Z",
     "retryCount": 1
   },
   {
@@ -270,7 +401,7 @@
     "createdAt": "2026-12-11T07:48:09Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T00:58:46Z",
+    "ts": "2026-12-30T18:00:35Z",
     "retryCount": 1
   },
   {
@@ -300,20 +431,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T08:16:42Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "heydamir/unslop",
     "desc": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-    "stars": 35468,
+    "stars": 35571,
     "language": "JavaScript",
     "topics": [],
     "source": "trending",
     "starGrowth": 393,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T13:54:18.451Z",
-    "retryCount": 1
+    "ts": "2026-12-30T20:29:54.725Z",
+    "retryCount": 2
   },
   {
     "repo": "HilthonTT/spaceinvaders.c",
@@ -329,19 +460,35 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:57:41Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "huanfeng/WindInput",
     "desc": "清风输入法 | 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）",
-    "stars": 2240,
+    "stars": 2252,
     "language": "Rust",
     "topics": [],
     "source": "trending",
     "starGrowth": 86,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T13:54:18.451Z",
+    "ts": "2026-12-30T20:29:54.725Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "james2doyle/gbarecompx",
+    "desc": "A gbarecomp with swappable backend. Enables shaders, post-processing, CPU rendering, haptics/rumble, native Android, and better testing.",
+    "stars": 3,
+    "language": "C++",
+    "topics": [
+      "raylib"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-15T00:14:51Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-15T19:55:11Z",
     "retryCount": 1
   },
   {
@@ -357,7 +504,7 @@
     "createdAt": "2026-09-24T17:16:58Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T00:50:38Z",
+    "ts": "2026-12-30T20:21:26Z",
     "retryCount": 1
   },
   {
@@ -389,7 +536,23 @@
     "createdAt": "2026-12-25T21:39:43Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T06:11:54Z",
+    "ts": "2026-12-30T20:14:57Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "kunal23jids043-commits/fl-studio-betarin",
+    "desc": "Fl Studio Betarin sequences drum loops, shapes timing, and automates mixer effects.",
+    "stars": 132,
+    "language": "HTML",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-25T01:10:24Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T19:58:09Z",
     "retryCount": 1
   },
   {
@@ -403,23 +566,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T00:25:04.766Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "leaferjs/leafer",
-    "desc": "好用的 Canvas 引擎，轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎。leafer 是核心代码库，leafer-ui 是入口仓库(stars 4.5k)。",
-    "stars": 348,
-    "language": "TypeScript",
-    "topics": [
-      "creative-coding"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2023-03-05T14:42:47Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-24T03:08:12Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Levye-Studio/LevyeKit",
@@ -435,20 +582,36 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T07:16:05Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "lfzawacki/musical-artifacts",
+    "desc": " Helping to catalog, preserve and free the artifacts you need to produce music. ",
+    "stars": 188,
+    "language": "Ruby",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2015-03-31T22:44:23Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T18:22:30Z",
     "retryCount": 1
   },
   {
     "repo": "longbridge/nsh",
     "desc": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-    "stars": 6030,
+    "stars": 6053,
     "language": "Rust",
     "topics": [],
     "source": "trending",
     "starGrowth": 140,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T13:54:18.451Z",
-    "retryCount": 1
+    "ts": "2026-12-30T20:29:54.725Z",
+    "retryCount": 2
   },
   {
     "repo": "LootJunkieAzza/NVForever",
@@ -476,7 +639,7 @@
     "createdAt": "2026-12-06T11:59:50Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-27T13:44:29Z",
+    "ts": "2026-12-30T19:20:29Z",
     "retryCount": 1
   },
   {
@@ -508,8 +671,8 @@
     "createdAt": "2026-11-28T17:12:27Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T08:04:43Z",
-    "retryCount": 1
+    "ts": "2026-12-30T10:07:03Z",
+    "retryCount": 2
   },
   {
     "repo": "lusor-ai/lusor",
@@ -522,7 +685,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T12:54:01.650Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "maravillalabs/mazat",
@@ -537,20 +700,23 @@
     "createdAt": "2026-12-17T19:47:13Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T00:44:34Z",
-    "retryCount": 2
+    "ts": "2026-12-30T10:46:49Z",
+    "retryCount": 1
   },
   {
-    "repo": "margbug01/OpenBar",
-    "desc": "OpenBar — The best open-source native TradingView alternative for Windows &amp; macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex &amp; stocks, Pine Script v5/v6, 41 layouts, price alerts &amp; bar replay.",
-    "stars": 1178,
-    "language": "Go",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 85,
+    "repo": "marcizhu/readme-chess",
+    "desc": "♟️ Play Multiplayer Chess in a README file!",
+    "stars": 109,
+    "language": "Python",
+    "topics": [
+      "chess"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2020-12-18T12:47:22Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-28T23:35:21.440Z",
+    "ts": "2026-12-30T14:44:46Z",
     "retryCount": 1
   },
   {
@@ -582,8 +748,8 @@
     "createdAt": "2026-12-17T00:31:29Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T00:57:18Z",
-    "retryCount": 1
+    "ts": "2026-12-30T19:34:26Z",
+    "retryCount": 2
   },
   {
     "repo": "maxliebscher/GroundsJS",
@@ -598,7 +764,23 @@
     "createdAt": "2026-12-28T18:57:30Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T21:54:36Z",
+    "ts": "2026-12-30T19:34:35Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "memexgarden/memex",
+    "desc": "Save, annotate and search web pages, PDFs, videos and social posts. Pre-release snapshot. History may change before launch.",
+    "stars": 4726,
+    "language": "TypeScript",
+    "topics": [
+      "note-taking"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2017-04-01T20:33:06Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T12:19:10Z",
     "retryCount": 1
   },
   {
@@ -618,6 +800,22 @@
     "retryCount": 1
   },
   {
+    "repo": "MercuryDCD/canon-picture-styles-pf3-catalog",
+    "desc": "528 curated Canon Picture Styles (.pf2/.pf3) & 3D LUTs across 7 macro-categories. Includes an interactive client-side WebGL 2.0 catalog & fast triage suite with instant RAW/JPG preview.",
+    "stars": 68,
+    "language": "JavaScript",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-11T20:29:52Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T19:59:03Z",
+    "retryCount": 1
+  },
+  {
     "repo": "mohamedatef90/exercise-library",
     "desc": "1,112 exercises with animated GIFs and muscle targeting data",
     "stars": 18,
@@ -631,7 +829,7 @@
     "silentRounds": 5,
     "bigbros": [],
     "ts": "2026-11-14T14:59:06Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "MyLuxy/overdrive",
@@ -660,7 +858,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T22:12:14Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "nodeloud87/marqo",
@@ -692,7 +890,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T06:27:14Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "nuthx/bangumi-next",
@@ -708,7 +906,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T07:45:21Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Plaer1/open-clank",
@@ -723,7 +921,23 @@
     "createdAt": "2026-07-21T23:56:35Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T08:17:54Z",
+    "ts": "2026-12-30T17:21:48Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "qq1060656096/drugox",
+    "desc": "A framework and scaffolding tool for modular Go backend services: pick the database, cache, queue and per-tenant databases when generating a project.",
+    "stars": 229,
+    "language": "Go",
+    "topics": [
+      "backend"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-09-20T09:54:28Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T02:25:14Z",
     "retryCount": 1
   },
   {
@@ -737,7 +951,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T23:35:21.440Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "samet04/AsciiLive",
@@ -752,8 +966,56 @@
     "createdAt": "2026-12-21T00:22:44Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T00:19:17Z",
-    "retryCount": 4
+    "ts": "2026-12-30T18:13:24Z",
+    "retryCount": 5
+  },
+  {
+    "repo": "saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond",
+    "desc": "The Zelda roguelike Dungeons of Infinity in HD-2D, with a new dungeon every run. One app for handhelds, Steam Deck, Windows, macOS, Linux, Android, Switch and the browser.",
+    "stars": 83,
+    "language": "C++",
+    "topics": [
+      "procedural-generation"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-09-19T12:14:40Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T20:28:00Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "sergree/matchering-cli",
+    "desc": "🎚️ Legacy CLI. Use Matchering 2.1 or later",
+    "stars": 102,
+    "language": "Python",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2020-01-11T20:47:30Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T22:09:31Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "sergree/whatbpm",
+    "desc": "💓 Daily BPM and key trends by EDM genre",
+    "stars": 104,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2022-11-07T20:20:43Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T03:59:09Z",
+    "retryCount": 1
   },
   {
     "repo": "shinyobjectz/raea",
@@ -769,6 +1031,38 @@
     "retryCount": 2
   },
   {
+    "repo": "simoneluconi/magiclantern-eosr",
+    "desc": "Unofficial Magic Lantern for the Canon EOS R6 (firmware 1.9.0): open gate 4K in 3:2 and 4:3, anamorphic preview, shutter angle, ALL-I, true 24.00p, two-hour clips, heat timer.",
+    "stars": 70,
+    "language": "C",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-25T17:38:46Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T09:39:24Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "skins-777/Yuzu-TTS-Mini",
+    "desc": "My first text-to-speech project. A 1.99M-parameter English voice trained from scratch on real speech. Runs offline on a CPU. Apache 2.0 inference code and weights.",
+    "stars": 20,
+    "language": "Python",
+    "topics": [
+      "english"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-26T18:52:11Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T18:53:22Z",
+    "retryCount": 1
+  },
+  {
     "repo": "smallchao/EvoForge",
     "desc": "The Agent-Native World Engine & Self-Evolving Local-First Desktop Workbench (Rust + Tauri · Native / WebGPU / Godot / Unreal Engine 5)",
     "stars": 84,
@@ -782,7 +1076,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T14:33:08Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "sugarlabs/musicblocks",
@@ -795,7 +1089,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T23:35:21.440Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "swiftyspiffy/flighty-mcp",
@@ -811,7 +1105,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-30T00:48:49Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "t8y2/motty",
@@ -824,7 +1118,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T21:01:24.022Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "tanle-mtr/ChinaStudyFree",
@@ -840,6 +1134,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T14:35:18Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "TarsCloud/TarsDocs_en",
+    "desc": "The documentation of TARS in English",
+    "stars": 22,
+    "language": "Shell",
+    "topics": [
+      "english"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2019-12-10T07:16:59Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T01:54:36Z",
     "retryCount": 1
   },
   {
@@ -859,6 +1169,22 @@
     "retryCount": 1
   },
   {
+    "repo": "therealdreg/rfsnitch",
+    "desc": "Side-channel analysis (SCA) from scratch: SPA and CPA power attacks with RF transformers that snitch on chips. No electronics background needed.",
+    "stars": 21,
+    "language": "Python",
+    "topics": [
+      "course"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-18T18:19:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-27T04:45:42Z",
+    "retryCount": 1
+  },
+  {
     "repo": "thisnick/agent-wechat",
     "desc": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
     "stars": 2080,
@@ -874,14 +1200,30 @@
   {
     "repo": "thtbee/nectarlink",
     "desc": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
-    "stars": 11400,
+    "stars": 11433,
     "language": "Rust",
     "topics": [],
     "source": "trending",
     "starGrowth": 137,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T13:54:18.451Z",
+    "ts": "2026-12-30T20:29:54.725Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "tweak-for-me/impulse",
+    "desc": "Lightweight trainer launcher for your games. Wand (WeMod) trainers and Cheat Engine tables with an overlay, maps and phone control, on Windows and Linux.",
+    "stars": 1620,
+    "language": "Rust",
+    "topics": [
+      "maps"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-20T15:17:55Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T19:37:18Z",
     "retryCount": 1
   },
   {
@@ -895,7 +1237,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T23:35:21.440Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Vitruves/BareInference",
@@ -911,7 +1253,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:04:30Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "wfjm/w11",
@@ -943,7 +1285,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T05:44:54Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "zerodha/kite-cli",
@@ -956,6 +1298,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T19:31:10.679Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "zhinea/tinydroid",
+    "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "stars": 3542,
+    "language": "Rust",
+    "topics": [
+      "emulator"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-28T04:20:34Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T15:59:46Z",
     "retryCount": 1
   },
   {
@@ -972,6 +1330,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T23:11:02Z",
-    "retryCount": 3
+    "retryCount": 4
   }
 ]
