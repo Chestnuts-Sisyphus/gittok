@@ -42,6 +42,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-03T03:06:22Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "afterlight-engineering/open-maker",
+    "desc": "Free, open-source AI text-to-CAD for 3D printing. Design in your browser or on Mac, Windows and Linux. Slice multiple print beds with OrcaSlicer or Bambu Studio on desktop. Use Open Maker AI or bring Claude Code, Codex or Cursor. An alternative to Claude’s 3D Builds. Made by Afterlight Engineering.",
+    "stars": 338,
+    "language": "Python",
+    "topics": [
+      "3d-printing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-23T23:59:52Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T18:05:07Z",
     "retryCount": 1
   },
   {
@@ -61,6 +77,54 @@
     "retryCount": 1
   },
   {
+    "repo": "bonaysoft/airtrove",
+    "desc": "Build your treasure trove in the air. The media server that needs no server: one app does the work of nine, from request to playback, running on Cloudflare Workers with your library in your cloud drive.",
+    "stars": 251,
+    "language": "TypeScript",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-06-03T18:45:49Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T06:15:00Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "bulletphysics/bullet4",
+    "desc": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
+    "stars": 15039,
+    "language": "C++",
+    "topics": [
+      "game-development"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2011-04-12T18:45:08Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T23:44:39Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Cam396/ProjectMalum",
+    "desc": "Run macOS 27 on a Raspberry Pi 5. No virtual machine. Real GPU graphics with Metal, Wi-Fi, Safari and even Xcode.",
+    "stars": 1272,
+    "language": "C++",
+    "topics": [
+      "raspberry-pi"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-11-16T06:43:54Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T23:00:48Z",
+    "retryCount": 1
+  },
+  {
     "repo": "chazeon/python-vistopia",
     "desc": "看理想 Python 客户端 / 下载器，下载看理想的音频和文稿",
     "stars": 49,
@@ -77,17 +141,65 @@
     "retryCount": 1
   },
   {
+    "repo": "chukwudir63/huggingface-trl",
+    "desc": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
+    "stars": 588,
+    "language": "Rust",
+    "topics": [
+      "transformers"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T22:59:19Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T19:25:02Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "clayeagleatone/serato-dj-pro",
+    "desc": "Serato Dj Pro 2026 pre-configured environment for seamless local workstation deployment, ensuring optimal performance and compatibility in...",
+    "stars": 248,
+    "language": "HTML",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-06-10T15:54:53Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-23T14:27:59Z",
+    "retryCount": 1
+  },
+  {
     "repo": "cloudflare/kitesurf",
     "desc": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers.",
-    "stars": 3371,
+    "stars": 3378,
     "language": "TypeScript",
     "topics": [],
     "source": "trending",
-    "starGrowth": 172,
+    "starGrowth": 150,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T20:45:24.317Z",
-    "retryCount": 3
+    "ts": "2027-01-01T01:19:53.960Z",
+    "retryCount": 4
+  },
+  {
+    "repo": "coder/hnsw",
+    "desc": "In-memory vector index for Go",
+    "stars": 242,
+    "language": "Go",
+    "topics": [
+      "vector-db"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2024-05-06T15:00:21Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-29T18:56:15Z",
+    "retryCount": 1
   },
   {
     "repo": "darbyluv2code/fullstack-angular-and-springboot",
@@ -103,7 +215,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T22:17:20Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "darshan2456/Games",
@@ -119,7 +231,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T18:03:11Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "DeadInternetStudios/wet-pixels",
@@ -134,7 +246,7 @@
     "createdAt": "2026-12-30T17:21:59Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T18:35:43Z",
+    "ts": "2026-12-31T23:45:06Z",
     "retryCount": 1
   },
   {
@@ -148,23 +260,87 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T12:54:01.650Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
-    "repo": "DerwenAI/strwythura",
-    "desc": "Strwythura: construct an entity-resolved knowledge graph from structured data sources and unstructured content sources, implementing an ontology pipeline, plus context engineering for optimizing AI application outcomes within a specific domain. This produces a Streamlit app, with MLOps instrumentation.",
-    "stars": 235,
-    "language": "Python",
+    "repo": "douglasiyer32/unsloth",
+    "desc": "Unsloth is a fine-tuning library that trains and runs large language models with about half the memory of standard setups.",
+    "stars": 589,
+    "language": "Rust",
     "topics": [
-      "vector-db"
+      "transformers"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2024-07-31T21:59:25Z",
+    "createdAt": "2026-12-22T22:16:41Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T17:23:54Z",
-    "retryCount": 4
+    "ts": "2026-12-31T19:25:05Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "EnglandLobster/sony-lut-camera",
+    "desc": "In-camera full-resolution 3D LUT (.cube) photo app for 24 classic Sony PMCA cameras (A6000–A6500, A7/A7 II series, RX100 III–V). Pre-JPEG pipeline, zero re-compression, GPL-3.0.",
+    "stars": 74,
+    "language": "Java",
+    "topics": [
+      "photography"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-31T11:18:39Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-28T16:29:34Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Eric-Mendes/unexpected-isaves",
+    "desc": "A Python library that paints an image on a spreadsheet, builds its pixel art in Minecraft, makes its ascii art, or makes a rubik's cube art out of it.",
+    "stars": 46,
+    "language": "Python",
+    "topics": [
+      "ascii-art"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2022-01-15T16:59:03Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T18:20:52Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "Erraticer/errasynth",
+    "desc": "Open-source wavetable synth built on Vital, with a built-in AI assistant and local control for external agents via MCP.",
+    "stars": 510,
+    "language": "C++",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-10-18T07:27:47Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T15:11:44Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "ethanplusai/tempu",
+    "desc": "Open-source DAW for macOS. Hum a melody, play MIDI, and build editable multitrack songs with Codex, Claude Code, or local AI via Ollama.",
+    "stars": 211,
+    "language": "JavaScript",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-16T00:09:17Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-25T08:32:51Z",
+    "retryCount": 1
   },
   {
     "repo": "fakersno/perihelion",
@@ -180,6 +356,38 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T04:13:55Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "fastsnowproxy10/tone2-bifilter-2",
+    "desc": "Sculpts dual filter curves and resonant sweeps in real time with Tone2 Bifilter 2.",
+    "stars": 593,
+    "language": "Rust",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T23:48:16Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T19:25:05Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "FLASKOR/cubase-pro",
+    "desc": "Edit MIDI notes and pitch-correct vocal takes while aligning audio to tempo in Cubase Pro.",
+    "stars": 133,
+    "language": "HTML",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-25T00:41:46Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T22:32:02Z",
     "retryCount": 1
   },
   {
@@ -196,7 +404,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T20:02:44Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "Hacker-Valley-Media/Interceptor",
@@ -225,7 +433,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-11T08:16:42Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "heydamir/unslop",
@@ -253,20 +461,7 @@
     "createdAt": "2019-02-27T01:47:30Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T00:44:38Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "huanfeng/WindInput",
-    "desc": "清风输入法 | 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）",
-    "stars": 2255,
-    "language": "Rust",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 86,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-31T01:01:35.408Z",
+    "ts": "2027-01-01T00:26:21Z",
     "retryCount": 1
   },
   {
@@ -283,7 +478,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T18:14:41Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Iqbolshoh/javascript-samarkand-travel",
@@ -299,7 +494,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T11:58:23Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "jonathanperis/fletch",
@@ -331,7 +526,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T10:24:34Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "ketansingrole/KChess",
@@ -347,7 +542,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-30T08:22:59Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "Kim2091/patina-toolset",
@@ -362,7 +557,39 @@
     "createdAt": "2026-12-25T21:39:43Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T17:27:03Z",
+    "ts": "2026-12-31T23:49:03Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "kunal23jids043-commits/fl-studio-betarin",
+    "desc": "Fl Studio Betarin sequences drum loops, shapes timing, and automates mixer effects.",
+    "stars": 132,
+    "language": "HTML",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-25T01:10:24Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T21:38:13Z",
+    "retryCount": 1
+  },
+  {
+    "repo": "lfzawacki/musical-artifacts",
+    "desc": " Helping to catalog, preserve and free the artifacts you need to produce music. ",
+    "stars": 188,
+    "language": "Ruby",
+    "topics": [
+      "music-production"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2015-03-31T22:44:23Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-26T18:22:30Z",
     "retryCount": 1
   },
   {
@@ -392,7 +619,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T19:16:24Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "lucidrains/nGPT-pytorch",
@@ -421,7 +648,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T12:54:01.650Z",
-    "retryCount": 2
+    "retryCount": 1
+  },
+  {
+    "repo": "marcizhu/readme-chess",
+    "desc": "♟️ Play Multiplayer Chess in a README file!",
+    "stars": 109,
+    "language": "Python",
+    "topics": [
+      "chess"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2020-12-18T12:47:22Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-30T14:44:46Z",
+    "retryCount": 1
   },
   {
     "repo": "MatinSenPai/senpai-academy",
@@ -437,7 +680,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T13:07:01Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "maxliebscher/GroundsJS",
@@ -452,7 +695,7 @@
     "createdAt": "2026-12-28T18:57:30Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T01:03:21Z",
+    "ts": "2026-12-31T20:47:04Z",
     "retryCount": 1
   },
   {
@@ -498,20 +741,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T12:54:01.650Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "nexu-io/openmotion",
     "desc": "The open-source Claude Motion &amp; CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
-    "stars": 21868,
+    "stars": 21873,
     "language": "TypeScript",
     "topics": [],
     "source": "trending",
-    "starGrowth": 105,
+    "starGrowth": 103,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T20:45:24.317Z",
-    "retryCount": 3
+    "ts": "2027-01-01T01:19:53.960Z",
+    "retryCount": 4
   },
   {
     "repo": "NiffeneggerLab/PyOpticL",
@@ -527,6 +770,22 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T13:24:13Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "nmlgc/ReC98",
+    "desc": "The Touhou PC-98 Restoration Project",
+    "stars": 896,
+    "language": "Assembly",
+    "topics": [
+      "anime"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2014-06-27T05:37:45Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T23:31:04Z",
     "retryCount": 1
   },
   {
@@ -543,7 +802,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T06:27:14Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "obsidianmd/obsidian-maps",
@@ -559,20 +818,20 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-30T23:32:55Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "OpenBMB/MiniCPM-o",
     "desc": "See, listen, and speak while thinking and acting.",
-    "stars": 27994,
+    "stars": 28048,
     "language": "Python",
     "topics": [],
     "source": "trending",
-    "starGrowth": 208,
+    "starGrowth": 213,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T20:45:24.317Z",
-    "retryCount": 3
+    "ts": "2027-01-01T01:19:53.960Z",
+    "retryCount": 4
   },
   {
     "repo": "pusherka999/devops",
@@ -588,7 +847,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T12:51:08Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "rahilp/second-brain-cloudflare",
@@ -601,7 +860,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T23:35:21.440Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "samet04/AsciiLive",
@@ -616,8 +875,8 @@
     "createdAt": "2026-12-21T00:22:44Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T02:08:51Z",
-    "retryCount": 1
+    "ts": "2026-12-31T21:25:11Z",
+    "retryCount": 2
   },
   {
     "repo": "SasaKaranovic/DIY-Camera-Slider",
@@ -633,7 +892,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T02:18:53Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond",
@@ -648,8 +907,8 @@
     "createdAt": "2026-09-19T12:14:40Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T20:07:19Z",
-    "retryCount": 3
+    "ts": "2027-01-01T01:00:28Z",
+    "retryCount": 4
   },
   {
     "repo": "sergree/whatbpm",
@@ -679,6 +938,22 @@
     "bigbros": [],
     "ts": "2026-12-29T21:01:24.022Z",
     "retryCount": 2
+  },
+  {
+    "repo": "Showshin/Showshin-Patches",
+    "desc": "Showshin's Morphe patches for Chess.com Android (4.10.40, Stockfish 19, Chessigma, multi-language UI)",
+    "stars": 32,
+    "language": "Java",
+    "topics": [
+      "chess"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-25T03:30:14Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T18:08:03Z",
+    "retryCount": 1
   },
   {
     "repo": "simoneluconi/magiclantern-eosr",
@@ -713,17 +988,33 @@
     "retryCount": 1
   },
   {
+    "repo": "stass/webcadr",
+    "desc": "MIT CADR Lisp Machine emulator in browser",
+    "stars": 22,
+    "language": "C",
+    "topics": [
+      "retrocomputing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-05T07:46:57Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-10T06:19:46Z",
+    "retryCount": 1
+  },
+  {
     "repo": "storytold/gridcraft",
     "desc": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
-    "stars": 8528,
+    "stars": 8531,
     "language": "Rust",
     "topics": [],
     "source": "trending",
-    "starGrowth": 34,
+    "starGrowth": 31,
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T20:45:24.317Z",
-    "retryCount": 3
+    "ts": "2027-01-01T01:19:53.960Z",
+    "retryCount": 4
   },
   {
     "repo": "sudonam/open-college-courses",
@@ -739,7 +1030,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T14:31:36Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "swiftyspiffy/flighty-mcp",
@@ -755,7 +1046,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T18:14:57Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "t8y2/motty",
@@ -784,7 +1075,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T01:54:36Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "tehtbl/awesome-note-taking",
@@ -800,7 +1091,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T07:03:36Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "therealdreg/rfsnitch",
@@ -816,7 +1107,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T04:45:42Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "thisnick/agent-wechat",
@@ -829,7 +1120,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T12:54:01.650Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "tweak-for-me/impulse",
@@ -844,8 +1135,8 @@
     "createdAt": "2026-11-20T15:17:55Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T20:01:12Z",
-    "retryCount": 3
+    "ts": "2026-12-31T22:31:39Z",
+    "retryCount": 1
   },
   {
     "repo": "uernamezzj/WorkBuddy-Prompt-Patcher",
@@ -858,7 +1149,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T20:45:24.317Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "Vitruves/BareInference",
@@ -874,7 +1165,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:04:30Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "william-wei-zhu/opencities",
@@ -890,7 +1181,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T00:40:35Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "xandie985/gradient-ascent",
@@ -906,7 +1197,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T20:07:44Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "YuriPlanet/vera20k",
@@ -922,7 +1213,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T19:09:35Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "zijinz456/OpenTutor",
@@ -938,6 +1229,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T23:11:02Z",
-    "retryCount": 4
+    "retryCount": 5
   }
 ]
