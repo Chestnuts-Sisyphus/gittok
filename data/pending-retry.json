@@ -13,22 +13,6 @@
     "retryCount": 1
   },
   {
-    "repo": "afterlight-engineering/open-maker",
-    "desc": "Free, open-source AI text-to-CAD for 3D printing. Design in your browser or on Mac, Windows and Linux. Slice multiple print beds with OrcaSlicer or Bambu Studio on desktop. Use Open Maker AI or bring Claude Code, Codex or Cursor. An alternative to Claude’s 3D Builds. Made by Afterlight Engineering.",
-    "stars": 338,
-    "language": "Python",
-    "topics": [
-      "3d-printing"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-23T23:59:52Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2027-01-01T18:49:57Z",
-    "retryCount": 6
-  },
-  {
     "repo": "algobasket/CourseToQuiz",
     "desc": "This webapp is an online platform to learn about various courses and also give fun quiz about the course.  ",
     "stars": 24,
@@ -42,7 +26,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T13:52:41Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "almonk/bloom",
@@ -58,7 +42,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T14:11:08Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "awarexone/Agentic-Bug-Hunter",
@@ -72,54 +56,6 @@
     "bigbros": [],
     "ts": "2027-01-01T18:00:27.185Z",
     "retryCount": 1
-  },
-  {
-    "repo": "bonaysoft/airtrove",
-    "desc": "Build your treasure trove in the air. The media server that needs no server: one app does the work of nine, from request to playback, running on Cloudflare Workers with your library in your cloud drive.",
-    "stars": 251,
-    "language": "TypeScript",
-    "topics": [
-      "anime"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-06-03T18:45:49Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2027-01-01T20:29:17Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "bulletphysics/bullet4",
-    "desc": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
-    "stars": 15039,
-    "language": "C++",
-    "topics": [
-      "game-development"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2011-04-12T18:45:08Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-31T23:44:39Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "Cam396/ProjectMalum",
-    "desc": "Run macOS 27 on a Raspberry Pi 5. No virtual machine. Real GPU graphics with Metal, Wi-Fi, Safari and even Xcode.",
-    "stars": 1272,
-    "language": "C++",
-    "topics": [
-      "raspberry-pi"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-11-16T06:43:54Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2027-01-01T16:28:23Z",
-    "retryCount": 6
   },
   {
     "repo": "chazeon/python-vistopia",
@@ -138,132 +74,84 @@
     "retryCount": 1
   },
   {
-    "repo": "chukwudir63/huggingface-trl",
-    "desc": "Trains and fine-tunes transformer models with reinforcement learning, reward modeling and supervised methods in Huggingface Trl.",
-    "stars": 588,
-    "language": "Rust",
+    "repo": "context-dot-dev/blood-browser",
+    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "stars": 6377,
+    "language": "JavaScript",
     "topics": [
-      "transformers"
+      "automation"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-12-22T22:59:19Z",
+    "createdAt": "2026-12-25T22:36:33Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T19:25:02Z",
-    "retryCount": 6
+    "ts": "2027-01-02T00:51:15Z",
+    "retryCount": 1
   },
   {
-    "repo": "clayeagleatone/serato-dj-pro",
-    "desc": "Serato Dj Pro 2026 pre-configured environment for seamless local workstation deployment, ensuring optimal performance and compatibility in...",
-    "stars": 248,
-    "language": "HTML",
+    "repo": "darbyluv2code/fullstack-angular-and-springboot",
+    "desc": "Source code for the popular course - Full Stack: Angular and Spring Boot",
+    "stars": 414,
+    "language": "TypeScript",
     "topics": [
-      "music-production"
+      "backend"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-06-10T15:54:53Z",
+    "createdAt": "2019-10-06T06:33:22Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-23T14:27:59Z",
-    "retryCount": 6
+    "ts": "2026-12-29T22:17:20Z",
+    "retryCount": 1
   },
   {
-    "repo": "coder/hnsw",
-    "desc": "In-memory vector index for Go",
-    "stars": 242,
-    "language": "Go",
+    "repo": "darshan2456/Games",
+    "desc": "Collection of games built using modern C++ and raylib",
+    "stars": 7,
+    "language": "C++",
     "topics": [
-      "vector-db"
+      "raylib"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2024-05-06T15:00:21Z",
+    "createdAt": "2026-05-30T13:30:44Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T18:56:15Z",
-    "retryCount": 6
+    "ts": "2027-01-01T18:55:31Z",
+    "retryCount": 1
   },
   {
-    "repo": "douglasiyer32/unsloth",
-    "desc": "Unsloth is a fine-tuning library that trains and runs large language models with about half the memory of standard setups.",
-    "stars": 589,
-    "language": "Rust",
-    "topics": [
-      "transformers"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T22:16:41Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-31T19:25:05Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "EnglandLobster/sony-lut-camera",
-    "desc": "In-camera full-resolution 3D LUT (.cube) photo app for 24 classic Sony PMCA cameras (A6000–A6500, A7/A7 II series, RX100 III–V). Pre-JPEG pipeline, zero re-compression, GPL-3.0.",
-    "stars": 74,
-    "language": "Java",
-    "topics": [
-      "photography"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-10-31T11:18:39Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-28T16:29:34Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "Eric-Mendes/unexpected-isaves",
-    "desc": "A Python library that paints an image on a spreadsheet, builds its pixel art in Minecraft, makes its ascii art, or makes a rubik's cube art out of it.",
-    "stars": 46,
+    "repo": "devarshi16/TerminalWelcome",
+    "desc": "Get greeted with an ASCII art followed by a random one-liner whenever you open a new terminal",
+    "stars": 12,
     "language": "Python",
     "topics": [
       "ascii-art"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2022-01-15T16:59:03Z",
+    "createdAt": "2019-03-31T07:38:35Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-30T18:20:52Z",
-    "retryCount": 6
+    "ts": "2027-01-01T07:59:59Z",
+    "retryCount": 1
   },
   {
-    "repo": "Erraticer/errasynth",
-    "desc": "Open-source wavetable synth built on Vital, with a built-in AI assistant and local control for external agents via MCP.",
-    "stars": 510,
-    "language": "C++",
+    "repo": "fakersno/perihelion",
+    "desc": "Procedural planet-generation pipeline (PCG) for Unreal Engine 5.8: cube-sphere terrain, hydraulic erosion, FFT oceans, UE C++ modules and editor Python builders. Deterministic, inspectable outputs usable as tools/data for LLM and multimodal agent workflows.",
+    "stars": 83,
+    "language": "Python",
     "topics": [
-      "music-production"
+      "procedural-generation"
     ],
     "source": "search",
     "starGrowth": 0,
-    "createdAt": "2026-10-18T07:27:47Z",
+    "createdAt": "2026-12-20T10:10:03Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2027-01-01T16:31:56Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "ethanplusai/tempu",
-    "desc": "Open-source DAW for macOS. Hum a melody, play MIDI, and build editable multitrack songs with Codex, Claude Code, or local AI via Ollama.",
-    "stars": 211,
-    "language": "JavaScript",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-16T00:09:17Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T08:32:51Z",
-    "retryCount": 6
+    "ts": "2026-12-25T04:13:55Z",
+    "retryCount": 1
   },
   {
     "repo": "fast-pack/SIMDCompressionAndIntersection",
@@ -279,23 +167,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T19:05:20Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "fastsnowproxy10/tone2-bifilter-2",
-    "desc": "Sculpts dual filter curves and resonant sweeps in real time with Tone2 Bifilter 2.",
-    "stars": 593,
-    "language": "Rust",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-22T23:48:16Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-31T19:25:05Z",
-    "retryCount": 6
+    "retryCount": 3
   },
   {
     "repo": "fjmilens3/cody-computer",
@@ -311,23 +183,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T11:52:25Z",
-    "retryCount": 2
-  },
-  {
-    "repo": "FLASKOR/cubase-pro",
-    "desc": "Edit MIDI notes and pitch-correct vocal takes while aligning audio to tempo in Cubase Pro.",
-    "stars": 133,
-    "language": "HTML",
-    "topics": [
-      "music-production"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-25T00:41:46Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2027-01-01T20:43:35Z",
-    "retryCount": 6
+    "retryCount": 3
   },
   {
     "repo": "flowith-ai/gongkao-3d",
@@ -343,7 +199,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T13:33:16Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "FURUYAN1234/furu-manga-automation",
+    "desc": "FURU shares prompts and a local Node.js demo for creating daily AI comics, LINE stickers and merchandise. / FURUが毎日のAI漫画・LINEスタンプ・グッズ制作の手順を英日で公開。プロンプト、図解、二重実行を防ぐNode.js教材。",
+    "stars": 20,
+    "language": "JavaScript",
+    "topics": [
+      "english"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-31T03:19:44Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2027-01-01T11:14:52Z",
+    "retryCount": 1
   },
   {
     "repo": "haobinlaosi/LLM_Course",
@@ -359,7 +231,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T08:24:26Z",
-    "retryCount": 2
+    "retryCount": 3
+  },
+  {
+    "repo": "HariSekhon/Knowledge-Base",
+    "desc": "Extensive Tip & Ticks from 20 years in Tech: AI, Cloud, DevOps, Linux, Big Data, Security, AWS, GCP, International Consulting & Global Travel Guide. My favourite repo right now and the one I'm working on the most, big update pending... 5000+ commits will be pushed shortly",
+    "stars": 420,
+    "language": "Shell",
+    "topics": [
+      "travel"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2023-11-22T18:24:24Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-11T08:16:42Z",
+    "retryCount": 1
   },
   {
     "repo": "HereticEvalBench/heretic-eval",
@@ -375,7 +263,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T16:26:31Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "HereticEvalBench/heretic-eval-bench",
@@ -391,7 +279,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T20:14:46Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "heydamir/unslop",
@@ -419,7 +307,7 @@
     "createdAt": "2019-02-27T01:47:30Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2027-01-01T00:26:21Z",
+    "ts": "2027-01-01T22:57:44Z",
     "retryCount": 1
   },
   {
@@ -452,7 +340,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T14:59:45Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "kunal23jids043-commits/fl-studio-betarin",
@@ -467,7 +355,23 @@
     "createdAt": "2026-12-25T01:10:24Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2027-01-01T18:38:21Z",
+    "ts": "2027-01-02T00:21:27Z",
+    "retryCount": 2
+  },
+  {
+    "repo": "lainejones/OpenKick",
+    "desc": "A Kickstart ROM for 68k Amigas, written to behave like 3.1. No Commodore ROM needed.",
+    "stars": 24,
+    "language": "C",
+    "topics": [
+      "retrocomputing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-29T00:02:50Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2027-01-01T22:59:06Z",
     "retryCount": 1
   },
   {
@@ -497,7 +401,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T01:01:35.408Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "MatinSenPai/senpai-academy",
@@ -513,7 +417,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T13:07:01Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "medium-gh/scancore",
@@ -529,7 +433,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T03:19:36Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -545,7 +449,23 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 3
+    "retryCount": 4
+  },
+  {
+    "repo": "MiladJoodi/SonoJS",
+    "desc": "Build UI faster. Free components. One command. ⭐",
+    "stars": 232,
+    "language": "TypeScript",
+    "topics": [
+      "backend"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2024-04-03T16:43:03Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-27T09:57:22Z",
+    "retryCount": 1
   },
   {
     "repo": "MyLuxy/overdrive",
@@ -571,7 +491,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T09:30:58.851Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "NiffeneggerLab/PyOpticL",
@@ -603,7 +523,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T23:31:04Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "obsidianmd/obsidian-maps",
@@ -619,7 +539,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-30T23:32:55Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "pusherka999/devops",
@@ -648,7 +568,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T23:35:21.440Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "retroenv/retrodisasm",
@@ -664,7 +584,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T06:33:18Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "samet04/AsciiLive",
@@ -679,8 +599,8 @@
     "createdAt": "2026-12-21T00:22:44Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-31T21:25:11Z",
-    "retryCount": 2
+    "ts": "2027-01-02T00:21:32Z",
+    "retryCount": 1
   },
   {
     "repo": "SasaKaranovic/DIY-Camera-Slider",
@@ -696,7 +616,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T02:18:53Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "sergree/whatbpm",
@@ -741,7 +661,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T10:44:25Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "skins-777/Yuzu-TTS-Mini",
@@ -789,7 +709,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T19:41:50Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "sudonam/open-college-courses",
@@ -805,7 +725,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T14:31:36Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "swiftyspiffy/flighty-mcp",
@@ -850,7 +770,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T01:54:36Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "taylor-arnold/rpkg",
@@ -866,7 +786,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T16:18:45Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "tehtbl/awesome-note-taking",
@@ -898,7 +818,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T14:52:11Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "tweak-for-me/impulse",
@@ -913,7 +833,7 @@
     "createdAt": "2026-11-20T15:17:55Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2027-01-01T17:24:00Z",
+    "ts": "2027-01-02T00:37:32Z",
     "retryCount": 1
   },
   {
@@ -930,6 +850,22 @@
     "retryCount": 1
   },
   {
+    "repo": "UverseLabs/crater",
+    "desc": "Fast mesh processing in Rust, with packages for C#/.NET, Python and three.js: exact mesh Booleans, repair, simplification and queries on the CPU, the GPU (no CUDA) and in the browser.",
+    "stars": 192,
+    "language": "Rust",
+    "topics": [
+      "3d-printing"
+    ],
+    "source": "search",
+    "starGrowth": 0,
+    "createdAt": "2026-12-22T17:31:48Z",
+    "silentRounds": 0,
+    "bigbros": [],
+    "ts": "2026-12-31T01:35:43Z",
+    "retryCount": 1
+  },
+  {
     "repo": "Vitruves/BareInference",
     "desc": "Fast Inference Engine for MacOS Silicon. Excels with MoE Models.",
     "stars": 5,
@@ -943,7 +879,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:04:30Z",
-    "retryCount": 4
+    "retryCount": 5
   },
   {
     "repo": "YuriPlanet/vera20k",
@@ -959,7 +895,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T19:09:35Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "zijinz456/OpenTutor",
@@ -974,7 +910,7 @@
     "createdAt": "2026-02-26T14:51:15Z",
     "silentRounds": 0,
     "bigbros": [],
-    "ts": "2026-12-29T23:11:02Z",
+    "ts": "2026-12-31T23:14:12Z",
     "retryCount": 1
   }
 ]
