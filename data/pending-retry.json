@@ -13,22 +13,6 @@
     "retryCount": 1
   },
   {
-    "repo": "aaldrich29/gridfinity-workshop",
-    "desc": "Claude skill + Claude Code plugin: design Gridfinity bins, baseplates and custom tool bins traced from a photo (OpenSCAD)",
-    "stars": 207,
-    "language": "Python",
-    "topics": [
-      "3d-printing"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-02T01:08:16Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-03T03:06:22Z",
-    "retryCount": 6
-  },
-  {
     "repo": "afterlight-engineering/open-maker",
     "desc": "Free, open-source AI text-to-CAD for 3D printing. Design in your browser or on Mac, Windows and Linux. Slice multiple print beds with OrcaSlicer or Bambu Studio on desktop. Use Open Maker AI or bring Claude Code, Codex or Cursor. An alternative to Claude’s 3D Builds. Made by Afterlight Engineering.",
     "stars": 338,
@@ -42,7 +26,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T18:49:57Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "algobasket/CourseToQuiz",
@@ -58,7 +42,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T13:52:41Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "almonk/bloom",
@@ -74,7 +58,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T14:11:08Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "awarexone/Agentic-Bug-Hunter",
@@ -103,7 +87,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T20:29:17Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "bulletphysics/bullet4",
@@ -119,7 +103,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T23:44:39Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Cam396/ProjectMalum",
@@ -135,7 +119,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T16:28:23Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "chazeon/python-vistopia",
@@ -167,7 +151,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T19:25:02Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "clayeagleatone/serato-dj-pro",
@@ -183,7 +167,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-23T14:27:59Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "coder/hnsw",
@@ -199,38 +183,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T18:56:15Z",
-    "retryCount": 5
-  },
-  {
-    "repo": "darbyluv2code/fullstack-angular-and-springboot",
-    "desc": "Source code for the popular course - Full Stack: Angular and Spring Boot",
-    "stars": 414,
-    "language": "TypeScript",
-    "topics": [
-      "backend"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2019-10-06T06:33:22Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-29T22:17:20Z",
-    "retryCount": 6
-  },
-  {
-    "repo": "darshan2456/Games",
-    "desc": "Collection of games built using modern C++ and raylib",
-    "stars": 5,
-    "language": "C++",
-    "topics": [
-      "raylib"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-05-30T13:30:44Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2027-01-01T18:55:31Z",
     "retryCount": 6
   },
   {
@@ -247,7 +199,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T19:25:05Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "EnglandLobster/sony-lut-camera",
@@ -263,7 +215,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T16:29:34Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Eric-Mendes/unexpected-isaves",
@@ -279,7 +231,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-30T18:20:52Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "Erraticer/errasynth",
@@ -295,7 +247,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T16:31:56Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "ethanplusai/tempu",
@@ -311,22 +263,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-25T08:32:51Z",
-    "retryCount": 5
-  },
-  {
-    "repo": "fakersno/perihelion",
-    "desc": "Procedural planet-generation pipeline (PCG) for Unreal Engine 5.8: cube-sphere terrain, hydraulic erosion, FFT oceans, UE C++ modules and editor Python builders. Deterministic, inspectable outputs usable as tools/data for LLM and multimodal agent workflows.",
-    "stars": 83,
-    "language": "Python",
-    "topics": [
-      "procedural-generation"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2026-12-20T10:10:03Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-25T04:13:55Z",
     "retryCount": 6
   },
   {
@@ -343,7 +279,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T19:05:20Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "fastsnowproxy10/tone2-bifilter-2",
@@ -359,7 +295,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T19:25:05Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "fjmilens3/cody-computer",
@@ -375,7 +311,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T11:52:25Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "FLASKOR/cubase-pro",
@@ -391,7 +327,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T20:43:35Z",
-    "retryCount": 5
+    "retryCount": 6
   },
   {
     "repo": "flowith-ai/gongkao-3d",
@@ -407,20 +343,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T13:33:16Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "Hacker-Valley-Media/Interceptor",
-    "desc": "Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.",
-    "stars": 876,
-    "language": "TypeScript",
-    "topics": [],
-    "source": "trending",
-    "starGrowth": 52,
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-28T23:35:21.440Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "haobinlaosi/LLM_Course",
@@ -436,23 +359,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T08:24:26Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "HariSekhon/Knowledge-Base",
-    "desc": "Extensive Tip & Ticks from 20 years in Tech: AI, Cloud, DevOps, Linux, Big Data, Security, AWS, GCP, International Consulting & Global Travel Guide. My favourite repo right now and the one I'm working on the most, big update pending... 5000+ commits will be pushed shortly",
-    "stars": 420,
-    "language": "Shell",
-    "topics": [
-      "travel"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2023-11-22T18:24:24Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2026-12-11T08:16:42Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "HereticEvalBench/heretic-eval",
@@ -468,7 +375,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T16:26:31Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "HereticEvalBench/heretic-eval-bench",
@@ -484,7 +391,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T20:14:46Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "heydamir/unslop",
@@ -545,23 +452,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T14:59:45Z",
-    "retryCount": 1
-  },
-  {
-    "repo": "Iqbolshoh/javascript-samarkand-travel",
-    "desc": "🌍 Samarkand Travel Guide — Discover the rich history 🏰, iconic landmarks 🕌, and vibrant museums 🎨 of Samarkand. This guide offers essential info ℹ️ for exploring this historic city 🏙️ — from ancient architecture 🏛️ to cultural attractions 🎭 and local tours 🚶‍♂️🚌.",
-    "stars": 13,
-    "language": "JavaScript",
-    "topics": [
-      "travel"
-    ],
-    "source": "search",
-    "starGrowth": 0,
-    "createdAt": "2024-07-25T07:02:31Z",
-    "silentRounds": 0,
-    "bigbros": [],
-    "ts": "2027-01-01T16:20:21Z",
-    "retryCount": 6
+    "retryCount": 2
   },
   {
     "repo": "kunal23jids043-commits/fl-studio-betarin",
@@ -606,7 +497,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T01:01:35.408Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "MatinSenPai/senpai-academy",
@@ -622,7 +513,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T13:07:01Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "medium-gh/scancore",
@@ -638,7 +529,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T03:19:36Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "memexgarden/memex-legacy",
@@ -654,7 +545,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-20T19:36:05Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "MyLuxy/overdrive",
@@ -680,7 +571,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T09:30:58.851Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "NiffeneggerLab/PyOpticL",
@@ -712,7 +603,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T23:31:04Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "obsidianmd/obsidian-maps",
@@ -744,7 +635,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T12:51:08Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "rahilp/second-brain-cloudflare",
@@ -757,7 +648,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T23:35:21.440Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "repo": "retroenv/retrodisasm",
@@ -773,7 +664,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T06:33:18Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "samet04/AsciiLive",
@@ -789,7 +680,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T21:25:11Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "SasaKaranovic/DIY-Camera-Slider",
@@ -805,7 +696,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T02:18:53Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "sergree/whatbpm",
@@ -821,7 +712,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T04:26:45Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "shinyobjectz/raea",
@@ -850,7 +741,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T10:44:25Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "skins-777/Yuzu-TTS-Mini",
@@ -866,7 +757,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-26T18:53:22Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "stass/webcadr",
@@ -898,7 +789,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T19:41:50Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "sudonam/open-college-courses",
@@ -914,7 +805,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T14:31:36Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "swiftyspiffy/flighty-mcp",
@@ -930,7 +821,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T18:14:57Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "t8y2/motty",
@@ -959,7 +850,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-28T01:54:36Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "taylor-arnold/rpkg",
@@ -975,7 +866,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T16:18:45Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "tehtbl/awesome-note-taking",
@@ -991,7 +882,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T07:03:36Z",
-    "retryCount": 3
+    "retryCount": 1
   },
   {
     "repo": "The-Mochy-Projects/Mochy-Music",
@@ -1007,7 +898,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T14:52:11Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "tweak-for-me/impulse",
@@ -1023,7 +914,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2027-01-01T17:24:00Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "uernamezzj/WorkBuddy-Prompt-Patcher",
@@ -1036,7 +927,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T20:45:24.317Z",
-    "retryCount": 2
+    "retryCount": 1
   },
   {
     "repo": "Vitruves/BareInference",
@@ -1052,7 +943,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-27T13:04:30Z",
-    "retryCount": 3
+    "retryCount": 4
   },
   {
     "repo": "YuriPlanet/vera20k",
@@ -1068,7 +959,7 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-31T19:09:35Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "repo": "zijinz456/OpenTutor",
@@ -1084,6 +975,6 @@
     "silentRounds": 0,
     "bigbros": [],
     "ts": "2026-12-29T23:11:02Z",
-    "retryCount": 2
+    "retryCount": 1
   }
 ]
